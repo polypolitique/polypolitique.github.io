@@ -374,7 +374,7 @@ table.it{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric
     <div class="movers" id="movers"></div>
     <div class="stocks" id="stocks" role="list"></div>
     <div class="box lv-e" style="margin-top:16px"><h3>Le détail par institut</h3><p class="thr" style="margin:0 0 10px" id="ins-txt"></p><div class="scroll"><table class="it" id="instab"></table></div><p class="thr sm" id="insd" style="margin:8px 0 0"></p></div>
-    <p class="thr">Cours : Harris Interactive pour <a href="https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381">RTL</a>, 15-17 décembre 2026, 2 059 personnes, hypothèse principale, comparé au 1er-3 décembre. Mini-courbe : tous les sondages des trois derniers mois, tous instituts confondus. Marges d'erreur (méthode aléatoire, à titre indicatif) : ± 2 points pour un score de 31 %, ± 1,7 pour 19 %, ± 1,3 pour 10 %, ± 0,7 pour 3 %. L'écart entre deux vagues n'est significatif qu'au-delà d'environ 2 à 3 points. Notice complète, avec la question posée et la méthode : <a href="https://www.commission-des-sondages.fr/notices/" target="_blank" rel="noopener">Commission des sondages</a>. Hollande et Faure, absents de l'hypothèse principale, ne sont plus cotés. Données : <a href="https://www.data.gouv.fr/datasets/sondages-presidentielle-2027-tous-les-sondages-dintentions-de-vote-premier-tour-et-duels-de-second-tour-par-institut-et-par-date-sondax">data.gouv.fr</a>.</p>
+    <p class="thr" id="thrds"></p>
   </div>
 </section>
 
@@ -546,7 +546,7 @@ const C=__DATA_C__;
 const P=__DATA_P__;
 const X=__DATA_X__;
 const DU=__DATA_DU__;
-const LV=__DATA_LV__;
+const LV=__DATA_LV__;const DS=LV.DS,SITE="https://polypolitique.fr".replace(/^https?:\/\//,"");
 const INST=__DATA_INST__;
 const H=__DATA_H__;
 const PR=__DATA_PR__;
@@ -574,7 +574,7 @@ $("tiles").innerHTML=C.map(c=>{const x=X[c.id],p=P[c.id];return `<article class=
 <a href="#c-${c.id}" tabindex="-1" aria-hidden="true"><img src="${p.src}" alt="Portrait de ${e(c.n)}" width="300" height="400" loading="lazy"></a>
 <div class="th"><h3><a href="#c-${c.id}">${e(c.n)}</a></h3><div class="tp">${e(c.p)} · ${e(c.st)}<br class="lv-d"><span class="pos lv-d">${e(LV.W[c.id].pos)}</span></div></div>
 <div class="tkey"><small>À retenir</small><p class="key">${e(x.k)}</p></div>
-<dl class="td"><dt>Dernier sondage (Harris, 17 déc.)</dt><dd><b>${pc(c.v)}</b> · ${dl(c)} par rapport au 3 déc.<span class="lv-e" style="display:block;color:var(--mute);font-size:13px">Instituts : ${rng(c.id)}</span></dd>
+<dl class="td"><dt>Dernier sondage (${DS.i}, ${DS.fin})</dt><dd><b>${pc(c.v)}</b> · ${dl(c)} par rapport au ${DS.prev}<span class="lv-e" style="display:block;color:var(--mute);font-size:13px">Instituts : ${rng(c.id)}</span></dd>
 <dt>Dernière apparition média</dt><dd>${x.md?e(x.md):`<span class="na">Non repérée${x.md2?" ("+e(x.md2)+")":""}</span>`}</dd></dl>
 <div class="tw">${agOf(c.id)}</div></article>`}).join("");
 const max=Math.max(...C.map(c=>c.v));
@@ -588,6 +588,8 @@ $("credits").innerHTML="Photos Wikimedia Commons, recadrées et réduites, diffu
 
 
 $("chg").innerHTML=LV.CH.map(c=>`<li>${c[2]&&P[c[2]]?`<a class="av" href="#c-${c[2]}" aria-label="Page de ${e(byId[c[2]]?.n||"")}"><img src="${P[c[2]].src}" alt=""></a>`:`<span class="av"></span>`}<details><summary><time>${e(c[0])}</time> ${gl(c[1])}</summary><span class="why lv-d">${gl(c[3])}</span><span class="why lv-e">${gl(c[4])}</span></details></li>`).join("");
+{const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]),n=DS.n||1000,me=p=>(1.96*Math.sqrt(p*(100-p)/n)).toFixed(1).replace(".",","),sc=[...new Set(C.map(c=>c.v))].sort((a,b)=>b-a),pk=[sc[0],sc[Math.floor(sc.length/3)],sc[Math.floor(2*sc.length/3)],sc[sc.length-1]].filter((v,i,a)=>a.indexOf(v)===i);
+$("thrds").innerHTML=`Cours : ${esc(DS.i)}${DS.com?" pour "+(DS.url?`<a href="${esc(DS.url)}">${esc(DS.com)}</a>`:esc(DS.com)):""}, ${esc(DS.per)} ${DS.an}, ${n.toLocaleString("fr-FR")} personnes, hypothèse principale${DS.prevl?", comparé au "+esc(DS.prevl):""}. Mini-courbe : tous les sondages des trois derniers mois, tous instituts confondus. Marges d'erreur (méthode aléatoire, à titre indicatif) : ${pk.map(v=>`± ${me(v)} point${parseFloat(me(v).replace(",","."))>=2?"s":""} pour un score de ${pc(v)}`).join(", ")}. L'écart entre deux vagues n'est significatif qu'au-delà d'environ 2 à 3 points. Notice complète, avec la question posée et la méthode : <a href="https://www.commission-des-sondages.fr/notices/" target="_blank" rel="noopener">Commission des sondages</a>. Données : <a href="https://www.data.gouv.fr/datasets/sondages-presidentielle-2027-tous-les-sondages-dintentions-de-vote-premier-tour-et-duels-de-second-tour-par-institut-et-par-date-sondax">data.gouv.fr</a>.`}
 $("lead").innerHTML=`<span class="lv-d">${gl(LV.lead.d)}</span><span class="lv-e">${gl(LV.lead.e)}</span>`;
 $("bsub-d").innerHTML=gl(LV.B.d);$("bsub-e").innerHTML=gl(LV.B.e);$("dthr-d").innerHTML=gl(LV.D.d);$("dthr-e").innerHTML=gl(LV.D.e);
 $("ins-txt").textContent=LV.INS;
@@ -621,7 +623,7 @@ const sym={"1":"▲","0":"=","-1":"▼"};
 const drawP=()=>{
   $("pmode").querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.m===pm)));
   const saved=ld();
-  $("pinfo").textContent=pm==="train"?"Situation au sondage Harris du 3 décembre. Devinez le sens de chaque variation au sondage suivant, du 17 décembre, puis validez pour voir le résultat.":(saved?`Pronostics enregistrés sur cet appareil le ${new Date(saved.t).toLocaleDateString("fr-FR")}. Vous pouvez les modifier jusqu'au prochain sondage.`:"Cours actuels au 17 décembre. Le verdict tombera à la prochaine vague Harris.");
+  $("pinfo").textContent=pm==="train"?`Situation au sondage ${DS.i} du ${DS.prevl}. Devinez le sens de chaque variation au sondage suivant, du ${DS.finl}, puis validez pour voir le résultat.`:(saved?`Pronostics enregistrés sur cet appareil le ${new Date(saved.t).toLocaleDateString("fr-FR")}. Vous pouvez les modifier jusqu'au prochain sondage.`:"Cours actuels au 17 décembre. Le verdict tombera à la prochaine vague Harris.");
   $("plist").innerHTML=C.map(c=>{const p=pick[pm][c.id];const base=pm==="train"?c.pv:c.v;
     let res="";if(pm==="train"&&done){const d=Math.sign(dd(c));res=`<span class="pv ${p!==undefined&&+p===d?"up":"down"}">${p!==undefined&&+p===d?"✓":"✗"} ${sgn(dd(c))}</span>`}
     return `<div class="pr"><div><b>${e(c.n)}</b><small>${pc(base)}</small></div><div class="pb" role="group" aria-label="${e(c.n)}">${["1","0","-1"].map(v=>`<button type="button" data-id="${c.id}" data-v="${v}" aria-pressed="${p===v}" aria-label="${v==="1"?"Hausse":v==="0"?"Stable":"Baisse"}" ${done&&pm==="train"?"disabled":""}>${sym[v]}</button>`).join("")}</div>${res||'<span class="pv"></span>'}</div>`}).join("");
@@ -637,15 +639,15 @@ $("pgo").addEventListener("click",()=>{
     if(Object.keys(pick.train).length<C.length){$("pres").textContent=`Encore ${C.length-Object.keys(pick.train).length} candidat(s) à pronostiquer.`;return}
     done=true;const sc=C.filter(c=>+pick.train[c.id]===Math.sign(dd(c))).length;
     $("pres").textContent=`Score : ${sc}/${C.length}. ${sc>=6?"Flair de sondeur !":sc>=4?"Pas mal du tout.":"Les sondages sont cruels."}`;
-    lastShare=`J'ai fait ${sc}/${C.length} aux pronostics Polypolitique (sondage du 17 déc.). Et toi ?\npolypolitique.fr`;
+    lastShare=`J'ai fait ${sc}/${C.length} aux pronostics Polypolitique (sondage du ${DS.fin}). Et toi ?\n${SITE}`;
   }else{
     if(!Object.keys(pick.next).length){$("pres").textContent="Choisissez au moins un pronostic.";return}
     try{localStorage.setItem(LS,JSON.stringify({p:pick.next,t:Date.now()}));$("pres").textContent="C'est noté, sur cet appareil uniquement. Verdict à la prochaine vague."}catch(err){$("pres").textContent="Impossible d'enregistrer sur cet appareil."}
-    lastShare="Mes pronostics Polypolitique pour le prochain sondage : "+C.filter(c=>pick.next[c.id]!==undefined).map(c=>`${c.n.split(" ").slice(-1)[0]} ${sym[pick.next[c.id]]}`).join(", ")+"\npolypolitique.fr";
+    lastShare="Mes pronostics Polypolitique pour le prochain sondage : "+C.filter(c=>pick.next[c.id]!==undefined).map(c=>`${c.n.split(" ").slice(-1)[0]} ${sym[pick.next[c.id]]}`).join(", ")+"\n"+SITE;
   }
   drawP();
 });
-$("pshare").addEventListener("click",()=>{const t=lastShare||("Mes pronostics Polypolitique : "+C.filter(c=>pick.next[c.id]!==undefined).map(c=>`${c.n.split(" ").slice(-1)[0]} ${sym[pick.next[c.id]]}`).join(", ")+"\npolypolitique.fr");navigator.clipboard?.writeText(t).then(()=>{$("pres").textContent="Copié, à coller où vous voulez."},()=>{$("pres").textContent=t})});
+$("pshare").addEventListener("click",()=>{const t=lastShare||("Mes pronostics Polypolitique : "+C.filter(c=>pick.next[c.id]!==undefined).map(c=>`${c.n.split(" ").slice(-1)[0]} ${sym[pick.next[c.id]]}`).join(", ")+"\n"+SITE);navigator.clipboard?.writeText(t).then(()=>{$("pres").textContent="Copié, à coller où vous voulez."},()=>{$("pres").textContent=t})});
 drawP();
 
 /* Niveau de lecture */
@@ -717,16 +719,16 @@ const drawCard=()=>{
   g.fillStyle="#1d1d1f";g.font=`700 66px ${F}`;
   const wrap=(t,x,y,w,lh)=>{const ws=t.split(" ");let l="";for(const w2 of ws){const tt=l?l+" "+w2:w2;if(g.measureText(tt).width>w&&l){g.fillText(l,x,y);l=w2;y+=lh}else l=tt}g.fillText(l,x,y);return y};
   let y=wrap(ED.titre,110,270,860,76);
-  y+=70;g.fillStyle="#6e6e73";g.font=`600 28px ${F}`;g.fillText("DERNIER SONDAGE · HARRIS, 15-17 DÉC.",110,y);y+=30;
+  y+=70;g.fillStyle="#6e6e73";g.font=`600 28px ${F}`;g.fillText(`DERNIER SONDAGE · ${DS.i}, ${DS.per}`.toUpperCase(),110,y);y+=30;
   C.forEach(c=>{y+=78;g.fillStyle="#1d1d1f";g.font=`500 34px ${F}`;g.fillText(c.n,110,y);
     g.fillStyle="#f5f5f7";g.beginPath();g.roundRect(470,y-24,330,22,11);g.fill();
     g.fillStyle="#0071e3";g.beginPath();g.roundRect(470,y-24,Math.max(22,330*c.v/max),22,11);g.fill();
     g.fillStyle="#1d1d1f";g.font=`700 34px ${F}`;g.textAlign="right";g.fillText(String(c.v).replace(".",",")+" %",900,y);
     const d=dd(c);g.fillStyle=d>0?"#248a3d":d<0?"#d70015":"#6e6e73";g.font=`600 28px ${F}`;g.fillText(d>0?"+"+d:d<0?"−"+(-d):"=",970,y);g.textAlign="left"});
-  g.fillStyle="#6e6e73";g.font=`500 24px ${F}`;g.fillText("Écart avec la vague du 3 déc. · marge d'erreur 1 à 2 pts · polypolitique.fr",110,1240);
+  g.fillStyle="#6e6e73";g.font=`500 24px ${F}`;g.fillText(`Écart avec la vague du ${DS.prev} · marge d'erreur 1 à 2 pts · ${SITE}`,110,1240);
   $("cardimg").src=cv.toDataURL("image/png");
 };
-const cardText=()=>`Présidentielle 2027, dernier sondage (Harris, 15-17 déc.) :\n${C.map(c=>`${c.n} ${pc(c.v)} (${dd(c)>0?"+"+dd(c):dd(c)<0?"−"+(-dd(c)):"="})`).join("\n")}\nÀ suivre sur polypolitique.fr`;
+const cardText=()=>`Présidentielle 2027, dernier sondage (${DS.i}, ${DS.per}) :\n${C.map(c=>`${c.n} ${pc(c.v)} (${dd(c)>0?"+"+dd(c):dd(c)<0?"−"+(-dd(c)):"="})`).join("\n")}\nÀ suivre sur ${SITE}`;
 const msg=t=>{$("sharemsg").textContent=t};
 const fontsReady=document.fonts?document.fonts.ready:Promise.resolve();
 fontsReady.then(drawCard,drawCard);
@@ -777,7 +779,7 @@ const mtImage=async ok=>{const cv2=document.createElement("canvas");cv2.width=10
     g.fillStyle="#1d1d1f";g.font=`600 38px ${F}`;g.fillText(x.c.n,240,y-6);
     g.fillStyle="#e8e8ed";g.beginPath();g.roundRect(240,y+14,560,18,9);g.fill();g.fillStyle="#0071e3";g.beginPath();g.roundRect(240,y+14,Math.max(18,560*x.v/100),18,9);g.fill();
     g.fillStyle="#1d1d1f";g.font=`700 48px ${F}`;g.textAlign="right";g.fillText(x.v+" %",970,y+30);g.textAlign="left";y+=140}
-  g.fillStyle="#6e6e73";g.font=`500 28px ${F}`;g.fillText("Et vous ? Faites le test sur polypolitique.fr",110,1230);
+  g.fillStyle="#6e6e73";g.font=`500 28px ${F}`;g.fillText("Et vous ? Faites le test sur "+SITE,110,1230);
   const blob=await new Promise(r=>cv2.toBlob(r,"image/png")),msg=t=>{$("mtmsg").textContent=t};
   try{const d=await window.claude?.use?.("downloads");if(d){await d.save({filename:"polypolitique-mon-resultat.png",data:blob});msg("Image enregistrée.");return}}catch(err){}
   const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="polypolitique-mon-resultat.png";document.body.append(a);a.click();a.remove();msg("Image téléchargée.")};
@@ -809,7 +811,7 @@ ${QZ.map((q,i)=>{const a=mt.a[i];return `<details class="mtd"><summary>${e(q.s)}
   $("map").innerHTML=mapSvg(axPos((q,i)=>mt.a[i]));
   $("mtimg").onclick=()=>mtImage(ok);
   $("mtagain").onclick=()=>{$("map").innerHTML=mapSvg(null);mt={i:0,a:{},w:{}};mtSave();mtRender()};
-  $("mtcopy").onclick=()=>{const t="Qui pense comme moi ? Mon résultat sur Polypolitique :\n"+ok.slice(0,3).map((x,j)=>`${j+1}. ${x.c.n} ${x.v} %`).join("\n")+"\npolypolitique.fr";navigator.clipboard?.writeText(t).then(()=>{$("mtmsg").textContent="Résultat copié."},()=>{$("mtmsg").textContent=t})};
+  $("mtcopy").onclick=()=>{const t="Qui pense comme moi ? Mon résultat sur Polypolitique :\n"+ok.slice(0,3).map((x,j)=>`${j+1}. ${x.c.n} ${x.v} %`).join("\n")+"\n"+SITE;navigator.clipboard?.writeText(t).then(()=>{$("mtmsg").textContent="Résultat copié."},()=>{$("mtmsg").textContent=t})};
 };
 mtRender();
 
@@ -844,7 +846,7 @@ const showCand=id=>{
 <a class="back" href="#candidats">‹ Tous les candidats</a>
 <div class="cv"><img src="${p.src}" alt="Portrait de ${e(c.n)}" width="300" height="400">
 <div><h1>${e(c.n)}</h1><div class="meta" style="font-size:16px"><b>${e(c.p)}</b> · ${e(c.st)}${c.f?` · <span class="flag">${e(c.f)}</span>`:""}</div>
-<div class="kpi"><div><b>${pc(c.v)}</b>dernier sondage (Harris, 17 déc.)</div><div><b>${dl(c)}</b>par rapport au 3 déc.</div><div><b>${h.length}</b>sondages depuis ${h.length?fd(h[0][0]):"—"}</div></div>
+<div class="kpi"><div><b>${pc(c.v)}</b>dernier sondage (${DS.i}, ${DS.fin})</div><div><b>${dl(c)}</b>par rapport au ${DS.prev}</div><div><b>${h.length}</b>sondages depuis ${h.length?fd(h[0][0]):"—"}</div></div>
 <p class="who lv-d"><small>Qui est-ce ?</small>${e(LV.W[id].bio)} <span class="pos">${e(LV.W[id].pos)}</span></p><p class="sum"><small>À retenir</small>${e(x.k)}</p><p class="sum lv-e"><small>Par institut (dernières vagues)</small>${(INST[id]||[]).map(r=>`${e(r[0])} ${pc(r[2])}`).join(" · ")}</p>
 <p class="sum"><small>Dernière apparition média</small>${x.md?e(x.md):'<span class="na">Non repérée</span>'}</p><div class="sum">${agOf(id)}</div></div></div>
 <div class="chart"><h2>Tous ses sondages de 1er tour</h2><p class="thr lv-d" style="margin:0">Chaque point est un sondage. La ligne bleue montre la tendance générale. Touchez un point pour voir qui a fait le sondage, quand, auprès de combien de personnes, et la source.</p><p class="thr lv-e" style="margin:0">Chaque point est une enquête (hypothèse principale, tous instituts). Ligne : moyenne mobile sur 5 enquêtes (lecture visuelle uniquement). Cliquez un point pour le détail et la notice. Min ${h.length?pc(Math.min(...h.map(r=>r[2]))):"—"}, max ${h.length?pc(Math.max(...h.map(r=>r[2]))):"—"} sur la période.</p><svg id="chart" aria-label="Évolution des intentions de vote de ${e(c.n)}. Chaque point est cliquable."></svg><p class="ptinfo" id="ptinfo" aria-live="polite" hidden></p>

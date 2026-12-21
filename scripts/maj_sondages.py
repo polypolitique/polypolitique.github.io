@@ -108,6 +108,9 @@ def main():
     LV["B"]["e"] = (f"Cours : dernière vague {li} ({per(lastrow[3], ld)}, n = {nb(lastrow[4])}, hypothèse principale)"
                     + (f", comparée à la vague du {fdl(prevd)}" if prevd else "") + "."
                     + f" Sous chaque nom, la fourchette des dernières vagues des {len(top)} instituts publiés depuis le {fdl(min(recent[i] for i in top))}.")
+    # Références du dernier sondage, réutilisées partout sur le site (cartes à partager, fiches, pronostics)
+    LV["DS"] = {"i": li, "per": per(lastrow[3], ld), "fin": fd(ld), "finl": fdl(ld), "an": ld[:4], "n": lastrow[4],
+                "url": lastrow[5] or "", "com": lastrow[6] or "", "prev": fd(prevd) if prevd else "", "prevl": fdl(prevd) if prevd else ""}
     rng = {cid: [r[2] for r in INST[cid]] for cid in ids}   # dernière vague de chaque institut, comme le tableau
     larges = sorted((c for c in C if len(rng[c["id"]]) > 1), key=lambda c: -(max(rng[c["id"]]) - min(rng[c["id"]])))[:2]
     fr = lambda v: f"{v:g}".replace(".", ",")

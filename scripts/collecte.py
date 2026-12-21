@@ -9,7 +9,7 @@ import feedparser, trafilatura
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT/"scripts/config.json").read_text(encoding="utf-8"))
 OUT = ROOT/"travail"; OUT.mkdir(exist_ok=True)
-UA = "Mozilla/5.0 (compatible; PolypolitiqueBot/1.0; +https://polypolitique.fr/a-propos/)"
+UA = "Mozilla/5.0 (compatible; PolypolitiqueBot/1.0; +https://polypolitique.com/a-propos/)"
 feedparser.USER_AGENT = UA
 
 MOTIFS = {cid: re.compile(r"(?<![\wÀ-ÿ])(" + "|".join(re.escape(m) for m in v["motifs"]) + r")(?![\wÀ-ÿ])")

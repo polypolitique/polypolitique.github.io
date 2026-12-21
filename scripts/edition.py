@@ -50,7 +50,9 @@ REGLES = """Tu travailles pour Polypolitique, site d'information neutre sur la p
 Règles absolues :
 - N'utilise QUE les articles fournis. Aucune connaissance extérieure, aucune supposition.
 - Uniquement des faits établis : qui a dit ou fait quoi, et quand. Pas d'interprétation, pas de pronostic.
-- Pas de conditionnel journalistique (« pourrait », « serait », « aurait »), pas de rumeur, pas de « selon nos informations ».
+- Pas de conditionnel, sous aucune forme (« pourrait », « ferait », « obtiendrait »…) : écris au présent ou au passé composé. Pas de rumeur, pas de « selon nos informations ».
+- Pas de résultats de sondages : le site les affiche déjà à partir des données officielles.
+- Chaque fait porte sur le candidat lui-même (ce qu'il a dit, fait, annoncé, ou ce qui lui arrive), pas sur un autre candidat.
 - Ton strictement neutre : aucun adjectif de jugement, aucun mot comme « scandale », « polémique », « fustige », « tacle ».
 - Une citation entre guillemets « » doit être recopiée mot pour mot depuis un article.
 - Sujets judiciaires : donne le statut exact (mis en examen n'est pas condamné ; un appel est suspensif).
@@ -97,6 +99,11 @@ def bloc_articles(arts):
     return "\n\n".join(out)
 
 # ---------- Garde-fous codés (ne dépendent pas de l'IA) ----------
+NON_CONDITIONNELS = {"trait", "portrait", "attrait", "retrait", "extrait", "abstrait", "distrait", "soustrait", "parait", "paraît"}
+def conditionnel(lt):
+    """Repère le conditionnel (« ferait », « obtiendraient »…), interdit dans les faits publiés."""
+    return any(m not in NON_CONDITIONNELS for m in re.findall(r"\b\w+r(?:ait|aient)\b", lt))
+
 def controle_fait(f, arts_par_id, mes_ids):
     """Renvoie la raison du rejet, ou None si le fait passe."""
     t, court = f["texte"].strip(), f["court"].strip()
@@ -109,7 +116,8 @@ def controle_fait(f, arts_par_id, mes_ids):
     if len(medias) < (3 if judiciaire else 2): return f"{len(medias)} média(s) seulement" + (" (sujet judiciaire)" if judiciaire else "")
     if not any(arts_par_id[s]["lisible"] for s in src): return "aucune source lisible en entier"
     if any(m in lt for m in CFG["mots_interdits"]): return "mot interdit"
-    if re.search(r"\b(pourrai|serai|aurai)(t|ent)\b", lt): return "conditionnel"
+    if conditionnel(lt): return "conditionnel"
+    if re.search(r"\b(sondage|intentions? de vote)", lt): return "résultat de sondage (déjà affiché par les données officielles)"
     corpus = " ".join(norm(arts_par_id[s]["titre"] + " " + arts_par_id[s]["chapo"] + " " + arts_par_id[s]["texte"]) for s in src)
     for c in re.findall(r"«\s*([^»]{4,})\s*»", t + " " + court):
         if norm(c) not in corpus: return "citation introuvable mot pour mot"
@@ -154,7 +162,7 @@ def maj_agenda(rdv, par_id):
 def controle_texte(t, maxi):
     lt = norm(t)
     return bool(t.strip()) and len(t) <= maxi and not any(m in lt for m in CFG["mots_interdits"]) \
-        and not re.search(r"\b(pourrai|serai|aurai)(t|ent)\b", lt)
+        and not conditionnel(lt)
 
 # ---------- Programme principal ----------
 def main():

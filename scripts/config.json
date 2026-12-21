@@ -1,44 +1,228 @@
 {
  "_note": "Liste blanche des médias (tous bords, presse reconnue). Les flux sont vérifiés à chaque passage : un flux mort est signalé dans le journal, sans bloquer les autres.",
  "medias": [
-  {"nom": "Le Monde", "flux": ["https://www.lemonde.fr/politique/rss_full.xml"]},
-  {"nom": "Le Figaro", "flux": ["https://www.lefigaro.fr/rss/figaro_politique.xml"]},
-  {"nom": "Libération", "flux": ["https://www.liberation.fr/arc/outboundfeeds/rss-all/category/politique/?outputType=xml"]},
-  {"nom": "franceinfo", "flux": ["https://www.francetvinfo.fr/politique.rss"]},
-  {"nom": "20 Minutes", "flux": ["https://www.20minutes.fr/feeds/rss-politique.xml"]},
-  {"nom": "Le Point", "flux": ["https://www.lepoint.fr/politique/rss.xml"]},
-  {"nom": "Le Parisien", "flux": ["https://feeds.leparisien.fr/leparisien/rss/politique"]},
-  {"nom": "Ouest-France", "flux": ["https://www.ouest-france.fr/rss/france"]},
-  {"nom": "Les Échos", "flux": ["https://syndication.lesechos.fr/rss/rss_politique.xml"]},
-  {"nom": "L'Express", "flux": ["https://www.lexpress.fr/arc/outboundfeeds/rss/politique.xml"]},
-  {"nom": "BFMTV", "flux": ["https://www.bfmtv.com/rss/politique/"]},
-  {"nom": "Europe 1", "flux": ["https://www.europe1.fr/rss/politique.xml"]},
-  {"nom": "RFI", "flux": ["https://www.rfi.fr/fr/france/rss"]},
-  {"nom": "France 24", "flux": ["https://www.france24.com/fr/france/rss"]},
-  {"nom": "Public Sénat", "flux": ["https://www.publicsenat.fr/rss.xml"]},
-  {"nom": "La Croix", "flux": ["https://www.la-croix.com/feeds/rss/politique.xml"]},
-  {"nom": "L'Humanité", "flux": ["https://www.humanite.fr/sections/politique/feed"]},
-  {"nom": "Le JDD", "flux": ["https://www.lejdd.fr/rss/politique"]},
-  {"nom": "Valeurs actuelles", "flux": ["https://www.valeursactuelles.com/feeds/rss/politique"]},
-  {"nom": "Marianne", "flux": ["https://www.marianne.net/rss.xml"]},
-  {"nom": "Le HuffPost", "flux": ["https://www.huffingtonpost.fr/politique/rss_headline.xml"]}
+  {
+   "nom": "Le Monde",
+   "flux": [
+    "https://www.lemonde.fr/politique/rss_full.xml"
+   ]
+  },
+  {
+   "nom": "Le Figaro",
+   "flux": [
+    "https://www.lefigaro.fr/rss/figaro_politique.xml"
+   ]
+  },
+  {
+   "nom": "Libération",
+   "flux": [
+    "https://www.liberation.fr/arc/outboundfeeds/rss-all/category/politique/?outputType=xml"
+   ]
+  },
+  {
+   "nom": "franceinfo",
+   "flux": [
+    "https://www.francetvinfo.fr/politique.rss"
+   ]
+  },
+  {
+   "nom": "20 Minutes",
+   "flux": [
+    "https://www.20minutes.fr/feeds/rss-politique.xml"
+   ]
+  },
+  {
+   "nom": "Le Point",
+   "flux": [
+    "https://www.lepoint.fr/politique/rss.xml"
+   ]
+  },
+  {
+   "nom": "Le Parisien",
+   "flux": [
+    "https://feeds.leparisien.fr/leparisien/rss/politique"
+   ]
+  },
+  {
+   "nom": "Ouest-France",
+   "flux": [
+    "https://www.ouest-france.fr/rss/france"
+   ]
+  },
+  {
+   "nom": "Les Échos",
+   "flux": [
+    "https://syndication.lesechos.fr/rss/rss_politique.xml"
+   ]
+  },
+  {
+   "nom": "L'Express",
+   "flux": [
+    "https://www.lexpress.fr/arc/outboundfeeds/rss/politique.xml"
+   ]
+  },
+  {
+   "nom": "BFMTV",
+   "flux": [
+    "https://www.bfmtv.com/rss/politique/"
+   ]
+  },
+  {
+   "nom": "Europe 1",
+   "flux": [
+    "https://www.europe1.fr/rss/politique.xml"
+   ]
+  },
+  {
+   "nom": "RFI",
+   "flux": [
+    "https://www.rfi.fr/fr/france/rss"
+   ]
+  },
+  {
+   "nom": "France 24",
+   "flux": [
+    "https://www.france24.com/fr/france/rss"
+   ]
+  },
+  {
+   "nom": "Public Sénat",
+   "flux": [
+    "https://www.publicsenat.fr/rss.xml"
+   ]
+  },
+  {
+   "nom": "La Croix",
+   "flux": [
+    "https://www.la-croix.com/feeds/rss/politique.xml"
+   ]
+  },
+  {
+   "nom": "L'Humanité",
+   "flux": [
+    "https://www.humanite.fr/sections/politique/feed"
+   ]
+  },
+  {
+   "nom": "Le JDD",
+   "flux": [
+    "https://www.lejdd.fr/rss/politique"
+   ]
+  },
+  {
+   "nom": "Valeurs actuelles",
+   "flux": [
+    "https://www.valeursactuelles.com/feeds/rss/politique"
+   ]
+  },
+  {
+   "nom": "Marianne",
+   "flux": [
+    "https://www.marianne.net/rss.xml"
+   ]
+  },
+  {
+   "nom": "Le HuffPost",
+   "flux": [
+    "https://www.huffingtonpost.fr/politique/rss_headline.xml"
+   ]
+  }
  ],
  "candidats": {
-  "le-pen": {"motifs": ["Marine Le Pen"]},
-  "melenchon": {"motifs": ["Mélenchon", "Melenchon"]},
-  "lisnard": {"motifs": ["Lisnard"]},
-  "glucksmann": {"motifs": ["Glucksmann"]},
-  "philippe": {"motifs": ["Édouard Philippe", "Edouard Philippe"]},
-  "attal": {"motifs": ["Gabriel Attal", "Attal"]},
-  "retailleau": {"motifs": ["Retailleau"]},
-  "zemmour": {"motifs": ["Zemmour"]}
+  "le-pen": {
+   "motifs": [
+    "Marine Le Pen"
+   ]
+  },
+  "melenchon": {
+   "motifs": [
+    "Mélenchon",
+    "Melenchon"
+   ]
+  },
+  "lisnard": {
+   "motifs": [
+    "Lisnard"
+   ]
+  },
+  "glucksmann": {
+   "motifs": [
+    "Glucksmann"
+   ]
+  },
+  "philippe": {
+   "motifs": [
+    "Édouard Philippe",
+    "Edouard Philippe"
+   ]
+  },
+  "attal": {
+   "motifs": [
+    "Gabriel Attal",
+    "Attal"
+   ]
+  },
+  "retailleau": {
+   "motifs": [
+    "Retailleau"
+   ]
+  },
+  "zemmour": {
+   "motifs": [
+    "Zemmour"
+   ]
+  }
  },
  "fenetre_heures": 48,
- "max_articles_par_candidat": 12,
- "texte_max_caracteres": 7000,
+ "max_articles_par_candidat": 6,
+ "texte_max_caracteres": 4000,
  "texte_min_lisible": 900,
- "termes_judiciaires": ["condamn", "mis en examen", "mise en examen", "accus", "fraude", "détournement", "inculp", "garde à vue", "plainte", "enquête judiciaire", "perquisition", "corruption", "harcèlement", "agression", "viol", "escroquerie", "procès"],
- "mots_interdits": ["scandale", "scandaleu", "honteu", "honte", "catastroph", "désastre", "lamentable", "pathétique", "ridicule", "génial", "brillant", "magistral", "humili", "fiasco", "naufrage", "dérapage", "polémique", "clash", "tacle", "étrill", "fustig", "cingl", "torpill", "coup de massue", "coup dur"],
- "modele": "claude-opus-5-5",
+ "termes_judiciaires": [
+  "condamn",
+  "mis en examen",
+  "mise en examen",
+  "accus",
+  "fraude",
+  "détournement",
+  "inculp",
+  "garde à vue",
+  "plainte",
+  "enquête judiciaire",
+  "perquisition",
+  "corruption",
+  "harcèlement",
+  "agression",
+  "viol",
+  "escroquerie",
+  "procès"
+ ],
+ "mots_interdits": [
+  "scandale",
+  "scandaleu",
+  "honteu",
+  "honte",
+  "catastroph",
+  "désastre",
+  "lamentable",
+  "pathétique",
+  "ridicule",
+  "génial",
+  "brillant",
+  "magistral",
+  "humili",
+  "fiasco",
+  "naufrage",
+  "dérapage",
+  "polémique",
+  "clash",
+  "tacle",
+  "étrill",
+  "fustig",
+  "cingl",
+  "torpill",
+  "coup de massue",
+  "coup dur"
+ ],
+ "modele": "claude-sonnet-5-5",
  "effort": "medium"
 }
