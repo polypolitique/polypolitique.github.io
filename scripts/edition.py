@@ -52,7 +52,7 @@ Règles absolues :
 - Uniquement des faits établis : qui a dit ou fait quoi, et quand. Pas d'interprétation, pas de pronostic.
 - Pas de conditionnel, sous aucune forme (« pourrait », « ferait », « obtiendrait »…) : écris au présent ou au passé composé. Pas de rumeur, pas de « selon nos informations ».
 - Pas de résultats de sondages : le site les affiche déjà à partir des données officielles.
-- Chaque fait porte sur le candidat lui-même (ce qu'il a dit, fait, annoncé, ou ce qui lui arrive), pas sur un autre candidat.
+- Chaque fait porte sur le candidat lui-même (ce qu'il a dit, fait, annoncé, ou ce qui lui arrive), pas sur une autre personne : commence la phrase par son nom.
 - Ton strictement neutre : aucun adjectif de jugement, aucun mot comme « scandale », « polémique », « fustige », « tacle ».
 - Une citation entre guillemets « » doit être recopiée mot pour mot depuis un article.
 - Sujets judiciaires : donne le statut exact (mis en examen n'est pas condamné ; un appel est suspensif).
@@ -104,10 +104,16 @@ def conditionnel(lt):
     """Repère le conditionnel (« ferait », « obtiendraient »…), interdit dans les faits publiés."""
     return any(m not in NON_CONDITIONNELS for m in re.findall(r"\b\w+r(?:ait|aient)\b", lt))
 
-def controle_fait(f, arts_par_id, mes_ids):
+def sujet_ok(texte, nom):
+    """Le fait doit parler du candidat : son nom (ou « Il »/« Elle ») apparaît dans les premiers mots."""
+    debut = norm(texte).lower()[:60]
+    return norm(nom.split(" ", 1)[-1]).lower() in debut or debut.startswith(("il ", "elle "))
+
+def controle_fait(f, arts_par_id, mes_ids, nom=None):
     """Renvoie la raison du rejet, ou None si le fait passe."""
     t, court = f["texte"].strip(), f["court"].strip()
     if not (20 <= len(t) <= 240) or not (8 <= len(court) <= 110): return "longueur"
+    if nom and not sujet_ok(t, nom): return "le fait ne porte pas sur le candidat"
     src = [s for s in dict.fromkeys(f["sources"]) if s in mes_ids]
     if len(src) != len(set(f["sources"])): return "source inconnue"
     medias = {arts_par_id[s]["media"] for s in src}
@@ -205,7 +211,7 @@ seulement si la date ET l'heure sont données par AU MOINS DEUX articles de méd
         out = R1.get(f"faits-{cid}") or {"faits": [], "titres": []}
         ids = {a["id"] for a in mes[cid]}; ok = []
         for i, f in enumerate(out["faits"][:3]):
-            raison = controle_fait(f, par_id, ids)
+            raison = controle_fait(f, par_id, ids, noms[cid])
             if raison: journal["rejets"].append([cid, f["texte"], raison]); continue
             f["id"] = f"{cid}-{i}"; ok.append(f)
         retenus[cid] = (ok, [t for t in out["titres"] if t in ids][:3])
@@ -246,7 +252,10 @@ Au moindre doute, mets false et explique en une phrase.""", SCHEMA_VERIF, mod_v)
         x = X[c["id"]]
         if faits:
             c["s"] = " ".join(f["texte"] for f in faits[:2]); x["k"] = faits[0]["court"]; x["kd"] = aujourdhui.isoformat()
-        elif x.get("kd") and (aujourdhui - dt.date.fromisoformat(x["kd"])).days <= 3:
+        elif x.get("kd") and (aujourdhui - dt.date.fromisoformat(x["kd"])).days <= 3 \
+                and not conditionnel(norm(c["s"] + " " + x.get("k", ""))) \
+                and not re.search(r"\b(sondage|intentions? de vote)", norm(c["s"] + " " + x.get("k", ""))) \
+                and sujet_ok(c["s"], c["n"]):
             pass    # pas de fait nouveau : on garde ceux des 3 derniers jours (la date de mise à jour reste affichée)
         else:
             c["s"] = RIEN; x["k"] = "Rien de nouveau aujourd'hui."; x.pop("kd", None)
@@ -266,7 +275,7 @@ Au moindre doute, mets false et explique en une phrase.""", SCHEMA_VERIF, mod_v)
 Dernier sondage (1er tour) : {sond}
 
 Rédige :
-- « titre » : le titre du jour, 60 caractères au plus, factuel, sans point final, qui ne favorise aucun candidat.
+- « titre » : le titre du jour, 60 caractères au plus, factuel, sans point final, qui nomme au moins un candidat suivi et ne favorise aucun candidat.
 - « chapeau » : 2 phrases simples (300 caractères au plus) pour un lecteur qui découvre la politique.
 - « chapeau_expert » : 2 phrases (300 caractères au plus) pour un lecteur averti.
 - « bouge » : de 3 à 5 faits parmi la liste, recopiés exactement dans « fait » (texte du fait, sans l'id), chacun avec
@@ -294,7 +303,8 @@ reste neutre et n'ajoute aucune information extérieure.""", SCHEMA_VERIF, mod_v
     titre_secours = "Présidentielle 2027 : l'essentiel du jour"
     lead_secours = (f"La présidentielle aura lieu au printemps 2027. Dans le dernier [[sondage|sondage]], {tete[0]['n']} est en tête "
                     f"({tete[0]['v']} %), devant {tete[1]['n']} ({tete[1]['v']} %) et {tete[2]['n']} ({tete[2]['v']} %).")
-    ED["titre"] = une["titre"].strip().rstrip(".") if une and "titre" in ok_ids and controle_texte(une["titre"], 60) else titre_secours
+    cite_candidat = lambda t: any(norm(c["n"].split(" ", 1)[-1]).lower() in norm(t).lower() for c in C)   # le titre et le chapeau parlent des candidats suivis
+    ED["titre"] = une["titre"].strip().rstrip(".") if une and "titre" in ok_ids and controle_texte(une["titre"], 60) and cite_candidat(une["titre"]) else titre_secours
     LV["lead"]["d"] = une["chapeau"] if une and "chapeau" in ok_ids and controle_texte(une["chapeau"], 300) else lead_secours
     LV["lead"]["e"] = une["chapeau_expert"] if une and "chapeau_expert" in ok_ids and controle_texte(une["chapeau_expert"], 300) else LV["lead"]["d"]
     textes = {f["texte"]: (cid, f) for cid, f in tous}
