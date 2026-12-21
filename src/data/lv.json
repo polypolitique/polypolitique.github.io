@@ -1,7 +1,7 @@
 {
  "lead": {
-  "d": "Un sondage Toluna Harris Interactive, réalisé du 15 au 17 décembre, place Marine Le Pen en tête du premier tour avec plus de 30 %. Jean-Luc Mélenchon (18 à 19 %) et David Lisnard (17 à 18 %) la suivent.",
-  "e": "Dans l'enquête Toluna Harris Interactive pour M6, RTL et L'Express, Le Pen est à 50/50 face à Lisnard au second tour et à 66 % contre 34 % face à Mélenchon. Le 20 décembre, Matthieu Pigasse a renoncé à être candidat."
+  "d": "Le 20 décembre, Matthieu Pigasse a annoncé renoncer à être candidat. Il prône une « coalition » à gauche menée par Jean-Luc Mélenchon.",
+  "e": "Matthieu Pigasse a annoncé le 20 décembre qu'il renonce à être candidat. Il prône une « coalition » à gauche menée par Jean-Luc Mélenchon."
  },
  "W": {
   "le-pen": {
@@ -39,6 +39,13 @@
  },
  "CH": [
   [
+   "21 déc.",
+   "Le 20 décembre, Matthieu Pigasse a annoncé renoncer à être candidat. Il prône une « coalition » à gauche menée par Jean-Luc Mélenchon.",
+   "melenchon",
+   "Matthieu Pigasse ne se présente pas. Il défend l'idée d'une coalition à gauche, avec Jean-Luc Mélenchon à sa tête.",
+   "Matthieu Pigasse renonce à une candidature le 20 décembre. Il plaide pour une « coalition » à gauche conduite par Jean-Luc Mélenchon."
+  ],
+  [
    "18 déc.",
    "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann.",
    "glucksmann",
@@ -65,13 +72,6 @@
    "le-pen",
    "Marine Le Pen a été condamnée en appel à une peine d'[[inéligibilité|ineligibilite]]. Si la Cour de cassation la confirme, elle ne pourra pas se présenter.",
    "Revers procédural : le Conseil constitutionnel ne sera pas saisi. Tout se jouera sur le pourvoi au fond, examiné le 4 mars 2027."
-  ],
-  [
-   "16 déc.",
-   "Sondage Ifop : au [[second tour|second-tour]], Le Pen et Lisnard sont à 51/49.",
-   "lisnard",
-   "Avec une [[marge d'erreur|marge]] de 2 à 3 points, impossible de dire qui gagnerait aujourd'hui : c'est un match nul.",
-   "Lisnard est le seul à faire jeu égal avec Le Pen : dans la même enquête, elle bat Philippe 57/43 et Glucksmann 55/45."
   ]
  ],
  "TH": {
@@ -141,5 +141,17 @@
    "Réforme des retraites de 2023",
    "Réforme qui a repoussé l'âge légal de départ à la retraite de 62 à 64 ans, adoptée en 2023 malgré une forte contestation."
   ]
+ },
+ "DS": {
+  "i": "Harris",
+  "per": "15-17 déc.",
+  "fin": "17 déc.",
+  "finl": "17 décembre",
+  "an": "2026",
+  "n": 2059,
+  "url": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+  "com": "RTL",
+  "prev": "3 déc.",
+  "prevl": "3 décembre"
  }
 }
