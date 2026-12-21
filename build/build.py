@@ -66,7 +66,7 @@ if "github.io" not in BASE:   # nom de domaine personnel : GitHub Pages le lit d
 # CSS et JS partagés (mis en cache d'une page à l'autre)
 # CSS : gardé en ligne (27 Ko, évite une requête bloquante, meilleur LCP) ; copie de référence dans style.css
 m=re.search(r"<style>(.*?)</style>",s,re.S);open(f"{OUT}/style.css","w",encoding="utf-8").write(m.group(1))
-CSP="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"
+CSP="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://polypolitique.goatcounter.com; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"
 s=s.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="'+CSP+'">',1)
 m0=s.find('<script id="thm">');m1=s.find("</script>",m0)
 assert m0>0,"script thm introuvable"

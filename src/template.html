@@ -512,7 +512,7 @@ table.it{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric
     <p><b>Éditeur :</b> Polypolitique, site personnel et non professionnel. Son auteur a choisi de rester anonyme, comme le permet l'article 1-1 de la loi pour la confiance dans l'économie numérique (LCEN) ; ses éléments d'identification sont détenus par le bureau d'enregistrement du nom de domaine (OVHcloud). Contact, y compris pour exercer un droit de réponse : <a href="mailto:contact@polypolitique.com">contact@polypolitique.com</a>.</p>
     <p><b>Hébergeur :</b> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
     <p><b>Sondages :</b> pour chaque sondage cité, le site indique l'institut, le commanditaire quand il est connu, les dates d'enquête et la taille de l'échantillon, et renvoie à la notice déposée auprès de la <a href="https://www.commission-des-sondages.fr/notices/" target="_blank" rel="noopener">Commission des sondages</a>, qui détaille la méthode et les questions posées. Aucun sondage n'est publié la veille ni le jour du scrutin.</p>
-    <p><b>Données personnelles :</b> aucune. Vos réponses aux tests et vos pronostics restent sur votre appareil, ne sont jamais envoyés ni enregistrés ailleurs. Pas de cookie publicitaire, pas de mesure d'audience nominative. Comme tout hébergeur, GitHub peut conserver des journaux techniques de connexion (dont l'adresse IP) pour assurer la sécurité du service, aux États-Unis, dans le cadre du Data Privacy Framework UE-États-Unis.</p>
+    <p><b>Données personnelles :</b> aucune. Vos réponses aux tests et vos pronostics restent sur votre appareil, ne sont jamais envoyés ni enregistrés ailleurs. Pas de cookie, pas de publicité. La fréquentation est mesurée de façon anonyme avec <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">GoatCounter</a> (nombre de pages vues, site de provenance, taille d'écran), sans cookie ni adresse IP conservée. Comme tout hébergeur, GitHub peut conserver des journaux techniques de connexion (dont l'adresse IP) pour assurer la sécurité du service, aux États-Unis, dans le cadre du Data Privacy Framework UE-États-Unis.</p>
     <p><b>Photos :</b> Wikimedia Commons, sous licences libres, auteurs crédités en bas de page.</p>
   </div>
 </section>
@@ -905,6 +905,8 @@ $("tkp").addEventListener("click",ev=>{const b=ev.currentTarget,p=b.getAttribute
 
 /* Pro : dates de mise à jour, équilibre, corrections */
 const ED=__DATA_ED__,UPD=__DATA_UPD__;
+// Mesure d'audience GoatCounter : sans cookie ni donnée personnelle, seulement sur le vrai site (ni aperçu, ni pré-rendu)
+{const d=SITE.replace(/^www\./,"");if(PATHMODE&&location.hostname.replace(/^www\./,"")===d&&!navigator.webdriver){const q=(k,v)=>k+"="+encodeURIComponent(v);(new Image()).src="https://polypolitique.goatcounter.com/count?"+[q("p",location.pathname),q("t",document.title),q("r",document.referrer),q("s",[screen.width,screen.height,devicePixelRatio||1].join(",")),q("rnd",Math.random().toString(36).slice(2))].join("&")}}
 Object.entries(UPD).forEach(([id,d])=>{const sec=$(id);if(!sec||sec.querySelector(".upd"))return;const h=sec.querySelector("h2");const p=`<p class="upd">Mis à jour le ${e(d)}</p>`;if(h)h.insertAdjacentHTML("afterend",p);else sec.insertAdjacentHTML("afterbegin",`<div class="wrap">${p}</div>`)});
 {const since="2026-12-01",row=c=>{const ag=[...AG.next,...AG.past].filter(a=>a[1].split(",").includes(c.id)&&a[0]>=since);
   const sq=QZ.filter(q=>q.p&&q.p[c.id]).length;
