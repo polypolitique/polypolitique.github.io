@@ -1,0 +1,30 @@
+name: Contrôle des liens (hebdo)
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: quotidien
+  cancel-in-progress: false
+jobs:
+  liens:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/liens.py
+      - name: Garder les liens réparés
+        run: |
+          git config user.name "polypolitique-bot"
+          git config user.email "polypolitique-bot@users.noreply.github.com"
+          git add src/data
+          git diff --cached --quiet || (git commit -m "Liens réparés (archives) $(date +%F)" && git push)
+      - name: Prévenir s'il reste quelque chose à faire
+        if: hashFiles('travail/alertes.txt') != ''
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh api repos/${{ github.repository }}/issues -f title="Polypolitique : à regarder ($(date +%F))" -F body=@travail/alertes.txt
