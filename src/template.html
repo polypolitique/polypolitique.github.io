@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2032%2032%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22lg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230071e3%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235e5ce6%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22url%28%23lg%29%22/%3E%3Crect%20x%3D%227%22%20y%3D%2216%22%20width%3D%224%22%20height%3D%229%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.7%22/%3E%3Crect%20x%3D%2214%22%20y%3D%227%22%20width%3D%224%22%20height%3D%2218%22%20rx%3D%222%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2221%22%20y%3D%2212%22%20width%3D%224%22%20height%3D%2213%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.85%22/%3E%3C/svg%3E">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://polypolitique.fr/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<script id="thm">try{const t=localStorage.getItem("pp-theme");if(t==="light"||t==="dark")document.documentElement.style.colorScheme=t}catch(e){}</script>
+<meta property="og:url" content="https://polypolitique.fr/">
+<meta property="og:site_name" content="Polypolitique">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://polypolitique.fr/#site", "url": "https://polypolitique.fr/", "name": "Polypolitique", "inLanguage": "fr-FR", "description": "Présidentielle 2027 : sondages, programmes comparés et test pour savoir de quel candidat vous êtes proche."}, {"@type": "Organization", "@id": "https://polypolitique.fr/#org", "name": "Polypolitique", "url": "https://polypolitique.fr/", "logo": "https://polypolitique.fr/logo.png"}, {"@type": "ItemList", "name": "Principaux candidats à l'élection présidentielle française de 2027", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Person", "name": "Marine Le Pen", "affiliation": {"@type": "PoliticalParty", "name": "Rassemblement national"}, "url": "https://polypolitique.fr/candidat/le-pen"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Person", "name": "Jean-Luc Mélenchon", "affiliation": {"@type": "PoliticalParty", "name": "La France insoumise"}, "url": "https://polypolitique.fr/candidat/melenchon"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Person", "name": "David Lisnard", "affiliation": {"@type": "PoliticalParty", "name": "Nouvelle Énergie"}, "url": "https://polypolitique.fr/candidat/lisnard"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Person", "name": "Raphaël Glucksmann", "affiliation": {"@type": "PoliticalParty", "name": "Place publique"}, "url": "https://polypolitique.fr/candidat/glucksmann"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Person", "name": "Édouard Philippe", "affiliation": {"@type": "PoliticalParty", "name": "Horizons"}, "url": "https://polypolitique.fr/candidat/philippe"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Person", "name": "Gabriel Attal", "affiliation": {"@type": "PoliticalParty", "name": "Renaissance"}, "url": "https://polypolitique.fr/candidat/attal"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Person", "name": "Bruno Retailleau", "affiliation": {"@type": "PoliticalParty", "name": "Les Républicains"}, "url": "https://polypolitique.fr/candidat/retailleau"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Person", "name": "Éric Zemmour", "affiliation": {"@type": "PoliticalParty", "name": "Reconquête"}, "url": "https://polypolitique.fr/candidat/zemmour"}}]}, {"@type": "Event", "name": "Élection présidentielle française de 2027, premier tour", "startDate": "2027-04-18", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Country", "name": "France"}}]}</script>
+<title>Présidentielle 2027 : sondages, programmes, test · Polypolitique</title>
+<meta name="description" content="Présidentielle 2027 : le dernier sondage de chaque candidat, leurs programmes comparés et sourcés, un test pour savoir de qui vous êtes proche. Indépendant, gratuit, sans publicité.">
+<meta name="claude:search" content="Prototype d'un site d'actualités sur les principaux candidats à la présidentielle française de 2027. Photo et fiche express par candidat, dernier sondage avec son évolution, page par candidat avec la courbe de ses sondages, agenda télé, comparateur de programmes, quiz « Qui a dit ça ? » et carte du jour à partager, duels de second tour, résumé de ce qui a bougé, Bourse des candidats, jeu de pronostics et deux niveaux de lecture, pour qui découvre la politique ou la suit de près. Style épuré façon fiche produit : fond gris clair, cartes blanches arrondies, accent bleu.">
+<meta property="og:title" content="Polypolitique · Présidentielle 2027, l'essentiel du jour">
+<meta property="og:description" content="Le dernier sondage, ce qu'il faut retenir sur chaque candidat et où les voir. Indépendant, sans publicité.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://polypolitique.fr/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f5f7,#000);--card:light-dark(#fff,#1c1c1e);--ink:light-dark(#1d1d1f,#f5f5f7);--mute:light-dark(#6e6e73,#98989d);--blue:light-dark(#0066cc,#2997ff);--red:light-dark(#d70015,#ff453a);--green:light-dark(#1d7a35,#30d158);--soft:light-dark(#e8e8ed,#2c2c2e);--fill:light-dark(#f5f5f7,#2c2c2e);--glass:light-dark(rgba(245,245,247,.78),rgba(0,0,0,.72))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif;font-weight:700;line-height:1.07;letter-spacing:-.02em;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(24px,3.6vw,52px);padding-inline:max(5vw,16px)}.band.pt{padding-top:clamp(24px,3.6vw,52px)!important}.band.alt{background:light-dark(#e8e8ed,#141416)}
+.wrap{max-width:1120px;margin:0 auto}
+header{position:sticky;top:0;z-index:3;background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--soft)}
+header .wrap{display:flex;align-items:center;gap:12px 24px;min-height:52px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-size:19px;font-weight:600;letter-spacing:-.01em}
+.logo svg{width:26px;height:26px;flex:none}.logo b{color:var(--blue);font-weight:700}.lgt{display:flex;flex-direction:column;line-height:1.1}.tag{font:italic 400 12.5px/1.2 "Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;color:var(--mute);letter-spacing:.01em;margin-top:2px;white-space:nowrap}@media(max-width:420px){.tag{font-size:11px}}@media(max-width:380px){.tag{font-size:10.2px;letter-spacing:0}}@media(max-width:340px){.tag{display:none}}
+.ticker{position:relative}.tkp{position:absolute;right:0;top:0;bottom:0;min-height:0;padding:0 12px;border-radius:0;background:light-dark(var(--ink),#1c1c1e);color:light-dark(var(--bg),var(--ink));font-size:11px;letter-spacing:-1px;box-shadow:-12px 0 12px light-dark(var(--ink),#1c1c1e)}.ticker.paused .tk{animation-play-state:paused}
+.cta{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:4px 0 18px}.cta a{font-size:14px;display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 15px;white-space:nowrap;border-radius:99px;font-weight:600;text-decoration:none;background:var(--blue);color:#fff}.cta a.ghost2{background:var(--card);color:var(--blue)}@media(max-width:700px){.cta{flex-wrap:nowrap;gap:6px}.cta a{font-size:13px;padding:0 11px;min-height:34px}}
+.intro h1.kick{font-size:15px;line-height:1.45;max-width:none;font-weight:500;color:var(--mute);margin:0 0 6px;letter-spacing:0}.kick b{color:var(--blue)}.headline{font-size:clamp(24px,3.4vw,38px);line-height:1.12;letter-spacing:-.025em;font-weight:700;margin:0 auto 10px;max-width:24ch}
+.pg dt a{color:inherit;text-decoration:none}.pg dt a:hover{color:var(--blue)}
+.thb{order:3;flex:none;min-height:36px;width:36px;padding:0;border-radius:50%;background:var(--fill);color:var(--ink);display:grid;place-items:center}.thb:hover{color:var(--blue)}header nav.scroll{order:2}
+@media(max-width:700px){.thb{order:1;margin-left:auto}}
+.sm{display:none}@media(max-width:700px){.lg{display:none}.sm{display:inline}header .wrap{flex-wrap:wrap;row-gap:0}header nav.scroll{width:100%;margin:0 0 6px;justify-content:space-between;gap:8px}header nav.scroll a{font-size:13px}}
+footer .wrap.fnav{display:grid;justify-content:stretch;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px 28px;margin:6px auto 22px}.fnav div{display:flex;flex-direction:column;gap:7px}.fnav b{color:var(--ink);font-size:13px;margin-bottom:2px}#fcand,#fth{display:contents}.fnav a{text-decoration:none;min-height:0;padding:2px 0;line-height:1.4}.fnav a:hover{color:var(--blue)}
+.pagehead .wrap{text-align:center}.pagehead .lead2{margin-inline:auto;max-width:62ch}
+body[data-page="programmes"] #programmes>.wrap>h2.sh{display:none}[data-page="actus"] #actus>.wrap>h2.sh{display:none}
+.sh+.upd,.method h2+.upd{text-align:center}.pagehead{padding-bottom:0}.pagehead h1{font-size:clamp(24px,3vw,34px);letter-spacing:-.02em;margin:6px 0 4px}.crumb{display:block;margin:0;font-size:13px;color:var(--mute)}.crumb a{color:var(--blue);text-decoration:none}
+.xgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}.xc{display:flex;flex-direction:column;gap:6px;background:var(--card);border-radius:22px;padding:22px;text-decoration:none;color:inherit;transition:transform .2s}.xc:hover{transform:translateY(-3px)}.xc b{font-size:20px}.xc span{color:var(--mute);font-size:15px;flex:1}.xc u{color:var(--blue);text-decoration:none;font-weight:600;font-size:15px}
+#mnav a[aria-current="page"]{color:var(--blue);font-weight:600}
+.fnav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;margin-bottom:10px}.fnav a{color:var(--mute)}#fcand{display:contents}
+@media(prefers-reduced-motion:reduce){.xc{transition:none}.xc:hover{transform:none}}
+.skiplink{position:absolute;left:12px;top:-60px;z-index:99;background:var(--blue);color:#fff;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:600}.skiplink:focus{top:12px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.faq{max-width:820px}.faq details{background:var(--card);border-radius:18px;padding:4px 22px;margin-bottom:10px}.faq summary{cursor:pointer;list-style:none;padding:14px 0;display:flex;justify-content:space-between;gap:12px;align-items:center}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font-size:24px;color:var(--blue);flex:none;transition:transform .2s}.faq details[open] summary::after{transform:rotate(45deg)}.faq h3{font-size:18px;margin:0}.faq p,.faq li{color:var(--mute);font-size:16px;line-height:1.55}.faq p{margin:0 0 16px}.faq a{color:var(--blue)}.faq ul{margin:0 0 16px;padding-left:20px}
+.upd{font-size:12px;color:var(--mute);margin:2px 0 12px;letter-spacing:.01em}
+.bal{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}.bal th,.bal td{padding:6px 8px;border-bottom:1px solid var(--soft);text-align:left}.bal td:not(:first-child),.bal th:not(:first-child){text-align:right}
+.corr li{margin-bottom:8px;font-size:14px;color:var(--mute);line-height:1.5}.corr b{color:var(--ink)}
+.legal h3{font-size:16px;margin:14px 0 4px}.legal ol{padding-left:20px;margin:0 0 8px}.legal ol li{font-size:14px;color:var(--mute);line-height:1.5;margin-bottom:6px}.legal ol b{color:var(--ink)}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{text-decoration:none;font-size:14px;color:var(--mute);padding:14px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+.proto{font-size:13px;color:var(--mute);padding:10px max(5vw,16px);text-align:center}
+.intro{text-align:center}
+.date{color:var(--mute);font-size:15px;font-weight:500;margin-bottom:10px}
+.intro h1{font-size:clamp(24px,3vw,34px);max-width:18ch;margin:0 auto 16px}
+.lead{max-width:64ch;margin:0 auto;font-size:clamp(15px,1.2vw,17px);color:var(--mute);line-height:1.45}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px}
+.tile{display:flex;flex-direction:column;background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.06);transition:transform .25s ease,box-shadow .25s ease}
+.tile:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.1)}
+.tile img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 18%;display:block;background:var(--fill)}
+.tb{padding:16px 18px 20px;display:flex;flex-direction:column;flex:1}
+.tile h3{font-size:22px}
+.tile h3 a{text-decoration:none}.tile h3 a:hover{color:var(--blue)}
+.tp{color:var(--mute);font-size:14px;margin:2px 0 6px}
+.tile dl{margin:0;font-size:14.5px;line-height:1.42}
+.tile dt{font-size:12.5px;font-weight:600;color:var(--mute);margin-top:12px}
+.tile dd{margin:2px 0 0}
+.na{color:var(--mute)}
+.up{color:var(--green)}.down{color:var(--red)}.flat{color:var(--mute)}
+.key{background:var(--fill);border-radius:12px;padding:10px 12px;margin-top:6px!important;font-weight:500}
+.thr{font-size:13px;color:var(--mute);margin:14px 0 0;line-height:1.45}
+.polls{background:var(--card);border-radius:22px;padding:clamp(20px,3vw,36px);max-width:820px;margin:0 auto;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.polls h2{font-size:clamp(21px,2.2vw,26px);margin-bottom:8px}
+.polls .src{color:var(--mute);font-size:14px;margin:0 0 18px}
+.polls .src a{color:var(--blue);text-decoration:none}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3em 4.4em;align-items:center;gap:12px;padding:7px 0;text-decoration:none}
+.row:hover .nm,.row:focus-visible .nm{color:var(--blue)}
+.nm{font-weight:500;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:10px;background:var(--fill);border-radius:99px;overflow:hidden}
+.bar span{display:block;height:100%;border-radius:99px;background:var(--blue)}
+.pct{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.dlt{text-align:right;font-size:14px;font-weight:600;white-space:nowrap}
+.filters{position:sticky;top:52px;z-index:2;background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);padding-block:10px}
+.filters .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.filters button{flex:none;font:500 14px -apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:99px;background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.filters button:focus-visible,nav a:focus-visible,.row:focus-visible,.news a:focus-visible,.tile a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.card{background:var(--card);border-radius:22px;padding:22px 22px 18px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.card[hidden]{display:none}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.card h3{font-size:24px}
+.big{font-size:28px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.meta{color:var(--mute);font-size:14px;margin:4px 0 14px}
+.meta b{font-weight:600;color:var(--ink)}
+.flag{color:var(--red);font-weight:500}
+.sum{background:var(--fill);border-radius:14px;padding:12px 14px;margin:0 0 10px;font-size:15px}
+.sum small{display:block;color:var(--mute);font-size:12.5px;font-weight:600;margin-bottom:4px}
+.news{list-style:none;margin:0;padding:0}
+.news li{padding:10px 0;border-bottom:1px solid var(--soft)}
+.news li:last-child{border:0}
+.news a{text-decoration:none;font-weight:500;font-size:15.5px}
+.news a:hover{color:var(--blue)}
+.news .s{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.method .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.method h2{grid-column:1/-1;font-size:clamp(22px,2.6vw,30px);text-align:center;margin-bottom:10px}
+.method .wrap>div{background:var(--card);border-radius:22px;padding:22px}
+.method h3{font-size:19px;margin-bottom:6px}
+.method p{margin:0;font-size:15px;color:var(--mute)}
+.credits{display:block!important;font-size:12px;color:var(--mute);margin-top:10px}
+.credits a{color:inherit}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+@media(max-width:520px){.row{grid-template-columns:7em minmax(0,1fr) 2.8em 4em}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+nav.scroll{overflow-x:auto;scrollbar-width:none;gap:18px}
+nav.scroll a{flex:none}
+.sh{font-size:clamp(22px,2.6vw,30px);text-align:center;margin-bottom:16px}
+.lead2{font-size:16px;color:var(--mute);margin:8px 0 18px;max-width:52ch}
+button{font:600 15px -apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;min-height:44px;padding:0 20px;border:0;border-radius:99px;background:var(--blue);color:#fff;cursor:pointer}
+button.ghost{background:var(--fill);color:var(--ink)}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.share{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:28px;align-items:center;background:var(--card);border-radius:22px;padding:clamp(20px,3vw,36px);box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.share h2{font-size:clamp(21px,2.2vw,26px)}
+.share img{width:100%;height:auto;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+@media(max-width:760px){.share{grid-template-columns:minmax(0,1fr)}}
+.ag{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.box{background:var(--card);border-radius:22px;padding:22px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.box h3{font-size:20px;margin-bottom:6px}
+.agl{list-style:none;margin:0;padding:0}
+.agl li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--soft)}
+.agl li:last-child{border:0}
+.agl time{font-weight:600;font-size:14px;line-height:1.3}
+.agl time small{display:block;color:var(--mute);font-weight:500}
+.agl b{font-weight:600}
+.agl span{display:block;color:var(--mute);font-size:14px}
+.seg{display:flex;gap:6px;background:var(--fill);border-radius:99px;padding:4px;width:max-content;max-width:100%;margin:0 auto 20px;overflow-x:auto}
+.seg button{background:transparent;color:var(--ink);font-weight:500;flex:none}
+.seg button[aria-selected=true]{background:var(--card);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.cmp{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.cmp>a{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:start;background:var(--card);border-radius:18px;padding:14px;text-decoration:none;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.cmp img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:top}
+.cmp>a b{display:block;font-size:15px}
+.cmp>a span{font-size:14.5px;line-height:1.4}
+.quiz,.letter{background:var(--card);border-radius:22px;padding:clamp(22px,4vw,48px);text-align:center;max-width:820px;margin:0 auto;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.quiz h2,.letter h2{font-size:clamp(22px,2.6vw,30px)}
+.qn{color:var(--mute);font-size:14px;margin:6px 0 0}
+blockquote{font-size:clamp(20px,2.4vw,26px);font-weight:600;letter-spacing:-.01em;margin:18px auto 22px;max-width:30ch;line-height:1.3}
+.qa{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.qa button{background:var(--fill);color:var(--ink)}
+.qa button.ok{background:var(--green);color:#fff}.qa button.ko{background:var(--red);color:#fff}
+.qr{min-height:1.5em;margin:16px 0 10px;font-weight:500}
+.qr a{color:var(--blue)}
+.letter .lead2{margin:10px auto 14px}
+.soon{display:inline-block;background:var(--fill);border-radius:99px;padding:10px 18px;font-weight:600;margin:0}
+.back{display:inline-block;color:var(--blue);text-decoration:none;font-weight:500;padding:10px 0}
+.cv{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:700px){.cv{grid-template-columns:minmax(0,1fr)}.cv img{max-width:260px}}
+.cv img{width:100%;border-radius:22px;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.cv h1{font-size:clamp(28px,3.4vw,40px)}
+.kpi{display:flex;flex-wrap:wrap;gap:12px 28px;margin:16px 0}
+.kpi div{font-size:14px;color:var(--mute)}
+.kpi b{display:block;font-size:30px;color:var(--ink);letter-spacing:-.02em}
+.chart{background:var(--card);border-radius:22px;padding:22px;box-shadow:0 2px 12px rgba(0,0,0,.06);margin-top:24px}
+.chart h2,.pg h2{font-size:24px;margin-bottom:4px}
+.chart svg{display:block;width:100%;height:260px;margin-top:10px}
+.pg{margin-top:24px}
+.pg dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:12px 0 0}
+.pg dl>div{background:var(--card);border-radius:18px;padding:16px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.pg dt{font-size:13px;font-weight:600;color:var(--mute)}
+.pg dd{margin:4px 0 0;font-size:15px}
+.chg{background:var(--card);border-radius:22px;padding:18px 22px;max-width:720px;margin:26px auto 0;text-align:left;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.chg h2{font-size:19px;margin-bottom:4px}
+.chg ul{list-style:none;margin:0;padding:0}
+.chg li{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--soft);font-size:15px}
+.chg li:last-child{border:0}
+.chg time{color:var(--mute);font-weight:600;font-size:14px}
+.chg a{text-decoration:none}.chg a:hover{color:var(--blue)}
+.upd{font-size:13px;color:var(--mute);margin:14px 0 0}
+.duel{padding:10px 0;border-bottom:1px solid var(--soft)}
+.duel:last-child{border:0}
+.dn{display:flex;justify-content:space-between;gap:12px;font-size:15px;font-weight:500;margin-bottom:6px}
+.dn span:last-child{text-align:right}
+.db{display:flex;height:12px;border-radius:99px;overflow:hidden;background:var(--fill)}
+.db span:first-child{background:var(--blue)}.db span:last-child{background:light-dark(#a1a1a6,#636366)}
+.dm{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:4px}
+.dm b{color:var(--ink);font-size:15px}
+.logo{flex:none}nav.scroll{flex:0 1 auto;min-width:0}
+@media(max-width:700px){.tile img{aspect-ratio:1/1}}
+.car{display:none;justify-content:flex-end;gap:8px;margin-top:10px}
+.car button{width:44px;padding:0;font-size:22px}
+@media(max-width:700px){.grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:6px;scrollbar-width:none}.tile{flex:0 0 82%;scroll-snap-align:start}.car{display:flex}.tile:hover{transform:none}}
+.ticker{background:light-dark(var(--ink),#1c1c1e);color:light-dark(var(--bg),var(--ink));border-bottom:1px solid light-dark(transparent,#2c2c2e);overflow:hidden;white-space:nowrap;font-size:14px;font-weight:500}
+.tk{display:inline-flex;gap:34px;padding:9px 0;animation:tk 40s linear infinite}
+.ticker:hover .tk{animation-play-state:paused}
+.tk span b{font-weight:700;margin-left:6px}
+.tk .up{color:#30d158}.tk .down{color:#ff6961}.tk .flat{color:#98989d}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tk{animation:none}}
+.sub{text-align:center;color:var(--mute);max-width:56ch;margin:0 auto 26px}
+.movers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-bottom:16px}
+.mv{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border-radius:22px;padding:16px;text-decoration:none;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.mv img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:top}
+.mv small{display:block;font-size:13px;font-weight:600;color:var(--mute)}
+.mv b{display:block;font-size:20px;letter-spacing:-.01em}
+.mv strong{font-size:34px;letter-spacing:-.02em}
+.stocks{background:var(--card);border-radius:22px;padding:6px 20px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.st{display:grid;grid-template-columns:minmax(0,1fr) minmax(60px,140px) 4.2em 5.4em;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--soft);text-decoration:none}
+.st:last-child{border:0}
+.st:hover b{color:var(--blue)}
+.st b{display:block;font-size:17px}
+.st small{display:block;color:var(--mute);font-size:13px}
+.st svg{width:100%;height:36px;display:block}
+.st .px{text-align:right;font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+.pill{justify-self:end;min-width:4.6em;text-align:center;border-radius:8px;padding:5px 8px;font-weight:600;font-size:15px;color:#fff;font-variant-numeric:tabular-nums}
+.pill.up{background:var(--green);color:#fff}.pill.down{background:var(--red);color:#fff}.pill.flat{background:light-dark(#a1a1a6,#48484a);color:#fff}
+@media(max-width:520px){.st{grid-template-columns:minmax(0,1fr) 64px 3.6em 4.6em;gap:8px}.st small{display:none}.st b{font-size:15px}}
+.pro{background:var(--card);border-radius:22px;padding:clamp(20px,4vw,44px);max-width:820px;margin:0 auto;box-shadow:0 2px 12px rgba(0,0,0,.06);text-align:center}
+.pro h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:6px}
+.pinfo{color:var(--mute);font-size:14px;margin:0 0 10px}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--soft);text-align:left}
+.pr:last-child{border:0}
+.pr b{display:block;font-size:16px}
+.pr small{color:var(--mute);font-size:13px}
+.pb{display:flex;gap:6px}
+.pb button{width:48px;padding:0;background:var(--fill);color:var(--ink);font-size:16px}
+.pb button[aria-pressed=true][data-v="1"]{background:var(--green);color:#fff}
+.pb button[aria-pressed=true][data-v="0"]{background:light-dark(#6e6e73,#8e8e93);color:#fff}
+.pb button[aria-pressed=true][data-v="-1"]{background:var(--red);color:#fff}
+.pv{min-width:5.2em;text-align:right;font-size:14px;font-weight:600}
+@media(max-width:520px){.pb button{width:44px}.pv{min-width:3.6em}}
+html[data-lv=e] .lv-d{display:none!important}html:not([data-lv=e]) .lv-e{display:none!important}
+.lvbox{margin:22px auto 0;max-width:640px}
+.lvbox p{color:var(--mute);font-size:14px;margin:0 0 10px}
+.lvseg{margin:0 auto}
+.lvseg button[aria-checked=true]{background:var(--card);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.g{all:unset;cursor:help;border-bottom:1.5px dotted var(--blue);color:inherit}
+.g:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:3px}
+html[data-lv=e] .g{border:0;cursor:text;pointer-events:none}
+#gpop{position:absolute;z-index:9;max-width:min(320px,calc(100vw - 32px));background:var(--card);color:var(--ink);border-radius:14px;padding:12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.18);font-size:14.5px;line-height:1.45;text-align:left}
+#gpop p{margin:4px 0 0;color:var(--mute)}
+.why{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.why.lv-d::before{content:"Pourquoi c'est important : ";font-weight:600;color:var(--ink)}
+.thintro{max-width:720px;margin:0 auto 18px;text-align:center;color:var(--mute)}
+.pos{display:inline-block;background:var(--fill);border-radius:99px;padding:2px 9px;font-size:12.5px;font-weight:600;color:var(--ink);margin-top:4px}
+table.it{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.it th,.it td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--soft);white-space:nowrap}
+.it th:first-child,.it td:first-child{text-align:left}
+.it th{font-size:12.5px;color:var(--mute);font-weight:600}
+.it .hi{color:var(--green);font-weight:600}.it .lo{color:var(--red);font-weight:600}div.scroll{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}.it th:first-child,.it td:first-child{position:sticky;left:0;background:var(--card)}@media(max-width:700px){#instab{font-size:11.5px}#instab th,#instab td{padding:6px 2px}#insd{display:block}#instab th{font-size:10px;font-weight:500;letter-spacing:-.2px;white-space:normal;line-height:1.2;vertical-align:bottom}#instab td{width:1%}.box:has(#instab){padding-inline:8px;margin-inline:-6px}#pmode{width:100%}#pmode button{flex:1;white-space:normal;line-height:1.2;font-size:14px;padding-inline:8px}#instab th:first-child{font-size:0}}
+.who{background:var(--fill);border-radius:14px;padding:12px 14px;margin:0 0 10px;font-size:15px}
+.who small{display:block;color:var(--mute);font-size:12.5px;font-weight:600;margin-bottom:4px}
+.pt{cursor:pointer;outline:none}.pt .dot{fill:var(--blue);opacity:.35;transition:opacity .15s}.pt:hover .dot,.pt:focus-visible .dot{opacity:.8}.pt.on .dot{opacity:1;stroke:#fff;stroke-width:2;r:6px}
+.ptinfo{margin-top:10px;padding:12px 14px;background:var(--bg);border-radius:14px;font-size:14px;line-height:1.55}.ptinfo .mt{color:var(--mute)}.ptinfo .up{color:var(--green);font-weight:600}.ptinfo .dn{color:var(--red);font-weight:600}.ptinfo .eq{color:var(--mute);font-weight:600}.ptinfo a{color:var(--blue)}
+.plist{margin-top:12px;font-size:14px}.plist summary{cursor:pointer;color:var(--blue)}.plist table{margin-top:8px}.plist a{color:var(--blue)}
+.mt{text-align:left}.mt h2,.mt>.sub{text-align:center}
+.mtp{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;margin-bottom:6px}
+.mtbar{height:4px;background:var(--fill);border-radius:4px;overflow:hidden;margin-bottom:22px}.mtbar i{display:block;height:100%;background:var(--blue);transition:width .25s}
+.mts{font-size:clamp(20px,2.6vw,26px);font-weight:600;line-height:1.3;margin:0 0 10px}
+.mtx{color:var(--mute);font-size:15px;margin:0 0 18px}
+.mta{display:grid;gap:8px}.mta button{background:var(--fill);color:var(--ink);text-align:left;font-weight:500;border-radius:14px;min-height:48px}
+.mta button[aria-pressed=true]{background:var(--blue);color:#fff}.mta .skip{background:transparent;color:var(--mute);text-align:center}
+.mtw{display:flex;align-items:center;gap:8px;margin:14px 0 4px;font-size:14px;color:var(--mute);cursor:pointer}.mtw input{width:18px;height:18px;accent-color:var(--blue)}
+.mtnav{display:flex;justify-content:space-between;margin-top:14px}.mtnav button{background:transparent;color:var(--blue);padding:0 4px}
+.mtgo{display:block;margin:6px auto 0}
+.mtr{display:grid;gap:10px;margin:8px 0 18px}
+.mtrow{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center}
+.mtrow img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.mtrow b{display:block;font-size:15px}.mtrow small{color:var(--mute);font-size:12px}
+.mtrow .bar{height:8px;background:var(--fill);border-radius:8px;margin-top:5px;overflow:hidden}.mtrow .bar i{display:block;height:100%;background:var(--blue);border-radius:8px}
+.mtrow .pct{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+.mtnote{font-size:13px;color:var(--mute);line-height:1.5;margin:8px 0}
+.mtd{border-top:1px solid var(--soft);padding:10px 0}.mtd summary{cursor:pointer;font-weight:500;font-size:15px}.mtd summary span{color:var(--mute);font-weight:400}
+.mtd ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}.mtd li{font-size:14px;line-height:1.45}.mtd li b{font-weight:600}.mtd a{color:var(--blue)}.mtd .na{color:var(--mute)}
+.mtd .pos{display:inline-block;min-width:118px;font-size:12px;font-weight:600;border-radius:99px;padding:1px 8px;margin-right:6px;background:var(--fill);text-align:center}
+.mtd .p2,.mtd .p1{color:var(--green)}.mtd .pm1,.mtd .pm2{color:var(--red)}
+.mtact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}.mtact .alt{background:var(--fill);color:var(--ink)}
+.chg{padding:14px 18px;margin-top:18px}@media(min-width:1180px){.ihead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;text-align:left;max-width:1120px;margin:0 auto}.ihead .headline{margin-left:0;max-width:20ch}.ihead .lead{margin-left:0}.ihead .cta{justify-content:flex-start;margin-bottom:0}.ihead .chg{margin:0;max-width:none}}
+.intro .lvbox{margin-top:22px}#jx{white-space:nowrap}@media(min-width:1180px){.ihead .el1{margin:16px 0 0;max-width:none}}@media(max-width:1179px){.ihead{display:flex;flex-direction:column}.ihero{display:contents}.ihead .el1{order:3;width:100%;box-sizing:border-box}.ihead .chg{order:2;width:100%;box-sizing:border-box}}.chg h2{font-size:15px;color:var(--mute);font-weight:600;margin-bottom:2px}
+.chg li{grid-template-columns:32px minmax(0,1fr);gap:10px;padding:6px 0;font-size:14px;align-items:start}
+.chg .av img{width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:50% 20%;display:block}
+.chg details summary{cursor:pointer;list-style:none;line-height:1.4}.chg details summary::-webkit-details-marker{display:none}
+.chg details summary::after{content:" +";color:var(--blue);font-weight:600}.chg details[open] summary::after{content:" −"}
+.chg time{font-size:12px;margin-right:4px}.chg .why{font-size:13px}
+.prod{padding:18px 22px}.prod summary{cursor:pointer;list-style:none}.prod summary::-webkit-details-marker{display:none}
+.prod summary h2{font-size:22px!important;margin:0}.prod summary .sub{display:block;margin:4px auto 0}.prod summary u{color:var(--blue);text-decoration:none;font-weight:600}
+.prod[open] summary u{display:none}.prod[open] summary{margin-bottom:14px}
+.tile img{aspect-ratio:1/1!important;height:auto!important}
+.segw{flex-wrap:wrap;justify-content:center;width:auto;border-radius:22px;max-width:900px}
+.cmpc{background:var(--card);border-radius:18px;padding:14px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.cmph{display:flex;align-items:center;gap:12px;text-decoration:none;margin-bottom:6px}.cmph b{font-size:15px}.cmph:hover b{color:var(--blue)}
+.thl{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14px;line-height:1.4}.thl .mt{color:var(--mute);font-size:12.5px}.thl a{color:var(--blue)}
+.el1{background:var(--card);border-radius:22px;padding:16px 22px;max-width:720px;margin:18px auto 0;text-align:left;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.el1 h2{font-size:15px;color:var(--mute);font-weight:600;margin:0}.el1 summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;cursor:pointer;list-style:none}.el1 summary::-webkit-details-marker{display:none}.el1t{font-size:14px}.el1m{margin-left:auto;color:var(--blue);font-size:14px;font-weight:600;white-space:nowrap}.el1m::after{content:"Voir plus ›"}.el1[open] .el1m::after{content:"Voir moins"}.el1[open] summary{margin-bottom:8px}.el1 summary:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:8px}.el1 ol{margin:0;padding-left:20px;display:grid;gap:6px;font-size:14px;line-height:1.45}.el1 a{color:var(--blue)}
+.date b{color:var(--blue);font-weight:600}
+.mapbox{background:var(--card);border-radius:22px;padding:clamp(10px,2vw,22px);box-shadow:0 2px 12px rgba(0,0,0,.06);max-width:900px;margin:0 auto}
+#map svg,.mtmap svg{display:block;width:100%;height:auto}
+.legal{max-width:820px}.legal h2{font-size:22px;margin-bottom:8px}.legal p{font-size:14px;color:var(--mute);line-height:1.5;margin:0 0 8px}.legal a{color:var(--blue)}
+.mtmap{margin:18px 0 6px}
+@media(min-width:701px){#tiles.grid{grid-auto-rows:auto}#tiles .tile{display:grid;grid-template-rows:subgrid;grid-row:span 5;gap:0}}
+.tile .th{padding:16px 18px 0}.tile .tkey{padding:6px 18px 0}.tile .tkey small{display:block;font-size:12.5px;font-weight:600;color:var(--mute)}.tile .tkey .key{margin:4px 0 0!important}
+.tile .td{padding:0 18px}.tile .tw{padding:10px 18px 18px;align-self:end}
+.where summary{cursor:pointer;color:var(--blue);font-weight:600;font-size:14px;list-style:none}.where summary::-webkit-details-marker{display:none}.where summary::after{content:" ›"}.where[open] summary::after{content:" ⌄"}
+.where div{margin-top:8px;font-size:13.5px;line-height:1.4}.where small{display:block;font-size:12px;font-weight:600;color:var(--mute);margin-top:6px}.where a{color:var(--blue)}.where ul{list-style:none;padding:0;margin:4px 0 0;display:grid;gap:6px}.where .na{margin:2px 0 0;color:var(--mute)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:900px){.duo{grid-template-columns:1fr}}
+.duo-map h2{font-size:clamp(20px,2.2vw,25px);margin-bottom:4px}.duo-map .mute{color:var(--mute);font-size:15px;margin:0 0 12px}
+.duo .mapbox{padding:10px;max-width:none}
+.duo .quiz.mt{padding:clamp(18px,2.4vw,28px);max-width:none}.duo .quiz.mt h2{font-size:clamp(20px,2.2vw,25px)}.duo .mts{font-size:19px}
+</style>
+</head>
+<body>
+<a class="skiplink" href="#home" id="skiplink">Aller au contenu</a>
+<header class="band" style="padding-block:0">
+  <div class="wrap">
+    <a class="logo" href="#accueil" aria-label="Polypolitique, accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0071e3"/><stop offset="1" stop-color="#5e5ce6"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#lg)"/><rect x="7" y="16" width="4" height="9" rx="2" fill="#fff" opacity=".7"/><rect x="14" y="7" width="4" height="18" rx="2" fill="#fff"/><rect x="21" y="12" width="4" height="13" rx="2" fill="#fff" opacity=".85"/></svg><span class="lgt"><span><b>Poly</b>politique</span><em class="tag">Un seul site pour suivre toute la présidentielle 2027</em></span></a>
+    <button type="button" class="thb" id="thb" aria-label="Thème : automatique (suit l'appareil). Changer"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></button>
+    <nav class="scroll" id="mnav" aria-label="Menu principal"><a href="#actus"><span class="lg">Actus candidats</span><span class="sm">Actus</span></a><a href="#sondages">Sondages</a><a href="#test"><span class="lg">Qui me ressemble ?</span><span class="sm">Le test</span></a><a href="#programmes">Programmes</a><a href="#jeux">Jeux</a><a href="#guide"><span class="lg">Guide 2027</span><span class="sm">Guide</span></a></nav>
+  </div>
+</header>
+<div class="ticker" aria-label="Cotations du jour"><div class="tk" id="tk"></div><button type="button" class="tkp" id="tkp" aria-pressed="false" aria-label="Mettre en pause le défilement">❚❚</button></div>
+<div class="proto">Prototype : contenu réel collecté à la main le 20 décembre 2026, avant l'automatisation.</div>
+
+<main id="home" tabindex="-1">
+<section class="band pagehead" id="ph" hidden><div class="wrap"><nav class="crumb" aria-label="Fil d'Ariane"><a href="#accueil">Accueil</a> › <span id="phc"></span></nav><h1 id="pht"></h1><p class="lead2" id="phd"></p></div></section>
+<section class="band intro" id="intro">
+  <div class="wrap">
+    <div class="ihead"><div class="ihero">
+    <h1 class="kick">Présidentielle 2027 : l'essentiel du __ED_jour__ · <b id="jx"></b></h1>
+    <p class="headline">__ED_titre__</p>
+    <p class="lead" id="lead"></p>
+    <div class="cta"><a href="#test"><span class="lg">Quel candidat me ressemble ?</span><span class="sm">Qui me ressemble ?</span></a><a class="ghost2" href="#actus"><span class="lg">Les actus du jour</span><span class="sm">Actus du jour</span></a><a class="ghost2" href="#sondages"><span class="lg">Le dernier sondage</span><span class="sm">Sondage</span></a></div>
+    <details class="el1"><summary><h2>L'élection en 1 minute</h2><span class="el1t">1<sup>er</sup> tour le 18 avril 2027, second tour le 2 mai</span><span class="el1m" aria-hidden="true"></span></summary>
+  <ol>
+    <li><b>Quand ?</b> 1<sup>er</sup> tour le dimanche 18 avril 2027, second tour le 2 mai. Le gouvernement a rouvert les consultations le 9 décembre : le 1<sup>er</sup> tour pourrait être avancé au 11 avril.</li>
+    <li><b>Comment ?</b> Au 1<sup>er</sup> tour, chacun vote pour le candidat de son choix. Les deux premiers s'affrontent au second tour. Celui qui a le plus de voix devient président pour cinq ans.</li>
+    <li><b>Qui peut se présenter ?</b> Il faut 500 signatures d'élus (maires, parlementaires…) venant d'au moins 30 départements. La liste officielle est publiée par le Conseil constitutionnel peu avant le 1<sup>er</sup> tour : d'ici là, on parle de candidats « déclarés ».</li>
+    <li><b>Pour voter</b>, il faut être inscrit sur les listes électorales : <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1367" target="_blank" rel="noopener">vérifier son inscription</a>.</li>
+  </ol>
+  <p class="thr" style="margin:6px 0 0">Sources : <a href="https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles" target="_blank" rel="noopener">info.gouv.fr</a>, <a href="https://blog.landot-avocats.net/2026/12/09/dates-de-la-presidentielle-le-gouvernement-rouvre-le-dossier-mais-ce-sera-11-ou-18-avril-et-rien-dautre-sauf-demission/" target="_blank" rel="noopener">Landot avocats, 9 déc. 2026</a>.</p></details>
+    </div>
+    <div class="chg"><h2>Ce qui a bougé</h2><ul id="chg"></ul></div>
+    </div>
+    <div class="lvbox"><p id="lvq">Comment suivez-vous la politique ? Le site s'adapte, et vous pourrez changer à tout moment.</p>
+      <div class="seg lvseg" role="radiogroup" aria-label="Niveau de lecture"><button type="button" role="radio" data-lv="d" id="lv-d">Je découvre</button><button type="button" role="radio" data-lv="e" id="lv-e">Je suis ça de près</button></div></div>
+
+    <p class="upd">Mis à jour le __ED_maj__</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="candidats">
+  <div class="wrap grid" id="tiles" tabindex="0" aria-label="Candidats"></div>
+  <div class="wrap car"><button type="button" class="ghost" id="tprev" aria-label="Candidat précédent">‹</button><button type="button" class="ghost" id="tnext" aria-label="Candidat suivant">›</button></div>
+  <div class="wrap"><p class="thr">Touchez un nom pour ouvrir la page du candidat.</p></div>
+</section>
+
+<section class="band" style="padding-top:0" id="sondages">
+  <div class="wrap">
+    <h2 class="sh" style="margin-bottom:8px">La Bourse des candidats</h2>
+    <p class="sub lv-d" id="bsub-d"></p><p class="sub lv-e" id="bsub-e"></p>
+    <div class="movers" id="movers"></div>
+    <div class="stocks" id="stocks" role="list"></div>
+    <div class="box lv-e" style="margin-top:16px"><h3>Le détail par institut</h3><p class="thr" style="margin:0 0 10px" id="ins-txt"></p><div class="scroll"><table class="it" id="instab"></table></div><p class="thr sm" id="insd" style="margin:8px 0 0"></p></div>
+    <p class="thr">Cours : Harris Interactive pour <a href="https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381">RTL</a>, 15-17 décembre 2026, 2 059 personnes, hypothèse principale, comparé au 1er-3 décembre. Mini-courbe : tous les sondages des trois derniers mois, tous instituts confondus. Marges d'erreur (méthode aléatoire, à titre indicatif) : ± 2 points pour un score de 31 %, ± 1,7 pour 19 %, ± 1,3 pour 10 %, ± 0,7 pour 3 %. L'écart entre deux vagues n'est significatif qu'au-delà d'environ 2 à 3 points. Notice complète, avec la question posée et la méthode : <a href="https://www.commission-des-sondages.fr/notices/" target="_blank" rel="noopener">Commission des sondages</a>. Hollande et Faure, absents de l'hypothèse principale, ne sont plus cotés. Données : <a href="https://www.data.gouv.fr/datasets/sondages-presidentielle-2027-tous-les-sondages-dintentions-de-vote-premier-tour-et-duels-de-second-tour-par-institut-et-par-date-sondax">data.gouv.fr</a>.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="carte">
+  <div class="wrap duo">
+    <div class="duo-map">
+      <h2>La carte des candidats</h2>
+      <p class="mute">À gauche ou à droite sur l'économie, en haut ou en bas sur l'autorité et l'ouverture, d'après leurs positions sourcées.</p>
+      <div class="mapbox"><div id="map"></div></div>
+      <p class="thr" id="mapsrc"></p>
+    </div>
+    <div class="duo-test" id="match">
+      <div class="quiz mt" id="mt">
+      <h2>Qui pense comme moi&nbsp;?</h2>
+      <p class="sub" style="margin-bottom:14px">24 affirmations, 5 minutes : découvrez de qui vous êtes le plus proche, et placez-vous sur la carte. Vos réponses restent sur votre appareil.</p>
+      <div id="mtbody"></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="programmes">
+  <div class="wrap">
+    <h2 class="sh">Qui propose quoi ?</h2>
+    <div class="seg segw" id="themes" role="tablist" aria-label="Thème"></div>
+    <p class="thintro lv-d" id="thintro"></p>
+    <div class="cmp" id="cmp"></div>
+    <p class="thr" id="cmpsrc"></p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="duels">
+  <div class="wrap">
+    <div class="polls">
+      <h2>Et au second tour ?</h2>
+      <p class="src" id="dusrc"></p>
+      <div id="du"></div>
+      <p class="thr lv-d" id="dthr-d"></p><p class="thr lv-e" id="dthr-e"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="quiz">
+  <div class="wrap">
+    <div class="quiz">
+      <h2>Qui a dit ça ?</h2>
+      <p class="qn" id="qn"></p>
+      <blockquote id="qq"></blockquote>
+      <div class="qa" id="qa"></div>
+      <p class="qr" id="qr" role="status"></p>
+      <button id="qnext" type="button" hidden>Question suivante</button>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="explorer">
+  <div class="wrap"><h2 class="sh">Explorer</h2><div class="xgrid" id="xgrid"></div></div>
+</section>
+
+<section class="band" style="padding-top:0" id="actus">
+  <div class="wrap"><h2 class="sh">Les dernières actus</h2></div>
+  <div class="wrap cards" id="cards"></div>
+</section>
+
+<section class="band" style="padding-top:0" id="lettre">
+  <div class="wrap">
+    <div class="letter">
+      <h2>La lettre de 8 h</h2>
+      <p class="lead2">Chaque matin, en 2 minutes : le sondage du jour, ce qu'il faut retenir sur chaque candidat et où les voir. Gratuite, sans publicité, désinscription en un clic.</p>
+      <p class="soon">Inscriptions ouvertes au lancement du site.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="pronos">
+  <div class="wrap">
+    <details class="pro prod"><summary><h2>Vos pronostics</h2><span class="sub">Devinez qui montera ou chutera au prochain sondage. <u>Jouer</u></span></summary>
+            <div class="seg" id="pmode" role="tablist" aria-label="Manche">
+        <button type="button" role="tab" id="pm-train" data-m="train" aria-selected="true">Manche d'entraînement</button>
+        <button type="button" role="tab" id="pm-next" data-m="next" aria-selected="false">Prochain sondage</button>
+      </div>
+      <p class="pinfo" id="pinfo"></p>
+      <div id="plist"></div>
+      <div class="btns" style="justify-content:center;margin-top:18px"><button type="button" id="pgo">Valider</button><button type="button" id="pshare" class="ghost" hidden>Copier mon résultat</button></div>
+      <p class="qr" id="pres" role="status"></p>
+    </details>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="partage">
+  <div class="wrap share">
+    <div>
+      <h2>La carte du jour</h2>
+      <p class="lead2">Le dernier sondage et le fait marquant du jour sur une image prête à poster sur Instagram, X ou LinkedIn. Elle se régénère chaque matin.</p>
+      <div class="btns"><button id="dlcard" type="button">Télécharger l'image</button><button id="cpcard" type="button" class="ghost">Copier le texte</button></div>
+      <p class="thr" id="sharemsg" role="status"></p>
+    </div>
+    <img id="cardimg" alt="Carte du jour Polypolitique : dernier sondage et fait marquant" width="1080" height="1350">
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="guide">
+  <div class="wrap faq">
+    <h2 class="sh">Les questions que tout le monde se pose</h2>
+    <details open><summary><h3>Quand a lieu l'élection présidentielle de 2027 ?</h3></summary><p>Le 1<sup>er</sup> tour est fixé au dimanche 18 avril 2027 et le second tour au dimanche 2 mai 2027. Le gouvernement a rouvert les consultations le 9 décembre 2026 : le 1<sup>er</sup> tour pourrait être avancé au 11 avril. <a href="https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles" target="_blank" rel="noopener">info.gouv.fr</a> · <a href="https://blog.landot-avocats.net/2026/12/09/dates-de-la-presidentielle-le-gouvernement-rouvre-le-dossier-mais-ce-sera-11-ou-18-avril-et-rien-dautre-sauf-demission/" target="_blank" rel="noopener">Landot avocats</a></p></details>
+    <details><summary><h3>Comment fonctionne l'élection ?</h3></summary><p>Le président est élu pour cinq ans au suffrage universel direct, en deux tours. Un candidat qui obtient plus de la moitié des voix au 1<sup>er</sup> tour est élu directement. Sinon, les deux premiers s'affrontent au second tour, et celui qui obtient le plus de voix l'emporte. <a href="https://www.info.gouv.fr/actualite/tout-ce-qu-il-faut-savoir-sur-l-election-presidentielle" target="_blank" rel="noopener">info.gouv.fr</a></p></details>
+    <details><summary><h3>Qui peut être candidat ?</h3></summary><p>Il faut réunir au moins 500 parrainages d'élus (maires, parlementaires, conseillers départementaux et régionaux…) venant d'au moins 30 départements. Le Conseil constitutionnel publie la liste officielle des candidats quelques semaines avant le 1<sup>er</sup> tour. D'ici là, on parle de candidats « déclarés ». <a href="https://www.info.gouv.fr/actualite/tout-ce-qu-il-faut-savoir-sur-l-election-presidentielle" target="_blank" rel="noopener">info.gouv.fr</a></p></details>
+    <details><summary><h3>Qui sont les principaux candidats ?</h3></summary><div id="faqc"></div></details>
+    <details><summary><h3>Que dit le dernier sondage ?</h3></summary><div id="faqs"></div></details>
+    <details><summary><h3>Jusqu'à quand peut-on s'inscrire sur les listes électorales ?</h3></summary><p>Jusqu'au vendredi 12 mars 2027, en ligne ou en mairie, si le 1<sup>er</sup> tour reste fixé au 18 avril. Les jeunes qui ont 18 ans et les personnes naturalisées depuis 2018 sont inscrits automatiquement. Après un déménagement, il faut s'inscrire dans sa nouvelle commune. <a href="https://www.info.gouv.fr/actualite/comment-voter-a-la-presidentielle-2027" target="_blank" rel="noopener">info.gouv.fr</a> · <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1367" target="_blank" rel="noopener">vérifier son inscription</a></p></details>
+    <details><summary><h3>Comment voter par procuration ?</h3></summary><p>On peut donner procuration à tout moment, même peu avant le vote : au commissariat, à la gendarmerie, au consulat, ou en ligne avec l'identité numérique France Identité. La personne choisie vote à votre place dans votre bureau de vote. Mieux vaut s'y prendre tôt. <a href="https://www.info.gouv.fr/actualite/comment-voter-a-la-presidentielle-2027" target="_blank" rel="noopener">info.gouv.fr</a></p></details>
+    <details><summary><h3>Un sondage, c'est fiable ?</h3></summary><p>Un sondage mesure les intentions de vote à un moment donné, auprès d'environ 1 000 à 2 000 personnes. Il comporte une marge d'erreur de 1 à 3 points : un écart d'un point entre deux candidats, ou d'une vague à l'autre, ne veut souvent rien dire. Chaque sondage publié est déposé auprès de la <a href="https://www.commission-des-sondages.fr/notices/" target="_blank" rel="noopener">Commission des sondages</a>.</p></details>
+  </div>
+</section>
+
+<section class="band method" id="methode">
+  <div class="wrap">
+    <h2>Comment ce site est fait</h2>
+    <div><h3>Qui est suivi</h3><p>Les personnalités à 3 % ou plus dans l'hypothèse principale du sondage le plus récent, déclarées ou non. La liste est revue à chaque nouveau sondage, puis remplacée par la liste officielle du Conseil constitutionnel dès sa publication.</p></div>
+    <div><h3>D'où viennent les actus</h3><p>Des titres de presse publiés en ligne, avec un lien vers l'article d'origine. Le site ne reproduit aucun article : pour le lire, on va chez le média.</p></div>
+    <div><h3>Les résumés</h3><p>Rédigés chaque jour par une intelligence artificielle à partir des seuls titres affichés. Ils peuvent contenir des erreurs : l'article source fait toujours foi.</p></div>
+    <div><h3>Neutralité</h3><p>Même présentation pour tous, ordre fixé par le dernier sondage, aucun commentaire ni prise de position, ni publicité. Site indépendant, sans lien avec un parti ou un candidat.</p></div>
+  </div>
+</section>
+<section class="band" style="padding-top:0" id="apropos">
+  <div class="wrap legal">
+    <h2>Qui sommes-nous ?</h2>
+    <p>Polypolitique est un site indépendant tenu par une seule personne, qui publie sous pseudonyme. Il n'est lié à aucun parti, aucun candidat, aucun média ni aucune entreprise. Il n'a ni financement extérieur, ni publicité, ni partenariat. Son but : aider chacun à suivre la présidentielle de 2027 simplement, sources à l'appui, sans dire pour qui voter.</p>
+    <h3 id="charte">Charte éditoriale</h3>
+    <ol>
+      <li><b>Neutralité.</b> Même présentation pour tous les candidats suivis, ordre fixé par le dernier sondage, aucun commentaire ni prise de position.</li>
+      <li><b>Recoupement.</b> Une information n'est publiée que si au moins deux sources indépendantes la confirment. Le site officiel d'un candidat compte pour une source. À défaut, elle porte la mention « une seule source, non recoupé ».</li>
+      <li><b>Sources visibles.</b> Chaque fait renvoie à sa source. Le site ne reproduit aucun article : pour le lire, on va chez le média.</li>
+      <li><b>Équilibre.</b> Même nombre d'actus par candidat chaque jour. Le tableau ci-dessous le montre en toute transparence.</li>
+      <li><b>Intelligence artificielle.</b> Les résumés du jour sont rédigés par une IA à partir des seuls titres affichés, et signalés comme tels. L'article source fait toujours foi.</li>
+      <li><b>Sondages.</b> Pour chacun : institut, commanditaire, dates, échantillon, marge d'erreur et lien vers la notice de la Commission des sondages. Aucun sondage la veille ni le jour du vote.</li>
+      <li><b>Ni pub, ni commentaires, ni pistage.</b> Vos réponses aux tests restent sur votre appareil.</li>
+    </ol>
+    <h3>Équilibre de traitement</h3>
+    <div style="overflow-x:auto"><table class="bal" id="bal"></table></div>
+    <p>Les passages repérés dépendent aussi de l'activité de chaque candidat : un écart n'est pas un choix éditorial.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="mentions">
+  <div class="wrap legal">
+    <h2>Mentions légales</h2>
+    <p><b>Éditeur :</b> Polypolitique, site personnel et non professionnel. Son auteur a choisi de rester anonyme, comme le permet l'article 1-1 de la loi pour la confiance dans l'économie numérique (LCEN) ; ses éléments d'identification ont été communiqués à l'hébergeur. Contact : adresse ouverte au lancement.</p>
+    <p><b>Hébergeur :</b> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+    <p><b>Sondages :</b> pour chaque sondage cité, le site indique l'institut, le commanditaire quand il est connu, les dates d'enquête et la taille de l'échantillon, et renvoie à la notice déposée auprès de la <a href="https://www.commission-des-sondages.fr/notices/" target="_blank" rel="noopener">Commission des sondages</a>, qui détaille la méthode et les questions posées. Aucun sondage n'est publié la veille ni le jour du scrutin.</p>
+    <p><b>Données personnelles :</b> aucune. Vos réponses aux tests et vos pronostics restent sur votre appareil, ne sont jamais envoyés ni enregistrés ailleurs. Pas de cookie publicitaire, pas de mesure d'audience nominative. Comme tout hébergeur, GitHub peut conserver des journaux techniques de connexion (dont l'adresse IP) pour assurer la sécurité du service, aux États-Unis, dans le cadre du Data Privacy Framework UE-États-Unis.</p>
+    <p><b>Photos :</b> Wikimedia Commons, sous licences libres, auteurs crédités en bas de page.</p>
+  </div>
+</section>
+
+</main>
+
+<main id="cand" hidden></main>
+<div id="gpop" role="dialog" aria-modal="false" hidden><b id="gpt"></b><p id="gpd"></p></div>
+
+<footer class="band" style="padding-block:22px">
+  <nav class="wrap fnav" aria-label="Plan du site"><div><b>Rubriques</b><a href="#accueil">Accueil</a><a href="#actus">Actualité des candidats</a><a href="#sondages">Sondages présidentielle 2027</a><a href="#test">Test : quel candidat me ressemble ?</a><a href="#programmes">Programmes des candidats</a><a href="#jeux">Quiz et pronostics</a><a href="#guide">Présidentielle 2027 : dates et règles</a><a href="#apropos">Qui sommes-nous</a></div><div><b>Candidats</b><span id="fcand"></span></div><div><b>Programmes par thème</b><span id="fth"></span></div></nav>
+  <div class="wrap"><span>Polypolitique, site indépendant d'agrégation d'actualités</span><span>Une erreur ? Adresse de signalement ouverte au lancement · <a href="#apropos">Qui sommes-nous</a> · <a href="#charte">Charte</a> · <a href="#mentions">Mentions légales</a></span></div>
+  <div class="wrap credits" id="credits"></div>
+</footer>
+<script>
+{
+const C=__DATA_C__;
+const P=__DATA_P__;
+const X=__DATA_X__;
+const DU=__DATA_DU__;
+const LV=__DATA_LV__;
+const INST=__DATA_INST__;
+const H=__DATA_H__;
+const PR=__DATA_PR__;
+const Q=__DATA_Q__;
+const AG=__DATA_AG__;
+const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const $=id=>document.getElementById(id)||(PATHMODE_STRIP?document.createElement("div"):null);const PATHMODE_STRIP=false;
+const pc=v=>String(v).replace(".",",")+"\u00a0%";
+const gl=t=>e(t).replace(/\[\[(.+?)\|(.+?)\]\]/g,(m,a,k)=>`<button type="button" class="g" data-g="${k}">${a}</button>`);
+const rng=id=>{const v=(INST[id]||[]).map(x=>x[2]);return v.length?`${pc(Math.min(...v)).replace(" %","")} à ${pc(Math.max(...v))}`:"—"};
+const dd=c=>c.v-c.pv;
+const dl=c=>{const d=dd(c);return d>0?`<span class="up">+${d} pt${d>1?"s":""}</span>`:d<0?`<span class="down">−${-d} pt${d<-1?"s":""}</span>`:`<span class="flat">=</span>`};
+const byId=Object.fromEntries(C.map(c=>[c.id,c]));
+const MO=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
+const fd=s=>{const [y,m,d]=s.slice(0,10).split("-").map(Number);return `${d} ${MO[m-1]}`};
+const ft=s=>s.length>10?s.slice(11,16).replace(":","h"):"";
+const pd=s=>new Date(s.length>10?s:s+"T12:00");
+
+/* Accueil */
+const agOf=id=>{const now=new Date(),all=[...AG.next,...AG.past].filter(a=>a[1].split(",").includes(id));
+  const nx=all.filter(a=>pd(a[0])>=now).sort((a,b)=>a[0].localeCompare(b[0])),ps=all.filter(a=>pd(a[0])<now).sort((a,b)=>b[0].localeCompare(a[0])).slice(0,4);
+  const li=a=>`<li><b>${fd(a[0])}${ft(a[0])?" · "+ft(a[0]):""}</b> ${e(a[2])} · ${e(a[3])}${a[4]?" · "+[].concat(a[4]).map((u,k,A)=>`<a href="${e(u)}" target="_blank" rel="noopener">${A.length>1?"Source "+(k+1):"Source"} ›</a>`).join(" "):""}${a[5]?' <span class="na">(une seule source, non recoupé)</span>':""}</li>`;
+  return `<details class="where"><summary>Où le voir</summary><div><small>À venir</small>${nx.length?`<ul>${nx.map(li).join("")}</ul>`:'<p class="na">Aucun passage annoncé pour l\'instant.</p>'}<small>Derniers passages</small>${ps.length?`<ul>${ps.map(li).join("")}</ul>`:'<p class="na">Aucun repéré.</p>'}</div></details>`};
+$("tiles").innerHTML=C.map(c=>{const x=X[c.id],p=P[c.id];return `<article class="tile">
+<a href="#c-${c.id}" tabindex="-1" aria-hidden="true"><img src="${p.src}" alt="Portrait de ${e(c.n)}" width="300" height="400" loading="lazy"></a>
+<div class="th"><h3><a href="#c-${c.id}">${e(c.n)}</a></h3><div class="tp">${e(c.p)} · ${e(c.st)}<br class="lv-d"><span class="pos lv-d">${e(LV.W[c.id].pos)}</span></div></div>
+<div class="tkey"><small>À retenir</small><p class="key">${e(x.k)}</p></div>
+<dl class="td"><dt>Dernier sondage (Harris, 17 déc.)</dt><dd><b>${pc(c.v)}</b> · ${dl(c)} par rapport au 3 déc.<span class="lv-e" style="display:block;color:var(--mute);font-size:13px">Instituts : ${rng(c.id)}</span></dd>
+<dt>Dernière apparition média</dt><dd>${x.md?e(x.md):`<span class="na">Non repérée${x.md2?" ("+e(x.md2)+")":""}</span>`}</dd></dl>
+<div class="tw">${agOf(c.id)}</div></article>`}).join("");
+const max=Math.max(...C.map(c=>c.v));
+const newsList=c=>`<ul class="news">${c.a.map(x=>`<li><a href="${e(x[3])}" rel="noopener">${e(x[0])}</a><span class="s">${e(x[1])}${x[2]?" · "+e(x[2]):""}</span></li>`).join("")}</ul>`;
+$("cards").innerHTML=C.map(c=>`<article class="card" id="${c.id}">
+<div class="top"><h3><a href="#c-${c.id}" style="text-decoration:none">${e(c.n)}</a></h3><span class="big">${pc(c.v)}</span></div>
+<div class="meta"><b>${e(c.p)}</b> · ${e(c.st)}${c.f?` · <span class="flag">${e(c.f)}</span>`:""}</div>
+<p class="sum"><small>Résumé du jour · rédigé par IA</small>${e(c.s)}</p>${newsList(c)}</article>`).join("");
+const LIC={"CC0":"https://creativecommons.org/publicdomain/zero/1.0/deed.fr","CC BY 4.0":"https://creativecommons.org/licenses/by/4.0/deed.fr","CC BY-SA 4.0":"https://creativecommons.org/licenses/by-sa/4.0/deed.fr","CC BY-SA 2.0":"https://creativecommons.org/licenses/by-sa/2.0/deed.fr","CC BY 2.0":"https://creativecommons.org/licenses/by/2.0/deed.fr","CC BY-SA 3.0":"https://creativecommons.org/licenses/by-sa/3.0/deed.fr"};
+$("credits").innerHTML="Photos Wikimedia Commons, recadrées et réduites, diffusées sous leur licence d'origine : "+C.map(c=>{const p=P[c.id];return `<a href="${e(p.u)}">${e(c.n)}</a> par ${e(p.a)} (${LIC[p.l]?`<a href="${LIC[p.l]}">${e(p.l)}</a>`:e(p.l)})`}).join(", ")+".";
+
+
+$("chg").innerHTML=LV.CH.map(c=>`<li>${c[2]&&P[c[2]]?`<a class="av" href="#c-${c[2]}" aria-label="Page de ${e(byId[c[2]]?.n||"")}"><img src="${P[c[2]].src}" alt=""></a>`:`<span class="av"></span>`}<details><summary><time>${e(c[0])}</time> ${gl(c[1])}</summary><span class="why lv-d">${gl(c[3])}</span><span class="why lv-e">${gl(c[4])}</span></details></li>`).join("");
+$("lead").innerHTML=`<span class="lv-d">${gl(LV.lead.d)}</span><span class="lv-e">${gl(LV.lead.e)}</span>`;
+$("bsub-d").innerHTML=gl(LV.B.d);$("bsub-e").innerHTML=gl(LV.B.e);$("dthr-d").innerHTML=gl(LV.D.d);$("dthr-e").innerHTML=gl(LV.D.e);
+$("ins-txt").textContent=LV.INS;
+{const insts=(()=>{const d={};Object.values(INST).forEach(l=>l.forEach(x=>{if(!d[x[0]]||d[x[0]]<x[1])d[x[0]]=x[1]}));return Object.keys(d).sort((a,b)=>d[b].localeCompare(d[a]))})();const dt={};C.forEach(c=>(INST[c.id]||[]).forEach(x=>dt[x[0]]=x[1]));
+ $("insd").textContent="Dernière vague de chaque institut : "+insts.filter(i=>dt[i]).map(i=>`${i} ${fd(dt[i])}`).join(", ");$("instab").innerHTML=`<thead><tr><th>Candidat</th>${insts.map(i=>`<th>${i==="OpinionWay"?'<span class="lg">OpinionWay</span><span class="sm">OpWay</span>':e(i)}<span class="lg"><br>${dt[i]?fd(dt[i]):""}</span></th>`).join("")}</tr></thead><tbody>${C.map(c=>{const m=Object.fromEntries((INST[c.id]||[]).map(x=>[x[0],x[2]]));const v=Object.values(m),hi=Math.max(...v),lo=Math.min(...v);return `<tr><td><span class="lg">${e(c.n)}</span><span class="sm">${e(c.n.split(" ").slice(1).join(" "))}</span></td>${insts.map(i=>m[i]===undefined?"<td>—</td>":`<td class="${m[i]===hi&&hi!==lo?"hi":m[i]===lo&&hi!==lo?"lo":""}">${String(m[i]).replace(".",",")}</td>`).join("")}</tr>`}).join("")}</tbody>`;}
+$("dusrc").textContent="Derniers sondages par duel : "+DU.src+".";
+$("du").innerHTML=DU.d.map(d=>{const a=byId[d[0]],b=byId[d[1]];return `<div class="duel"><div class="dn"><a href="#c-${a.id}" style="text-decoration:none">${e(a.n)}</a><a href="#c-${b.id}" style="text-decoration:none">${e(b.n)}</a></div><div class="db" role="img" aria-label="${e(a.n)} ${d[2]} %, ${e(b.n)} ${d[3]} %"><span style="width:${d[2]}%"></span><span style="width:${d[3]}%"></span></div><div class="dm"><b>${d[2]} %</b><span>${e(d[4])}, ${e(d[5])} (${e(d[6])})</span><b>${d[3]} %</b></div></div>`}).join("");
+const tl=$("tiles"),stepT=dir=>{const t=tl.querySelector(".tile");if(t)tl.scrollBy({left:dir*(t.offsetWidth+14),behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
+$("tprev").addEventListener("click",()=>stepT(-1));$("tnext").addEventListener("click",()=>stepT(1));
+tl.addEventListener("keydown",ev=>{if(ev.key==="ArrowRight")stepT(1);if(ev.key==="ArrowLeft")stepT(-1)});
+
+/* Bourse */
+const sgn=d=>d>0?"+"+d:d<0?"−"+(-d):"=";
+const cls=d=>d>0?"up":d<0?"down":"flat";
+const tkItems=C.map(c=>`<span>${e(c.n)}<b>${pc(c.v)}</b> <span class="${cls(dd(c))}">${dd(c)>0?"▲":dd(c)<0?"▼":"■"} ${sgn(dd(c))}</span></span>`).join("");
+$("tk").innerHTML=tkItems+tkItems;
+const srt=[...C].sort((a,b)=>dd(b)-dd(a)),top=srt[0],bot=srt[srt.length-1];
+const mv=(c,lbl)=>`<a class="mv" href="#c-${c.id}"><img src="${P[c.id].src}" alt="" width="84" height="84"><div><small>${lbl}</small><b>${e(c.n)}</b><strong class="${cls(dd(c))}">${sgn(dd(c))} pt${Math.abs(dd(c))>1?"s":""}</strong> <span class="na">à ${pc(c.v)}</span></div></a>`;
+$("movers").innerHTML=(dd(top)>0?mv(top,"Plus forte hausse"):"")+(dd(bot)<0?mv(bot,"Plus forte baisse"):"")+`<p class="thr" style="grid-column:1/-1;margin:0">Ces variations restent dans la marge d'erreur : à lire comme une tendance, pas comme un mouvement certain.</p>`;
+const spark=id=>{const h=(H[id]||[]).filter(r=>r[0]>="2026-09-20");if(h.length<2)return"";const sm=h.map((r,i)=>{const w=h.slice(Math.max(0,i-3),i+1);return w.reduce((s,x)=>s+x[2],0)/w.length});
+  const lo=Math.min(...sm),hi=Math.max(...sm),W=140,Hh=36,sp=(hi-lo)||1;const pts=sm.map((v,i)=>`${(i/(sm.length-1)*W).toFixed(1)},${(Hh-3-(v-lo)/sp*(Hh-6)).toFixed(1)}`).join(" ");
+  const col=sm[sm.length-1]>=sm[0]?"var(--green)":"var(--red)";
+  return `<svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>`};
+$("stocks").innerHTML=C.map(c=>`<a class="st" role="listitem" href="#c-${c.id}"><div><b>${e(c.n)}</b><small><span class="lv-d">${e(c.p)}</span><span class="lv-e">Instituts : ${rng(c.id)}</span></small></div>${spark(c.id)}<span class="px">${pc(c.v)}</span><span class="pill ${cls(dd(c))}">${sgn(dd(c))}</span></a>`).join("");
+
+/* Pronostics */
+let pm="train";const LS="pp-pronos-next";
+const ld=()=>{try{return JSON.parse(localStorage.getItem(LS)||"null")}catch(err){return null}};
+const okObj=o=>o&&typeof o==="object"&&!Array.isArray(o);let pick={train:{},next:Object.fromEntries(Object.entries(okObj((ld()||{}).p)?ld().p:{}).filter(([k,v])=>Object.hasOwn(byId,k)&&["1","0","-1"].includes(String(v))))},done=false;
+const sym={"1":"▲","0":"=","-1":"▼"};
+const drawP=()=>{
+  $("pmode").querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.m===pm)));
+  const saved=ld();
+  $("pinfo").textContent=pm==="train"?"Situation au sondage Harris du 3 décembre. Devinez le sens de chaque variation au sondage suivant, du 17 décembre, puis validez pour voir le résultat.":(saved?`Pronostics enregistrés sur cet appareil le ${new Date(saved.t).toLocaleDateString("fr-FR")}. Vous pouvez les modifier jusqu'au prochain sondage.`:"Cours actuels au 17 décembre. Le verdict tombera à la prochaine vague Harris.");
+  $("plist").innerHTML=C.map(c=>{const p=pick[pm][c.id];const base=pm==="train"?c.pv:c.v;
+    let res="";if(pm==="train"&&done){const d=Math.sign(dd(c));res=`<span class="pv ${p!==undefined&&+p===d?"up":"down"}">${p!==undefined&&+p===d?"✓":"✗"} ${sgn(dd(c))}</span>`}
+    return `<div class="pr"><div><b>${e(c.n)}</b><small>${pc(base)}</small></div><div class="pb" role="group" aria-label="${e(c.n)}">${["1","0","-1"].map(v=>`<button type="button" data-id="${c.id}" data-v="${v}" aria-pressed="${p===v}" aria-label="${v==="1"?"Hausse":v==="0"?"Stable":"Baisse"}" ${done&&pm==="train"?"disabled":""}>${sym[v]}</button>`).join("")}</div>${res||'<span class="pv"></span>'}</div>`}).join("");
+  $("pgo").textContent=pm==="train"?(done?"Rejouer":"Valider"):"Enregistrer mes pronostics";
+  $("pshare").hidden=!(pm==="train"&&done)&&!(pm==="next"&&saved);
+};
+$("pmode").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){pm=b.dataset.m;$("pres").textContent="";drawP()}});
+$("plist").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b||b.disabled)return;pick[pm][b.dataset.id]=b.dataset.v;drawP();$("plist").querySelector(`button[data-id="${b.dataset.id}"][data-v="${b.dataset.v}"]`)?.focus()});
+let lastShare="";
+$("pgo").addEventListener("click",()=>{
+  if(pm==="train"){
+    if(done){done=false;pick.train={};$("pres").textContent="";drawP();return}
+    if(Object.keys(pick.train).length<C.length){$("pres").textContent=`Encore ${C.length-Object.keys(pick.train).length} candidat(s) à pronostiquer.`;return}
+    done=true;const sc=C.filter(c=>+pick.train[c.id]===Math.sign(dd(c))).length;
+    $("pres").textContent=`Score : ${sc}/${C.length}. ${sc>=6?"Flair de sondeur !":sc>=4?"Pas mal du tout.":"Les sondages sont cruels."}`;
+    lastShare=`J'ai fait ${sc}/${C.length} aux pronostics Polypolitique (sondage du 17 déc.). Et toi ?\npolypolitique.fr`;
+  }else{
+    if(!Object.keys(pick.next).length){$("pres").textContent="Choisissez au moins un pronostic.";return}
+    try{localStorage.setItem(LS,JSON.stringify({p:pick.next,t:Date.now()}));$("pres").textContent="C'est noté, sur cet appareil uniquement. Verdict à la prochaine vague."}catch(err){$("pres").textContent="Impossible d'enregistrer sur cet appareil."}
+    lastShare="Mes pronostics Polypolitique pour le prochain sondage : "+C.filter(c=>pick.next[c.id]!==undefined).map(c=>`${c.n.split(" ").slice(-1)[0]} ${sym[pick.next[c.id]]}`).join(", ")+"\npolypolitique.fr";
+  }
+  drawP();
+});
+$("pshare").addEventListener("click",()=>{const t=lastShare||("Mes pronostics Polypolitique : "+C.filter(c=>pick.next[c.id]!==undefined).map(c=>`${c.n.split(" ").slice(-1)[0]} ${sym[pick.next[c.id]]}`).join(", ")+"\npolypolitique.fr");navigator.clipboard?.writeText(t).then(()=>{$("pres").textContent="Copié, à coller où vous voulez."},()=>{$("pres").textContent=t})});
+drawP();
+
+/* Niveau de lecture */
+const LVK="pp-niveau";
+const getLv=()=>{try{return localStorage.getItem(LVK)}catch(err){return null}};
+const setLv=(v,save)=>{document.documentElement.dataset.lv=v;["d","e"].forEach(k=>$("lv-"+k).setAttribute("aria-checked",String(k===v)));if(save){try{localStorage.setItem(LVK,v)}catch(err){}$("lvq").textContent="Niveau de lecture :"}};
+{const v=getLv();setLv(v==="e"?"e":"d",false);if(v)$("lvq").textContent="Niveau de lecture :";}
+document.querySelector(".lvseg")?.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){setLv(b.dataset.lv,true);hideG()}});
+const gp=$("gpop");let gOpen=null;
+const hideG=()=>{gp.hidden=true;if(gOpen){gOpen.setAttribute("aria-expanded","false");gOpen=null}};
+document.addEventListener("click",ev=>{const b=ev.target.closest(".g");
+  if(b&&document.documentElement.dataset.lv!=="e"){ev.preventDefault();if(gOpen===b){hideG();return}const g=LV.G[b.dataset.g];if(!g)return;
+    $("gpt").textContent=g[0];$("gpd").textContent=g[1];gp.hidden=false;gOpen=b;b.setAttribute("aria-expanded","true");
+    const r=b.getBoundingClientRect(),w=gp.offsetWidth;gp.style.left=Math.max(16,Math.min(scrollX+r.left,scrollX+innerWidth-w-16))+"px";gp.style.top=(scrollY+r.bottom+8)+"px";return}
+  if(!ev.target.closest("#gpop"))hideG()});
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&gOpen){const b=gOpen;hideG();b.focus()}});
+/* Agenda */
+const who=ids=>ids.split(",").map(i=>byId[i]?.n||i).join(", ");
+const agItem=a=>`<li><time datetime="${e(a[0])}">${fd(a[0])}${ft(a[0])?`<small>${ft(a[0])}</small>`:""}</time><div><b>${e(who(a[1]))}</b><span>${e(a[2])} · ${e(a[3])}</span></div></li>`;
+const now=new Date();
+
+/* Comparateur */
+const QZ=__DATA_QZ__;
+const THM=__DATA_THM__;
+const THX=__DATA_THX__;
+const THI=__DATA_THI__;
+const thItems=(k,id)=>{const t=THM.find(x=>x[0]===k);const it=[];QZ.forEach(q=>{if(t[2].includes(q.t)&&q.p[id])it.push([q.p[id][1],q.p[id][2],q.p[id][3]])});(THX[k]?.[id]||[]).forEach(x=>it.push(x));return it};
+const itemsHtml=it=>it.length?`<ul class="thl">${it.map(x=>`<li>${e(x[0])} <span class="mt">· ${e(x[2])} · <a href="${e(x[1])}" target="_blank" rel="noopener">Source ›</a></span></li>`).join("")}</ul>`:'<span class="na">Pas de position sourcée trouvée.</span>';
+let th=THM[0][0];
+const drawCmp=()=>{
+  $("themes").innerHTML=THM.map(([k,l])=>`<button type="button" role="tab" id="t-${k}" data-k="${k}" aria-selected="${k===th}">${e(l)}</button>`).join("");
+  $("cmp").innerHTML=C.map(c=>`<div class="cmpc"><a href="#c-${c.id}" class="cmph"><img src="${P[c.id].src}" alt="" width="52" height="52"><b>${e(c.n)}</b></a>${itemsHtml(thItems(th,c.id))}</div>`).join("");
+  $("thintro").innerHTML=gl(THI[th]||"");
+  $("cmpsrc").innerHTML=`Chaque ligne renvoie à sa source : programme, déclaration ou vote, avec sa date. Positions relevées par Polypolitique en décembre 2026 ; le programme officiel de chaque candidat fait foi.`;
+};
+$("themes").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){th=b.dataset.k;drawCmp();$("t-"+th).focus();if(curKey==="programmes"||curKey.startsWith("th-")){const m=thMeta(th);history.replaceState(null,"",PATHMODE?toPath("th-"+th):"#th-"+th);showPage("programmes",null,m);document.querySelector('#mnav a[href$="programmes"],#mnav a[href$="programmes/"]')?.setAttribute("aria-current","page")}}});
+drawCmp();
+
+/* Quiz */
+const QN=10;let qi=0,score=0,qs=[];
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const newSeries=()=>{qs=shuf(Q).slice(0,QN).map(q=>[q[0],q[1],shuf(q[2]),q[3],q[4]]);qi=0;score=0};
+const drawQ=()=>{
+  const q=qs[qi];$("qn").textContent=`Question ${qi+1} sur ${qs.length} · score ${score} · ${Q.length} citations en tout`;
+  $("qq").textContent=q[0];$("qr").textContent="";$("qnext").hidden=true;
+  $("qa").innerHTML=q[2].map(id=>`<button type="button" data-id="${id}">${e(byId[id].n)}</button>`).join("");
+};
+$("qa").addEventListener("click",ev=>{
+  const b=ev.target.closest("button");if(!b||!$("qnext").hidden)return;
+  const q=qs[qi],ok=b.dataset.id===q[1];if(ok)score++;
+  $("qa").querySelectorAll("button").forEach(x=>{if(x.dataset.id===q[1])x.classList.add("ok");else if(x===b)x.classList.add("ko")});
+  $("qr").innerHTML=`${ok?"Bravo !":"Raté :"} c'était ${e(byId[q[1]].n)} (${e(q[4])}). <a href="${e(q[3])}" target="_blank" rel="noopener">Voir la source</a>`;
+  $("qnext").textContent=qi<qs.length-1?"Question suivante":`Score : ${score}/${qs.length}. Nouvelle série`;
+  $("qnext").hidden=false;$("qnext").focus();
+});
+$("qnext").addEventListener("click",()=>{qi++;if(qi>=qs.length)newSeries();drawQ()});
+newSeries();drawQ();
+
+/* Carte du jour */
+const cv=document.createElement("canvas");cv.width=1080;cv.height=1350;
+const drawCard=()=>{
+  const g=cv.getContext("2d"),F="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial,sans-serif";
+  g.fillStyle="#f5f5f7";g.fillRect(0,0,1080,1350);
+  g.fillStyle="#fff";g.beginPath();g.roundRect(60,60,960,1230,44);g.fill();
+  const gr=g.createLinearGradient(110,120,140,150);gr.addColorStop(0,"#0071e3");gr.addColorStop(1,"#5e5ce6");
+  g.fillStyle=gr;g.beginPath();g.arc(126,136,16,0,7);g.fill();
+  g.fillStyle="#1d1d1f";g.font=`600 38px ${F}`;g.fillText("Polypolitique",156,150);
+  g.fillStyle="#6e6e73";g.font=`500 30px ${F}`;g.textAlign="right";g.fillText(ED.jour.replace(/^\S+ /,""),960,150);g.textAlign="left";
+  g.fillStyle="#1d1d1f";g.font=`700 66px ${F}`;
+  const wrap=(t,x,y,w,lh)=>{const ws=t.split(" ");let l="";for(const w2 of ws){const tt=l?l+" "+w2:w2;if(g.measureText(tt).width>w&&l){g.fillText(l,x,y);l=w2;y+=lh}else l=tt}g.fillText(l,x,y);return y};
+  let y=wrap(ED.titre,110,270,860,76);
+  y+=70;g.fillStyle="#6e6e73";g.font=`600 28px ${F}`;g.fillText("DERNIER SONDAGE · HARRIS, 15-17 DÉC.",110,y);y+=30;
+  C.forEach(c=>{y+=78;g.fillStyle="#1d1d1f";g.font=`500 34px ${F}`;g.fillText(c.n,110,y);
+    g.fillStyle="#f5f5f7";g.beginPath();g.roundRect(470,y-24,330,22,11);g.fill();
+    g.fillStyle="#0071e3";g.beginPath();g.roundRect(470,y-24,Math.max(22,330*c.v/max),22,11);g.fill();
+    g.fillStyle="#1d1d1f";g.font=`700 34px ${F}`;g.textAlign="right";g.fillText(String(c.v).replace(".",",")+" %",900,y);
+    const d=dd(c);g.fillStyle=d>0?"#248a3d":d<0?"#d70015":"#6e6e73";g.font=`600 28px ${F}`;g.fillText(d>0?"+"+d:d<0?"−"+(-d):"=",970,y);g.textAlign="left"});
+  g.fillStyle="#6e6e73";g.font=`500 24px ${F}`;g.fillText("Écart avec la vague du 3 déc. · marge d'erreur 1 à 2 pts · polypolitique.fr",110,1240);
+  $("cardimg").src=cv.toDataURL("image/png");
+};
+const cardText=()=>`Présidentielle 2027, dernier sondage (Harris, 15-17 déc.) :\n${C.map(c=>`${c.n} ${pc(c.v)} (${dd(c)>0?"+"+dd(c):dd(c)<0?"−"+(-dd(c)):"="})`).join("\n")}\nÀ suivre sur polypolitique.fr`;
+const msg=t=>{$("sharemsg").textContent=t};
+const fontsReady=document.fonts?document.fonts.ready:Promise.resolve();
+fontsReady.then(drawCard,drawCard);
+$("cpcard").addEventListener("click",()=>{navigator.clipboard?.writeText(cardText()).then(()=>msg("Texte copié."),()=>msg("Copie impossible ici."))});
+$("dlcard").addEventListener("click",async()=>{
+  const blob=await new Promise(r=>cv.toBlob(r,"image/png"));
+  try{const d=await window.claude?.use?.("downloads");if(d){await d.save({filename:"polypolitique-carte-du-jour.png",data:blob});msg("Image enregistrée.");return}}catch(err){}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="polypolitique-carte-du-jour.png";document.body.append(a);a.click();a.remove();
+  msg("Si rien ne se passe, faites un appui long ou un clic droit sur l'image pour l'enregistrer.");
+});
+
+
+/* Compte à rebours et carte des candidats */
+{const d=Math.ceil((new Date("2027-04-18T08:00:00+02:00")-new Date())/864e5);$("jx").textContent=d>1?`J-${d} avant le 1er tour`:d===1?"1er tour demain":"";}
+const AX={x:{"Retraites":-1,"Impôts":-1,"Salaires":-1,"Dépenses publiques":1,"Temps de travail":1,"Déficit":1,"Santé":-1,"Logement":-1,"Agriculture":-1,"Médias":1},
+          y:{"Immigration":1,"Nationalité":1,"Aides sociales":1,"Justice":1,"Éducation":1,"Fin de vie":-1,"Europe":-1}};
+const axPos=get=>{const o={};for(const k of ["x","y"]){let n=0,t=0;QZ.forEach((q,i)=>{const sg=AX[k][q.t];if(!sg)return;const v=get(q,i);if(v===null||v===undefined)return;t+=sg*v;n++});o[k]=n?t/n:null;o["n"+k]=n}return o};
+const MP=C.map(c=>({c,...axPos(q=>q.p[c.id]?q.p[c.id][0]:null)}));
+const mapSvg=you=>{const W=480,H2=500,pad=74,X=v=>W/2+v/2*(W/2-pad),Y=v=>H2/2-v/2*(H2/2-pad);
+  let o=`<svg viewBox="0 0 ${W} ${H2}" role="group" aria-label="Carte des candidats selon leurs positions : économie de gauche à droite, autorité en haut, ouverture en bas"><rect x="0" y="0" width="${W}" height="${H2}" rx="18" fill="var(--bg)"/>
+<line x1="${pad/2}" x2="${W-pad/2}" y1="${H2/2}" y2="${H2/2}" stroke="var(--soft)" stroke-width="2"/><line y1="${pad/2}" y2="${H2-pad/2}" x1="${W/2}" x2="${W/2}" stroke="var(--soft)" stroke-width="2"/>
+<g font-size="15" fill="var(--mute)" font-weight="600"><text x="${W/2}" y="26" text-anchor="middle">Plus d'autorité et de contrôle des frontières</text><text x="${W/2}" y="${H2-12}" text-anchor="middle">Plus d'ouverture et de libertés individuelles</text>
+<text transform="translate(20 ${H2/2}) rotate(-90)" text-anchor="middle">Plus d'État, de redistribution</text><text transform="translate(${W-20} ${H2/2}) rotate(90)" text-anchor="middle">Plus de marché, d'économies</text></g><defs><clipPath id="cc"><circle r="21"/></clipPath></defs>`;
+  const pts=MP.filter(m=>m.x!==null&&m.y!==null).map(m=>({m,x:X(m.x),y:Y(m.y)}));
+  for(let it=0;it<60;it++)for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j];let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;if(d<64){const f=(64-d)/2;dx/=d;dy/=d;if(d===1){dx=1;dy=0}a.x-=dx*f;a.y-=dy*f;b.x+=dx*f;b.y+=dy*f}}
+  pts.forEach(({m,x,y})=>{x=Math.max(40,Math.min(W-40,x));y=Math.max(50,Math.min(H2-60,y));const sn=m.c.n.split(" ").slice(-1)[0].replace("Pen","Le Pen");
+    o+=`<a href="#c-${m.c.id}" aria-label="${e(m.c.n)}"><g transform="translate(${x},${y})"><circle r="24" fill="#fff"/><image href="${P[m.c.id].src}" x="-21" y="-24" width="42" height="56" clip-path="url(#cc)" preserveAspectRatio="xMidYMin slice"/><text y="39" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)" paint-order="stroke" stroke="var(--bg)" stroke-width="4">${e(sn)}</text></g></a>`});
+  if(you&&you.x!==null&&you.y!==null){const x=X(you.x),y=Y(you.y);o+=`<g transform="translate(${x},${y})"><circle r="15" fill="var(--blue)" stroke="#fff" stroke-width="4"/><text y="-22" text-anchor="middle" font-size="15" font-weight="700" fill="var(--blue)" paint-order="stroke" stroke="var(--bg)" stroke-width="4">Vous</text></g>`}
+  return o+"</svg>"};
+$("map").innerHTML=mapSvg(null);
+$("mapsrc").innerHTML=`Méthode : moyenne des positions de chaque candidat (de −2 à +2) sur ${Object.keys(AX.x).length} sujets économiques (axe horizontal) et ${Object.keys(AX.y).length} sujets d'autorité et d'ouverture (axe vertical), tirés du test « Qui pense comme moi ? ». Chaque position est sourcée dans « Qui propose quoi ? ». C'est une simplification : deux candidats proches sur la carte peuvent s'opposer sur l'Europe, l'Ukraine ou l'énergie.`;
+
+/* Qui pense comme moi ? */
+const MK="pp-match",ANS=[["Tout à fait d'accord",2],["Plutôt d'accord",1],["Plutôt pas d'accord",-1],["Pas du tout d'accord",-2]];
+const PL={"2":"Tout à fait pour","1":"Plutôt pour","0":"Position nuancée","-1":"Plutôt contre","-2":"Tout à fait contre"};
+let mt=(()=>{try{const o=JSON.parse(localStorage.getItem(MK));if(!o||typeof o!=="object"||typeof o.a!=="object"||!o.a||typeof o.w!=="object"||!o.w||!Number.isInteger(o.i))return null;for(const k in o.a)if(!(o.a[k]===null||(Number.isInteger(o.a[k])&&Math.abs(o.a[k])<=2)))delete o.a[k];o.i=Math.max(-1,Math.min(o.i,QZ.length));return o}catch(err){return null}})()||{i:-1,a:{},w:{}};
+const mtSave=()=>{try{localStorage.setItem(MK,JSON.stringify(mt))}catch(err){}};
+const mtScore=()=>C.map(c=>{let n=0,d=0,k=0;QZ.forEach((q,i)=>{const a=mt.a[i],p=q.p[c.id];if(a===undefined||a===null||!p)return;const w=mt.w[i]?2:1;n+=w*(1-Math.abs(a-p[0])/4);d+=w;k++});return{c,k,v:d?Math.round(100*n/d):null}}).sort((x,y)=>(y.k>=6)-(x.k>=6)||(y.v??-1)-(x.v??-1)||x.c.n.localeCompare(y.c.n));
+
+const mtImage=async ok=>{const cv2=document.createElement("canvas");cv2.width=1080;cv2.height=1350;const g=cv2.getContext("2d"),F="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial,sans-serif";
+  g.fillStyle="#f5f5f7";g.fillRect(0,0,1080,1350);g.fillStyle="#fff";g.beginPath();g.roundRect(60,60,960,1230,44);g.fill();
+  g.fillStyle="#0071e3";g.beginPath();g.arc(126,136,16,0,7);g.fill();g.fillStyle="#1d1d1f";g.font=`600 38px ${F}`;g.fillText("Polypolitique",156,150);
+  g.font=`700 70px ${F}`;g.fillText("Qui pense",110,290);g.fillText("comme moi ?",110,370);
+  g.fillStyle="#6e6e73";g.font=`500 32px ${F}`;g.fillText("Mon accord avec les candidats à la présidentielle",110,430);
+  const load=src=>new Promise(r=>{const im=new Image();im.onload=()=>r(im);im.onerror=()=>r(null);im.src=src});
+  let y=520;for(const x of ok.slice(0,5)){const im=await load(P[x.c.id].src);
+    if(im){g.save();g.beginPath();g.arc(160,y,50,0,7);g.clip();g.drawImage(im,110,y-50,100,133);g.restore()}
+    g.fillStyle="#1d1d1f";g.font=`600 38px ${F}`;g.fillText(x.c.n,240,y-6);
+    g.fillStyle="#e8e8ed";g.beginPath();g.roundRect(240,y+14,560,18,9);g.fill();g.fillStyle="#0071e3";g.beginPath();g.roundRect(240,y+14,Math.max(18,560*x.v/100),18,9);g.fill();
+    g.fillStyle="#1d1d1f";g.font=`700 48px ${F}`;g.textAlign="right";g.fillText(x.v+" %",970,y+30);g.textAlign="left";y+=140}
+  g.fillStyle="#6e6e73";g.font=`500 28px ${F}`;g.fillText("Et vous ? Faites le test sur polypolitique.fr",110,1230);
+  const blob=await new Promise(r=>cv2.toBlob(r,"image/png")),msg=t=>{$("mtmsg").textContent=t};
+  try{const d=await window.claude?.use?.("downloads");if(d){await d.save({filename:"polypolitique-mon-resultat.png",data:blob});msg("Image enregistrée.");return}}catch(err){}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="polypolitique-mon-resultat.png";document.body.append(a);a.click();a.remove();msg("Image téléchargée.")};
+const mtRender=()=>{const b=$("mtbody");
+  if(mt.i<0){b.innerHTML=`<button type="button" class="mtgo" id="mtstart">Commencer le test</button><p class="mtnote" style="text-align:center">Environ 5 minutes. Ce test mesure votre proximité avec les candidats sur ces sujets, il ne vous dit pas pour qui voter.</p>`;$("mtstart").onclick=()=>{mt.i=0;mtSave();mtRender()};return}
+  if(mt.i<QZ.length){const q=QZ[mt.i],a=mt.a[mt.i];
+    b.innerHTML=`<div class="mtp"><span>Question ${mt.i+1} sur ${QZ.length}</span><span>${e(q.t)}</span></div><div class="mtbar"><i style="width:${100*mt.i/QZ.length}%"></i></div>
+<p class="mts">${e(q.s)}</p><p class="mtx lv-d">${e(q.x)}</p>
+<div class="mta" role="group" aria-label="Votre réponse">${ANS.map(([l,v])=>`<button type="button" data-v="${v}" aria-pressed="${a===v}">${l}</button>`).join("")}<button type="button" class="skip" data-v="null" aria-pressed="${a===null}">Je ne sais pas, passer</button></div>
+<label class="mtw"><input type="checkbox" id="mtw" ${mt.w[mt.i]?"checked":""}> Ce sujet compte beaucoup pour moi (il pèse double)</label>
+<div class="mtnav"><button type="button" id="mtprev" ${mt.i?"":"hidden"}>‹ Précédente</button><button type="button" id="mtres">Voir le résultat maintenant ›</button></div>`;
+    b.querySelector(".mta").onclick=ev=>{const x=ev.target.closest("button");if(!x)return;mt.a[mt.i]=x.dataset.v==="null"?null:+x.dataset.v;mt.w[mt.i]=$("mtw").checked;mt.i++;mtSave();mtRender();$("mt").scrollIntoView({block:"start"})};
+    $("mtw").onchange=ev=>{mt.w[mt.i]=ev.target.checked;mtSave()};
+    $("mtprev").onclick=()=>{mt.i--;mtSave();mtRender()};
+    $("mtres").onclick=()=>{mt.i=QZ.length;mtSave();mtRender()};return}
+  const nAns=Object.values(mt.a).filter(v=>v!==null&&v!==undefined).length,r=mtScore();
+  if(nAns<6){b.innerHTML=`<p class="mtnote" style="text-align:center">Répondez à au moins 6 questions pour obtenir un résultat (${nAns} pour l'instant).</p><div class="mtact"><button type="button" id="mtback">Reprendre le test</button></div>`;$("mtback").onclick=()=>{mt.i=Math.max(0,QZ.findIndex((q,i)=>mt.a[i]===undefined));mtSave();mtRender()};return}
+  const ok=r.filter(x=>x.k>=6),ko=r.filter(x=>x.k<6);
+  b.innerHTML=`<p class="mtnote" style="text-align:center;font-size:15px;color:var(--ink)">Votre accord avec chaque candidat, sur les questions auxquelles vous avez répondu</p>
+<div class="mtr">${ok.map(x=>`<div class="mtrow"><img src="${P[x.c.id].src}" alt=""><div><b>${e(x.c.n)}</b><small>comparé sur ${x.k} question${x.k>1?"s":""}</small><div class="bar"><i style="width:${x.v}%"></i></div></div><span class="pct">${x.v}&nbsp;%</span></div>`).join("")}</div>
+${ko.length?`<p class="mtnote">Pas assez de positions connues pour comparer : ${ko.map(x=>e(x.c.n)).join(", ")}.</p>`:""}
+<p class="mtnote lv-d">Comment lire : 100 % voudrait dire que ce candidat pense exactement comme vous sur chaque sujet. Des écarts de quelques points ne sont pas significatifs. Le test ignore la personnalité, l'expérience et la crédibilité des promesses : à vous d'en juger.</p>
+<p class="mtnote lv-e">Calcul : pour chaque question, accord = 1 − |votre réponse − position du candidat| / 4, sur une échelle de −2 à +2, pondéré ×2 si le sujet compte beaucoup pour vous. Moyenne sur les seules questions où la position du candidat est sourcée. En dessous de 6 questions comparables, pas de score.</p>
+<p class="mtnote" style="text-align:center">Votre position apparaît sur la carte des candidats (point bleu « Vous »).</p><div class="mtact"><button type="button" id="mtimg">Télécharger mon image</button><button type="button" class="alt" id="mtcopy">Copier mon résultat</button><button type="button" class="alt" id="mtagain">Recommencer</button></div><p class="mtnote" id="mtmsg" role="status" style="text-align:center"></p>
+<h3 style="margin:24px 0 6px;font-size:18px">Le détail, question par question</h3>
+<p class="mtnote">Chaque position renvoie à sa source : programme, déclaration ou vote. « Non trouvée » : aucune position fiable repérée, la question ne compte pas pour ce candidat.</p>
+${QZ.map((q,i)=>{const a=mt.a[i];return `<details class="mtd"><summary>${e(q.s)} <span>· vous : ${a===undefined?"pas répondu":a===null?"sans avis":(ANS.find(z=>z[1]===a)?.[0]||"sans avis").toLowerCase()}</span></summary><ul>${C.map(c=>{const p=q.p[c.id];return `<li><span class="pos ${p?"p"+String(p[0]).replace("-","m"):""}">${p?PL[p[0]]:"Non trouvée"}</span><b>${e(c.n)}</b>${p?` : ${e(p[1])} (${e(p[3])}) · <a href="${e(p[2])}" target="_blank" rel="noopener">Source ›</a>`:""}</li>`}).join("")}</ul></details>`}).join("")}
+<p class="mtnote">Positions établies par Polypolitique le 20 décembre 2026, à partir de programmes, déclarations et votes ; certaines sources ont été repérées grâce à monvote2027.fr. Éric Zemmour n'a pas encore publié de programme 2027 : ses positions viennent surtout de 2022. Quand une position est celle du parti ou du groupe parlementaire, c'est indiqué.</p>`;
+  $("map").innerHTML=mapSvg(axPos((q,i)=>mt.a[i]));
+  $("mtimg").onclick=()=>mtImage(ok);
+  $("mtagain").onclick=()=>{$("map").innerHTML=mapSvg(null);mt={i:0,a:{},w:{}};mtSave();mtRender()};
+  $("mtcopy").onclick=()=>{const t="Qui pense comme moi ? Mon résultat sur Polypolitique :\n"+ok.slice(0,3).map((x,j)=>`${j+1}. ${x.c.n} ${x.v} %`).join("\n")+"\npolypolitique.fr";navigator.clipboard?.writeText(t).then(()=>{$("mtmsg").textContent="Résultat copié."},()=>{$("mtmsg").textContent=t})};
+};
+mtRender();
+
+/* Page candidat */
+let sel=-1;
+const chart=(svg,h)=>{
+  const W=svg.clientWidth||600,Hh=260,pl=36,pr=12,pt=12,pb=28;
+  const t=h.map(r=>pd(r[0]).getTime()),t0=Math.min(...t),t1=Math.max(...t);
+  const vmax=Math.ceil((Math.max(...h.map(r=>r[2]))+3)/5)*5;
+  const X0=v=>pl+(W-pl-pr)*((v-t0)/((t1-t0)||1)),Y0=v=>pt+(Hh-pt-pb)*(1-v/vmax);
+  let o="";for(let v=0;v<=vmax;v+=5)o+=`<line x1="${pl}" x2="${W-pr}" y1="${Y0(v)}" y2="${Y0(v)}" stroke="var(--soft)"/><text x="${pl-8}" y="${Y0(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${v}</text>`;
+  const months=[...new Set(h.map(r=>r[0].slice(0,7)))];
+  const step=Math.ceil(months.length/((W-pl)/70));
+  months.forEach((m,i)=>{if(i%step)return;const x=X0(new Date(m+"-01T12:00").getTime());if(x>=pl)o+=`<text x="${x}" y="${Hh-8}" font-size="12" fill="var(--mute)">${MO[+m.slice(5)-1]}</text>`});
+  /* moyenne glissante sur les 5 derniers sondages pour la ligne */
+  const pts=h.map((r,i)=>{const w=h.slice(Math.max(0,i-4),i+1);return [X0(t[i]),Y0(w.reduce((s,x)=>s+x[2],0)/w.length)]});
+  o+=`<polyline fill="none" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round" points="${pts.map(p=>p.join(",")).join(" ")}" pointer-events="none"/>`;
+  o+=h.map((r,i)=>`<g class="pt${i===sel?" on":""}" data-i="${i}" tabindex="0" role="button" aria-label="${e(r[1])}, ${fd(r[0])} : ${pc(r[2])}"><circle cx="${X0(t[i])}" cy="${Y0(r[2])}" r="12" fill="transparent"/><circle class="dot" cx="${X0(t[i])}" cy="${Y0(r[2])}" r="4.5"/></g>`).join("");
+  svg.setAttribute("viewBox",`0 0 ${W} ${Hh}`);svg.innerHTML=o;
+};
+const prevSame=(h,i)=>{for(let j=i-1;j>=0;j--)if(h[j][1]===h[i][1])return h[j];return null};
+const srcLink=r=>r[5]?`<a href="${e(r[5])}" target="_blank" rel="noopener">${/commission-des-sondages/.test(r[5])?"Notice officielle (Commission des sondages)":"Publication de l'institut ou du média"} ›</a>`:`<a href="https://www.commission-des-sondages.fr/notices/" target="_blank" rel="noopener">Chercher la notice (Commission des sondages) ›</a>`;
+const moe=(v,n)=>n?Math.round(196*Math.sqrt(v/100*(1-v/100)/n)*10)/10:null;
+const ptInfo=(h,i)=>{const r=h[i],q=prevSame(h,i),d=q?Math.round((r[2]-q[2])*10)/10:null;
+  return `<b>${e(r[1])}${r[6]?" pour "+e(r[6]):""} · ${pc(r[2])}</b>${d===null?"":` <span class="${d>0?"up":d<0?"dn":"eq"}">${d>0?"+":d<0?"−":""}${d===0?"=":String(Math.abs(d)).replace(".",",")+" pt"+(Math.abs(d)>1?"s":"")}</span> <span class="mt">vs vague ${e(r[1])} du ${fd(q[0])}</span>`}<br><span class="mt">Terrain ${r[3]?(r[3].slice(0,7)===r[0].slice(0,7)?"du "+(+r[3].slice(8))+(r[3].slice(8)==="01"?"er":"")+" au ":"du "+fd(r[3])+" au "):"jusqu'au "}${fd(r[0])}${r[4]?" · "+r[4].toLocaleString("fr-FR")+" personnes · marge d'erreur ± "+String(moe(r[2],r[4])).replace(".",",")+" pt":""} · hypothèse principale${r[6]?"":" · commanditaire : voir la source"}</span><br>${srcLink(r)}`};
+const pickPt=(svg,h,i)=>{sel=i;svg.querySelectorAll(".pt").forEach(g=>g.classList.toggle("on",+g.dataset.i===i));$("ptinfo").innerHTML=ptInfo(h,i);$("ptinfo").hidden=false};
+let ro=null;
+const showCand=id=>{
+  if(!Object.hasOwn(byId,id))return false;const c=byId[id];const x=X[id],p=P[id],h=H[id]||[];
+  const pr=THM.map(([k,l])=>{const it=thItems(k,id);return it.length?`<div><dt><a href="#th-${k}">${e(l)}</a></dt><dd>${itemsHtml(it)}</dd></div>`:""}).join("");
+  $("cand").innerHTML=`<section class="band"><div class="wrap">
+<a class="back" href="#candidats">‹ Tous les candidats</a>
+<div class="cv"><img src="${p.src}" alt="Portrait de ${e(c.n)}" width="300" height="400">
+<div><h1>${e(c.n)}</h1><div class="meta" style="font-size:16px"><b>${e(c.p)}</b> · ${e(c.st)}${c.f?` · <span class="flag">${e(c.f)}</span>`:""}</div>
+<div class="kpi"><div><b>${pc(c.v)}</b>dernier sondage (Harris, 17 déc.)</div><div><b>${dl(c)}</b>par rapport au 3 déc.</div><div><b>${h.length}</b>sondages depuis ${h.length?fd(h[0][0]):"—"}</div></div>
+<p class="who lv-d"><small>Qui est-ce ?</small>${e(LV.W[id].bio)} <span class="pos">${e(LV.W[id].pos)}</span></p><p class="sum"><small>À retenir</small>${e(x.k)}</p><p class="sum lv-e"><small>Par institut (dernières vagues)</small>${(INST[id]||[]).map(r=>`${e(r[0])} ${pc(r[2])}`).join(" · ")}</p>
+<p class="sum"><small>Dernière apparition média</small>${x.md?e(x.md):'<span class="na">Non repérée</span>'}</p><div class="sum">${agOf(id)}</div></div></div>
+<div class="chart"><h2>Tous ses sondages de 1er tour</h2><p class="thr lv-d" style="margin:0">Chaque point est un sondage. La ligne bleue montre la tendance générale. Touchez un point pour voir qui a fait le sondage, quand, auprès de combien de personnes, et la source.</p><p class="thr lv-e" style="margin:0">Chaque point est une enquête (hypothèse principale, tous instituts). Ligne : moyenne mobile sur 5 enquêtes (lecture visuelle uniquement). Cliquez un point pour le détail et la notice. Min ${h.length?pc(Math.min(...h.map(r=>r[2]))):"—"}, max ${h.length?pc(Math.max(...h.map(r=>r[2]))):"—"} sur la période.</p><svg id="chart" aria-label="Évolution des intentions de vote de ${e(c.n)}. Chaque point est cliquable."></svg><p class="ptinfo" id="ptinfo" aria-live="polite" hidden></p>
+<details class="plist"><summary>Voir les ${h.length} sondages et leurs sources</summary><div class="scroll"><table class="it"><thead><tr><th>Fin du terrain</th><th>Institut</th><th>Pour</th><th>Score</th><th>Échantillon</th><th>Source</th></tr></thead><tbody>${h.map(r=>`<tr><td>${fd(r[0])}</td><td>${e(r[1])}</td><td>${r[6]?e(r[6]):"—"}</td><td>${pc(r[2])}</td><td>${r[4]?r[4].toLocaleString("fr-FR"):"—"}</td><td>${r[5]?`<a href="${e(r[5])}" target="_blank" rel="noopener">${/commission-des-sondages/.test(r[5])?"Notice":"Article"} ›</a>`:"—"}</td></tr>`).reverse().join("")}</tbody></table></div></details></div>
+<div class="pg"><h2>Ses propositions</h2><dl>${pr}</dl><p class="thr">Chaque ligne renvoie à sa source. Le programme officiel fait foi.</p></div>
+<div class="pg"><h2>Ses dernières actus</h2><div class="card" style="margin-top:12px"><p class="sum"><small>Résumé du jour · rédigé par IA</small>${e(c.s)}</p>${newsList(c)}</div></div>
+</div></section>`;
+  const svg=$("chart");if(h.length){if(ro)ro.disconnect();ro=new ResizeObserver(()=>chart(svg,h));ro.observe(svg)}
+  sel=h.length-1;if(h.length)pickPt(svg,h,sel);
+  const act=ev=>{const g=ev.target.closest(".pt");if(g)pickPt(svg,h,+g.dataset.i)};
+  svg.addEventListener("click",act);svg.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();act(ev)}});
+  document.title=`${c.n} 2027 : programme, sondages, actus · Polypolitique`;return true;
+};
+
+const PATHMODE=false,BASE="https://polypolitique.fr";const EID={};
+const PPATH={accueil:"/",actus:"/actualites/",sondages:"/sondages/",test:"/test/",programmes:"/programmes/",jeux:"/jeux/",apropos:"/a-propos/",guide:"/presidentielle-2027/"};
+const toPath=k=>k.startsWith("c-")?`/candidat/${k.slice(2)}/`:k.startsWith("th-")?`/programmes/${k.slice(3)}/`:(PPATH[k]||"/");
+const keyFromPath=p=>{const m=p.replace(/index\.html$/,"").match(/^\/(?:candidat\/([a-z-]+)|programmes\/([a-z]+)|([a-z0-9-]+))?\/?$/);if(!m)return"accueil";if(m[1])return"c-"+m[1];if(m[2])return"th-"+m[2];if(!m[3])return"accueil";const k=Object.keys(PPATH).find(x=>PPATH[x]==="/"+m[3]+"/");return k||"accueil"};
+const setMeta=(sel,attr,v)=>{const m=document.querySelector(sel);if(m)m.setAttribute(attr,v)};
+const setCanon=k=>{const u=BASE+toPath(k);setMeta('link[rel="canonical"]',"href",u);setMeta('meta[property="og:url"]',"content",u)};
+let curKey="accueil";
+/* Pages : accueil court + pages dédiées (simulées par l'ancre, vraies adresses au lancement) */
+const PAGES={"accueil": {"s": ["intro", "candidats", "explorer", "lettre"], "t": "Présidentielle 2027 : sondages, programmes, test · Polypolitique", "d": "Présidentielle 2027 : le dernier sondage de chaque candidat, leurs programmes comparés et sourcés, un test pour savoir de qui vous êtes proche. Indépendant, gratuit, sans publicité."}, "actus": {"s": ["actus"], "c": "Actus des candidats", "h": "Actualité des candidats à la présidentielle 2027", "p": "Chaque jour, candidat par candidat : un résumé de ce qu'il faut retenir et les titres de la presse, avec le lien vers chaque article.", "t": "Actualité des candidats à la présidentielle 2027 · Polypolitique", "d": "Toute l'actualité des candidats à la présidentielle 2027, candidat par candidat : résumé du jour et titres de la presse avec leurs sources. Mis à jour chaque jour, sans publicité."}, "sondages": {"s": ["sondages", "duels", "partage"], "c": "Sondages", "h": "Sondages présidentielle 2027", "p": "Le dernier sondage de chaque candidat, son évolution, et tous les duels de second tour testés. Chaque chiffre renvoie à sa notice officielle.", "t": "Sondage présidentielle 2027 : le dernier et son évolution", "d": "Dernier sondage de la présidentielle 2027 pour chaque candidat, écart avec la vague précédente, marges d'erreur, courbes et duels de second tour. Sources officielles."}, "test": {"s": ["carte"], "c": "Qui me ressemble ?", "h": "Présidentielle 2027 : quel candidat vous ressemble ?", "p": "24 questions sur les grands sujets, comparées aux positions sourcées des candidats. Vos réponses restent sur votre appareil.", "t": "Test présidentielle 2027 : quel candidat me ressemble ?", "d": "Répondez à 24 questions et découvrez de quel candidat à la présidentielle 2027 vous êtes le plus proche. Positions sourcées, gratuit, anonyme, sans inscription."}, "programmes": {"s": ["programmes"], "c": "Programmes", "h": "Programmes des candidats à la présidentielle 2027", "p": "Qui propose quoi, thème par thème : retraites, impôts, immigration, école, santé, Europe… Chaque position est datée et sourcée.", "t": "Programmes présidentielle 2027 : qui propose quoi ?", "d": "Comparez les programmes des candidats à la présidentielle 2027 sur 15 thèmes : retraites, impôts, immigration, sécurité, école, santé, Europe. Positions datées et sourcées."}, "jeux": {"s": ["quiz", "pronos"], "c": "Jeux", "h": "Quiz et pronostics de la présidentielle 2027", "p": "Retrouvez qui a dit quoi, et pariez sur le prochain sondage.", "t": "Quiz présidentielle 2027 : qui a dit ça ? · Polypolitique", "d": "Quiz « Qui a dit ça ? » sur les candidats à la présidentielle 2027, avec la source de chaque citation, et un jeu de pronostics sur le prochain sondage."}, "apropos": {"s": ["methode", "apropos", "mentions"], "c": "À propos", "h": "À propos de Polypolitique", "p": "Qui fait ce site, comment, et selon quelles règles.", "t": "Qui sommes-nous, charte et mentions légales · Polypolitique", "d": "Polypolitique, site indépendant sur la présidentielle 2027 : charte éditoriale, méthode, équilibre de traitement et mentions légales."}, "guide": {"s": ["guide"], "c": "Guide 2027", "h": "Présidentielle 2027 : dates, règles et candidats", "p": "Tout ce qu'il faut savoir pour suivre l'élection et aller voter, en huit questions. Chaque réponse renvoie à sa source officielle.", "t": "Présidentielle 2027 : date, règles, inscription · Polypolitique", "d": "Quand a lieu la présidentielle 2027 ? Comment fonctionne l'élection, qui peut être candidat, jusqu'à quand s'inscrire sur les listes, comment voter par procuration. Réponses sourcées."}};
+const PG={};Object.entries(PAGES).forEach(([k,v])=>v.s.forEach(id=>{PG[id]=k}));
+const metaD=document.querySelector('meta[name="description"]');
+const leaders=[...C].sort((a,b)=>b.v-a.v).slice(0,3).map(c=>`${e(c.n.split(" ").slice(1).join(" "))} ${pc(c.v)}`).join(", ");
+$("xgrid").innerHTML=[["actus","Actus des candidats","Le résumé du jour et les titres de la presse, candidat par candidat.","Lire les actus"],["sondages","Sondages",`Le dernier sondage, ses hausses et ses baisses : ${leaders}…`,"Voir la Bourse"],["test","Qui me ressemble ?",`${QZ.length} questions pour savoir de quel candidat vous êtes proche.`,"Faire le test"],["programmes","Programmes","Qui propose quoi, sur 15 thèmes, chaque position sourcée.","Comparer"],["jeux","Jeux","« Qui a dit ça ? » et pronostics sur le prochain sondage.","Jouer"],["guide","Guide 2027","Dates, règles, inscription, procuration : l'essentiel en 8 questions.","Lire le guide"]].map(([h,t,d,c])=>`<a class="xc" href="#${h}"><b>${t}</b><span>${d}</span><u>${c} ›</u></a>`).join("");
+$("fcand").innerHTML=C.map(c=>`<a href="#c-${c.id}">${e(c.n)}</a>`).join("");$("fth").innerHTML=THM.map(t=>`<a href="#th-${t[0]}">${e(t[1])}</a>`).join("");
+const showPage=(k,target,ov)=>{const P=Object.assign({},PAGES[k],ov||{});document.body.dataset.page=k;curKey=ov&&ov.key||k;
+  document.querySelectorAll("#home>section").forEach(sec=>{sec.hidden=sec.id==="ph"?k==="accueil":PG[sec.id]!==k});
+  {let i=0;document.querySelectorAll("#home>section").forEach(sec=>{sec.classList.remove("alt","pt");if(sec.hidden||sec.id==="ph"||sec.id==="intro")return;if(i>0)sec.classList.add("pt");if(i%2)sec.classList.add("alt");i++})}
+  if(k!=="accueil"){$("phc").textContent=P.c;$("pht").textContent=P.h;$("phd").textContent=P.p}
+  document.title=P.t;metaD?.setAttribute("content",P.d);setMeta('meta[property="og:title"]',"content",P.t);setMeta('meta[property="og:description"]',"content",P.d);setCanon(curKey);
+  document.querySelectorAll("#mnav a").forEach(a=>(a.dataset.k||a.getAttribute("href").slice(1))===k?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  if(target)setTimeout(()=>target.scrollIntoView(),0);else scrollTo({top:0,behavior:"instant"})};
+const thMeta=k=>{const t=THM.find(x=>x[0]===k);return t&&{key:"th-"+k,c:t[1],h:`${t[1]} : que proposent les candidats à la présidentielle 2027 ?`,p:"Les propositions de chaque candidat, datées et sourcées. Changez de thème ci-dessous.",t:`${t[1]} : les propositions des candidats 2027 · Polypolitique`,d:`${t[1]} : comparez les propositions des candidats à la présidentielle 2027. ${THI[k]||""} Positions datées et sourcées.`.slice(0,300)}};
+const route=()=>{
+  const hh=location.hash.slice(1);
+  const h=PATHMODE?keyFromPath(location.pathname):hh;
+  if(h.startsWith("c-")&&showCand(h.slice(2))){const c=byId[h.slice(2)];curKey=h;$("home").hidden=true;$("cand").hidden=false;
+    const d=`${c.n} (${c.p}) à la présidentielle 2027 : dernier sondage ${pc(c.v)}, propositions thème par thème, actus et agenda. ${X[c.id].k}`.slice(0,300);
+    metaD?.setAttribute("content",d);setMeta('meta[property="og:title"]',"content",document.title);setMeta('meta[property="og:description"]',"content",d);setCanon(h);
+    document.querySelectorAll("#mnav a").forEach(a=>a.removeAttribute("aria-current"));scrollTo({top:0,behavior:"instant"});return}
+  if(ro){ro.disconnect();ro=null}
+  $("cand").hidden=true;$("home").hidden=false;document.querySelectorAll("#mnav a").forEach(a=>a.removeAttribute("aria-current"));
+  if(h.startsWith("th-")&&THM.some(x=>x[0]===h.slice(3))){th=h.slice(3);drawCmp();const m=thMeta(th);showPage("programmes",null,m);document.querySelector('#mnav a[href$="programmes"],#mnav a[href$="programmes/"]')?.setAttribute("aria-current","page");return}
+  if(PATHMODE){showPage(Object.hasOwn(PAGES,h)?h:"accueil",hh?document.getElementById(hh):null);return}
+  if(Object.hasOwn(PAGES,h)&&!document.getElementById(h)?.closest("#home>section:not([id='"+h+"'])")){showPage(h);return}
+  const t=h&&document.getElementById(h),sec=t&&t.closest("#home>section");
+  if(sec&&PG[sec.id]){showPage(PG[sec.id],t===sec&&sec.id===PG[sec.id]?null:t);return}
+  showPage("accueil")
+};
+addEventListener("hashchange",()=>{if(PATHMODE){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}else route()});route();
+$("skiplink").addEventListener("click",ev=>{ev.preventDefault();const m=$("home").hidden?$("cand"):$("home");m.setAttribute("tabindex","-1");m.focus();m.scrollIntoView()});
+addEventListener("claude:export",ev=>ev.detail.setRows("#cards",C.flatMap(c=>c.a.map(x=>({Candidat:c.n,Parti:c.p,Sondage:pc(c.v),Titre:x[0],Média:x[1],Date:x[2],Lien:x[3]})))));
+
+$("faqc").innerHTML=`<ul>${C.map(c=>`<li><a href="#c-${c.id}">${e(c.n)}</a> (${e(c.p)}), ${e(LV.W[c.id].pos.toLowerCase())}</li>`).join("")}</ul><p>Le site suit les personnalités à 3 % ou plus dans le dernier sondage, déclarées ou non. La liste officielle sera publiée par le Conseil constitutionnel.</p>`;
+$("faqs").innerHTML=`<p>${e(DU.src)} : ${[...C].sort((a,b)=>b.v-a.v).map(c=>`${e(c.n)} ${pc(c.v)}`).join(", ")}. <a href="#sondages">Voir l'évolution et tous les sondages</a>.</p>`;
+
+$("tkp").addEventListener("click",ev=>{const b=ev.currentTarget,p=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",String(p));b.textContent=p?"▶":"❚❚";b.setAttribute("aria-label",p?"Relancer le défilement":"Mettre en pause le défilement");document.querySelector(".ticker").classList.toggle("paused",p)});
+
+/* Thème clair / sombre */
+{const ICON={auto:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>',light:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>',dark:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"/></svg>'};
+ const LAB={auto:"automatique (suit l'appareil)",light:"clair",dark:"sombre"},NX={auto:"light",light:"dark",dark:"auto"};
+ let th0=(()=>{try{const t=localStorage.getItem("pp-theme");return t==="light"||t==="dark"?t:"auto"}catch(e){return"auto"}})();
+ const applyT=t=>{document.documentElement.style.colorScheme=t==="auto"?"":t;const b=$("thb");b.innerHTML=ICON[t];b.setAttribute("aria-label",`Thème : ${LAB[t]}. Passer au thème ${LAB[NX[t]]}`);b.title=`Thème ${LAB[t]}`;
+   const dark=t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);document.querySelectorAll('meta[name="theme-color"]').forEach(m=>m.setAttribute("content",t==="auto"?(m.media.includes("dark")?"#000000":"#f5f5f7"):(dark?"#000000":"#f5f5f7")))};
+ applyT(th0);$("thb").addEventListener("click",()=>{th0=NX[th0];try{th0==="auto"?localStorage.removeItem("pp-theme"):localStorage.setItem("pp-theme",th0)}catch(e){}applyT(th0);try{drawCard()}catch(e){}});}
+
+/* Pro : dates de mise à jour, équilibre, corrections */
+const ED=__DATA_ED__,UPD=__DATA_UPD__;
+Object.entries(UPD).forEach(([id,d])=>{const sec=$(id);if(!sec||sec.querySelector(".upd"))return;const h=sec.querySelector("h2");const p=`<p class="upd">Mis à jour le ${e(d)}</p>`;if(h)h.insertAdjacentHTML("afterend",p);else sec.insertAdjacentHTML("afterbegin",`<div class="wrap">${p}</div>`)});
+{const since="2026-12-01",row=c=>{const ag=[...AG.next,...AG.past].filter(a=>a[1].split(",").includes(c.id)&&a[0]>=since);
+  const sq=QZ.filter(q=>q.p&&q.p[c.id]).length;
+  return `<tr><td>${e(c.n)}</td><td>${c.a.length}</td><td>${ag.length}</td><td>${ag.filter(a=>!a[5]).length}</td><td>${sq}/${QZ.length}</td><td>${Q.filter(q=>q[1]===c.id).length}</td></tr>`};
+ $("bal").innerHTML=`<thead><tr><th>Candidat</th><th>Actus du jour</th><th>Passages repérés depuis le 1<sup>er</sup> déc.</th><th>dont recoupés</th><th>Positions sourcées (test)</th><th>Citations (quiz)</th></tr></thead><tbody>${C.map(row).join("")}</tbody>`}
+
+/* Sécurité : neutralise tout lien qui ne pointe pas vers http(s), une ancre ou un mail */
+const pathHref=x=>{if(Object.hasOwn(PAGES,x)||x.startsWith("c-")||x.startsWith("th-"))return toPath(x);const t=document.getElementById(x),sec=t&&t.closest("#home>section"),k=(sec&&PG[sec.id])||EID[x];return k&&k!==curKey?toPath(k)+"#"+x:"#"+x};
+const safeA=root=>root.querySelectorAll?.("a[href]").forEach(a=>{let h=a.getAttribute("href").trim();if(PATHMODE&&h.startsWith("#")&&h.length>1&&a.id!=="skiplink"){if(!a.dataset.k)a.dataset.k=h.slice(1);h=pathHref(a.dataset.k);a.setAttribute("href",h)}if(!/^(https?:\/\/|#|mailto:|\/(?!\/))/i.test(h)){a.removeAttribute("href")}if(a.target==="_blank")a.rel="noopener noreferrer"});
+safeA(document);new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.matches("a[href]"))safeA(n.parentNode);safeA(n)}}))).observe(document.body,{childList:true,subtree:true});
+
+}
+</script>
+</body>
+</html>

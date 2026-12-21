@@ -1,0 +1,145 @@
+{
+ "lead": {
+  "d": "La présidentielle aura lieu au printemps 2027. Marine Le Pen reste en tête des [[sondages|sondage]]. Derrière elle, Jean-Luc Mélenchon à gauche et David Lisnard à droite se disputent la deuxième place, celle qui ouvre le [[second tour|second-tour]].",
+  "e": "Lisnard, propulsé troisième homme, devient la cible de ses rivaux. Glucksmann reçoit le soutien de Cazeneuve, Hollande repousse sa décision, et Marine Le Pen essuie un revers devant la Cour de cassation."
+ },
+ "W": {
+  "le-pen": {
+   "pos": "Extrême droite",
+   "bio": "Députée du Pas-de-Calais, figure du Rassemblement national. Finaliste de la présidentielle en 2017 et en 2022, face à Emmanuel Macron."
+  },
+  "melenchon": {
+   "pos": "Gauche radicale",
+   "bio": "Fondateur de La France insoumise. Candidat en 2012, 2017 et 2022, année où il a fini troisième avec 22 % des voix."
+  },
+  "lisnard": {
+   "pos": "Droite libérale",
+   "bio": "Maire de Cannes depuis 2014 et ancien président de l'Association des maires de France. Il a quitté Les Républicains pour se présenter."
+  },
+  "glucksmann": {
+   "pos": "Gauche sociale-démocrate",
+   "bio": "Député européen depuis 2019 et cofondateur de Place publique. Il a mené la liste de la gauche modérée aux européennes de 2024 (près de 14 %)."
+  },
+  "philippe": {
+   "pos": "Centre droit",
+   "bio": "Premier ministre d'Emmanuel Macron de 2017 à 2020, maire du Havre et fondateur du parti Horizons."
+  },
+  "attal": {
+   "pos": "Centre, camp présidentiel",
+   "bio": "Premier ministre en 2024, le plus jeune de la Ve République. Il dirige Renaissance, le parti d'Emmanuel Macron."
+  },
+  "retailleau": {
+   "pos": "Droite",
+   "bio": "Sénateur de Vendée, ministre de l'Intérieur de 2024 à 2025, candidat des Républicains."
+  },
+  "zemmour": {
+   "pos": "Extrême droite",
+   "bio": "Ancien journaliste et essayiste, fondateur de Reconquête. Il avait obtenu 7 % des voix en 2022."
+  }
+ },
+ "CH": [
+  [
+   "18 déc.",
+   "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann.",
+   "glucksmann",
+   "Cazeneuve a été Premier ministre socialiste de François Hollande. Son soutien aide Glucksmann à rassembler la gauche modérée.",
+   "Ralliement d'une figure du hollandisme : signal envoyé à l'aile droite du PS, au moment même où Hollande hésite."
+  ],
+  [
+   "18 déc.",
+   "François Hollande repousse à janvier ou février sa décision d'être candidat.",
+   "",
+   "S'il se présente, l'ancien président viserait le même électorat que Glucksmann, ce qui diviserait la gauche modérée.",
+   "Le PS reste sans candidat clair ; Olivier Faure plaide pour une double [[primaire|primaire]]. Hollande n'est plus testé dans l'hypothèse principale des instituts."
+  ],
+  [
+   "17 déc.",
+   "Sondage Harris : Mélenchon gagne 2 points, Zemmour en perd 2.",
+   "melenchon",
+   "Deux points, c'est à peine plus que la [[marge d'erreur|marge]] : c'est une tendance à confirmer, pas un bouleversement.",
+   "Harris 15-17 déc. (n = 2 059) : Mélenchon 19 (+2), Zemmour 3 (−2). Ifop (14-16 déc.) et OpinionWay (15 déc.) donnent aussi Mélenchon à 19 : les instituts convergent."
+  ],
+  [
+   "17 déc.",
+   "La [[Cour de cassation|cassation]] refuse de transmettre la [[QPC|qpc]] de Marine Le Pen ; son [[pourvoi|pourvoi]] sera examiné le 4 mars.",
+   "le-pen",
+   "Marine Le Pen a été condamnée en appel à une peine d'[[inéligibilité|ineligibilite]]. Si la Cour de cassation la confirme, elle ne pourra pas se présenter.",
+   "Revers procédural : le Conseil constitutionnel ne sera pas saisi. Tout se jouera sur le pourvoi au fond, examiné le 4 mars 2027."
+  ],
+  [
+   "16 déc.",
+   "Sondage Ifop : au [[second tour|second-tour]], Le Pen et Lisnard sont à 51/49.",
+   "lisnard",
+   "Avec une [[marge d'erreur|marge]] de 2 à 3 points, impossible de dire qui gagnerait aujourd'hui : c'est un match nul.",
+   "Lisnard est le seul à faire jeu égal avec Le Pen : dans la même enquête, elle bat Philippe 57/43 et Glucksmann 55/45."
+  ]
+ ],
+ "TH": {
+  "retraites": "La [[réforme de 2023|reforme-2023]] a relevé l'âge légal de départ de 62 à 64 ans, puis son application a été suspendue fin 2025. La question : revenir en arrière, la reprendre ou aller plus loin ?",
+  "immigration": "Plus de 300 000 premiers titres de séjour sont délivrés chaque année en France, surtout pour les études, la famille et le travail. Les candidats veulent réduire, encadrer ou réorganiser ces arrivées.",
+  "europe": "Trois grandes questions : jusqu'où aider l'Ukraine face à la Russie, faut-il une défense européenne commune, et quelle place pour la France dans l'Union européenne et l'[[OTAN|otan]] ?"
+ },
+ "B": {
+  "d": "Le « cours » d'un candidat, c'est la part des personnes interrogées qui disent vouloir voter pour lui dans le dernier [[sondage|sondage]]. La pastille indique s'il monte ou baisse par rapport au sondage précédent du même [[institut|institut]]. Un écart de 1 point reste dans la [[marge d'erreur|marge]] : à lui seul, il ne veut rien dire.",
+  "e": "Cours : dernière vague Harris (15-17 déc., n = 2 059, hypothèse principale), comparée à la vague du 3 décembre. Sous chaque nom, la fourchette des dernières vagues des 7 instituts publiés depuis le 3 décembre."
+ },
+ "D": {
+  "d": "Au [[second tour|second-tour]], il ne reste que deux candidats. Les instituts testent donc des « duels » pour voir qui l'emporterait. Un écart de moins de 4 points (51/49, 52/48) reste dans la [[marge d'erreur|marge]] : c'est trop serré pour désigner un gagnant.",
+  "e": "Dernier duel publié pour chaque paire, sur les 3 dernières semaines : Ifop (16 déc.), YouGov (15 déc.), Ifop (30 nov.). Entre parenthèses, la vague précédente du même institut."
+ },
+ "INS": "Écarts les plus larges entre instituts : Jean-Luc Mélenchon (15 à 19,5 %) et David Lisnard (13,5 à 18 %). Un écart entre instituts tient surtout à leurs méthodes : mieux vaut regarder la tendance de chacun.",
+ "G": {
+  "sondage": [
+   "Sondage",
+   "Enquête auprès de 1 000 à 2 000 personnes environ, choisies pour ressembler à l'ensemble des électeurs. C'est une photo de l'opinion à un instant donné, pas une prédiction."
+  ],
+  "institut": [
+   "Institut de sondage",
+   "Entreprise qui réalise les sondages : Ifop, Ipsos, Harris Interactive, Elabe, OpinionWay… Chacune a sa méthode, d'où des écarts entre elles."
+  ],
+  "marge": [
+   "Marge d'erreur",
+   "Un sondage interroge un échantillon, pas tout le monde. Avec 2 000 personnes, un score de 20 % peut en réalité se situer entre 18 et 22 %."
+  ],
+  "hypothese": [
+   "Hypothèse principale",
+   "Les instituts testent plusieurs listes de candidats possibles. L'hypothèse principale est celle qu'ils jugent la plus probable."
+  ],
+  "second-tour": [
+   "Second tour",
+   "Si personne ne dépasse 50 % des voix au premier tour, les deux premiers s'affrontent au second tour, deux semaines plus tard."
+  ],
+  "qpc": [
+   "QPC",
+   "Question prioritaire de constitutionnalité : demande de vérifier qu'une loi respecte la Constitution. Le juge décide de la transmettre ou non au Conseil constitutionnel."
+  ],
+  "cassation": [
+   "Cour de cassation",
+   "La plus haute juridiction de la justice ordinaire. Elle vérifie que la loi a été bien appliquée, sans rejuger les faits."
+  ],
+  "pourvoi": [
+   "Pourvoi",
+   "Dernier recours contre une décision de justice, porté devant la Cour de cassation."
+  ],
+  "ineligibilite": [
+   "Inéligibilité",
+   "Peine qui interdit de se présenter à une élection pendant une durée fixée par le juge."
+  ],
+  "primaire": [
+   "Primaire",
+   "Vote organisé par un parti ou une alliance pour choisir un candidat commun."
+  ],
+  "parrainages": [
+   "Parrainages",
+   "Pour être candidat à la présidentielle, il faut les signatures de 500 élus (maires, parlementaires…) venant d'au moins 30 départements."
+  ],
+  "otan": [
+   "OTAN",
+   "Alliance militaire qui réunit les États-Unis, le Canada et 30 pays européens, dont la France."
+  ],
+  "reforme-2023": [
+   "Réforme des retraites de 2023",
+   "Réforme qui a repoussé l'âge légal de départ à la retraite de 62 à 64 ans, adoptée en 2023 malgré une forte contestation."
+  ]
+ }
+}

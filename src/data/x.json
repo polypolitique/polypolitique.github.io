@@ -1,0 +1,83 @@
+{
+ "le-pen": {
+  "md": "LCP, « Conversation française » avec Marc Levy · 19 déc.",
+  "tr": [
+   "down",
+   "En baisse : −3,5 points depuis septembre (Ipsos, début déc.)"
+  ],
+  "k": "Revers judiciaire : la Cour de cassation refuse de transmettre sa QPC. Pourvoi examiné le 4 mars 2027."
+ },
+ "melenchon": {
+  "md": "LCP et Public Sénat, face à la presse présidentielle · 7 déc.",
+  "tr": [
+   "up",
+   "En hausse : +2 points depuis septembre (Ipsos, début déc.)"
+  ],
+  "k": "Appelle LFI à élargir sa base ; les Écologistes hésitent à le rallier."
+ },
+ "philippe": {
+  "md": "LCI, « Objectif 2027 » · 8 déc.",
+  "tr": [
+   "down",
+   "En baisse : 7,5 à 12 % chez Ipsos début décembre, contre 13,8 % en moyenne sur 4 mois"
+  ],
+  "k": "Juge le second quinquennat Macron « le plus raté de la Ve République »."
+ },
+ "glucksmann": {
+  "md": "LCP et Public Sénat, face à la presse présidentielle · 7 déc.",
+  "tr": [
+   "flat",
+   "Stable : 11 à 14 % chez Ipsos, proche de sa moyenne (12 %)"
+  ],
+  "k": "Reçoit le soutien de Bernard Cazeneuve le 18 déc."
+ },
+ "lisnard": {
+  "md": "France 2, « L'Heure de vérité » · 10 déc.",
+  "tr": [
+   "up",
+   "Forte hausse : 16 à 17 % sur le dernier mois (Sondax, Presitracker), contre 9,8 % sur 4 mois"
+  ],
+  "k": "Propulsé troisième homme, il devient la cible de ses concurrents."
+ },
+ "attal": {
+  "md": "LCP et Public Sénat, face à la presse présidentielle · 7 déc.",
+  "tr": [
+   "down",
+   "En baisse : 3 à 7,5 % chez Ipsos, sous sa moyenne (8,2 %)"
+  ],
+  "k": "Pas de primaire : il maintient sa candidature."
+ },
+ "hollande": {
+  "md": null,
+  "md2": "Déplacement à Verdun le 18 déc.",
+  "tr": [
+   "na",
+   "Pas de mesure récente trouvée"
+  ],
+  "k": "Pas candidat pour l'instant : décision en janvier ou février."
+ },
+ "retailleau": {
+  "md": "LCP et Public Sénat, face à la presse présidentielle · 7 déc.",
+  "tr": [
+   "flat",
+   "Incertain : 3 à 9 % chez Ipsos selon les hypothèses, moyenne 6,8 %"
+  ],
+  "k": "Le dîner avec Philippe et Lisnard « n'a débouché sur rien »."
+ },
+ "faure": {
+  "md": null,
+  "tr": [
+   "na",
+   "Pas de mesure récente trouvée"
+  ],
+  "k": "Propose une double primaire à gauche, reste flou sur sa candidature."
+ },
+ "zemmour": {
+  "md": "LCP et Public Sénat, face à la presse présidentielle · 7 déc.",
+  "tr": [
+   "na",
+   "Pas de mesure récente trouvée"
+  ],
+  "k": "Annonce que 2027 sera sa dernière campagne."
+ }
+}

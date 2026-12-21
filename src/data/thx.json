@@ -1,0 +1,144 @@
+{
+ "education": {
+  "glucksmann": [
+   [
+    "Revaloriser fortement le salaire des enseignants",
+    "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+    "2026"
+   ]
+  ],
+  "philippe": [
+   [
+    "Parcoursup : « L'améliorer, oui ; revenir en arrière, non »",
+    "https://www.la-croix.com/politique/parcoursup-de-la-reforme-a-la-suppression-les-propositions-des-candidats-a-la-presidentielle-2027-20261027",
+    "oct. 2026"
+   ]
+  ],
+  "attal": [
+   [
+    "Maintenir une sélection à l'entrée de l'université",
+    "https://www.youtube.com/watch?v=zi7drTEs_1w&t=1721s",
+    "nov. 2026"
+   ]
+  ],
+  "retailleau": [
+   [
+    "135 € de plus par mois pour les enseignants, surtout en début de carrière",
+    "https://www.youtube.com/watch?v=qDdkIQ_x04A&t=700s",
+    "nov. 2026"
+   ],
+   [
+    "Supprimer Parcoursup, chaque université choisit ses critères",
+    "https://www.ladepeche.fr/2026/11/27/direct-presidentielle-2027-emmanuel-macron-tacle-marine-le-pen-depuis-bruxelles-jusqua-preuve-du-contraire-elle-na-pas-ete-elue-13673866.php",
+    "nov. 2026"
+   ]
+  ],
+  "zemmour": [
+   [
+    "4,8 milliards pour revaloriser les enseignants (2022)",
+    "https://sgen-cfdt-normandie.fr/le-programme-education-du-candidat-zemmour/",
+    "2022"
+   ]
+  ]
+ },
+ "sante": {
+  "lisnard": [
+   [
+    "Liberté d'installation des médecins, contre le salariat généralisé",
+    "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+    "programme"
+   ]
+  ],
+  "philippe": [
+   [
+    "Doubler les maisons de santé, pas de répartition forcée des médecins",
+    "https://www.publicsenat.fr/article/politique/edouard-philippe-presente-son-plan-contre-les-deserts-medicaux-78562",
+    "2026"
+   ]
+  ],
+  "attal": [
+   [
+    "Renforcer les obligations de garde des médecins libéraux",
+    "https://www.cnews.fr/france/2024-04-06/places-luniversite-medecins-etrangers-taxe-lapin-voici-toutes-les-annonces-de",
+    "avr. 2024"
+   ]
+  ],
+  "glucksmann": [
+   [
+    "Réguler l'installation des médecins (programme du Nouveau Front populaire)",
+    "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/legislatives-2024-le-nouveau-front-populaire-veut-reguler-linstallation-des-medecins-et-garantir-un-reste-a-charge-zero",
+    "2024"
+   ]
+  ],
+  "le-pen": [
+   [
+    "Supprimer les agences régionales de santé (ARS)",
+    "https://rassemblementnational.fr/22-mesures",
+    "programme"
+   ]
+  ],
+  "zemmour": [
+   [
+    "1 000 médecins salariés dans des centres de santé (2022)",
+    "https://www.egora.fr/actus-pro/politiques/obligation-de-garde-medecins-salaries-dans-les-deserts-ame-et-ars-aux",
+    "2022"
+   ]
+  ]
+ },
+ "logement": {
+  "le-pen": [
+   [
+    "Assouplir les règles DPE et ZAN, élargir le prêt à taux zéro (J. Bardella)",
+    "https://www.aefinfo.fr/depeche/714328-les-propositions-logement-et-amenagement-de-jordan-bardella-rn-marquees-par-la-sobriete-normative",
+    "2024"
+   ]
+  ],
+  "lisnard": [
+   [
+    "Supprimer la loi SRU, construire plus facilement",
+    "https://www.unenouvelleenergie.fr/david-lisnard-face-a-la-crise-du-logement-il-est-temps-de-briser-cette-spirale-infernale/",
+    "2025"
+   ]
+  ],
+  "glucksmann": [
+   [
+    "« Plan Marshall » du logement avec construction massive de HLM",
+    "https://place-publique.eu/wp-content/uploads/2025/06/20250623_Projet_placepublique_acte1_BAT_BaDef.pdf",
+    "juin 2025"
+   ]
+  ],
+  "attal": [
+   [
+    "« Choc d'offre » : simplifier les normes, densifier",
+    "https://www.franceinfo.fr/politique/gabriel-attal/declaration-de-politique-generale-gabriel-attal-veut-creer-un-choc-d-offre-pour-deverrouiller-le-secteur-du-logement_6335512.html",
+    "janv. 2024"
+   ]
+  ],
+  "retailleau": [
+   [
+    "Contre l'objectif « zéro artificialisation nette » (ZAN)",
+    "https://www.franceinfo.fr/environnement/zero-artificialisation-nette-bruno-retailleau-juge-qu-il-faut-appliquer-les-lois-sans-desavouer-laurent-wauquiez_6103107.html",
+    "2023"
+   ]
+  ],
+  "zemmour": [
+   [
+    "Supprimer la loi SRU sur les logements sociaux (2022)",
+    "https://www.europe1.fr/politique/eric-zemmour-veut-supprimer-la-loi-sru-sur-les-quotas-des-logements-sociaux-4086305",
+    "2022"
+   ]
+  ]
+ },
+ "finances": {
+  "le-pen": [
+   [
+    "Dette ramenée de 121 % à 112 % du PIB en 2032",
+    "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+    "oct. 2026"
+   ]
+  ]
+ },
+ "retraites": {},
+ "immigration": {},
+ "europe": {}
+}

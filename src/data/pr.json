@@ -1,0 +1,63 @@
+{
+ "themes": [
+  [
+   "retraites",
+   "Retraites"
+  ],
+  [
+   "immigration",
+   "Immigration"
+  ],
+  [
+   "europe",
+   "Europe et défense"
+  ]
+ ],
+ "src": {
+  "retraites": "https://repere2027.fr/programmes/retraites/",
+  "immigration": "https://repere2027.fr/programmes/immigration/",
+  "europe": "https://repere2027.fr/programmes/europe-defense/"
+ },
+ "d": {
+  "le-pen": {
+   "retraites": "Abroger la réforme de 2023 ; départ entre 60 et 62 ans selon l'âge du premier emploi.",
+   "immigration": "Inscrire la préférence nationale dans la Constitution et réduire l'immigration légale.",
+   "europe": "Dissuasion strictement nationale, aide à l'Ukraine fortement réduite."
+  },
+  "melenchon": {
+   "retraites": "Abroger les 64 ans et revenir à 60 ans à taux plein avec 40 annuités.",
+   "immigration": "Carte de séjour de dix ans comme titre de référence, fermeture des centres de rétention.",
+   "europe": "Pas de sortie de l'UE ni de l'euro mais un droit d'objection ; sortie de l'OTAN par étapes."
+  },
+  "lisnard": {
+   "retraites": "Âge légal à 65 ans, puis système mixte répartition et capitalisation.",
+   "immigration": "Diviser par huit les titres de séjour, supprimer l'aide médicale d'État.",
+   "europe": "Renégocier un traité sur les compétences de l'UE, avec référendum d'arbitrage."
+  },
+  "glucksmann": {
+   "retraites": "Abroger la réforme de 2023 et revenir à 62 ans.",
+   "immigration": "Confier le sujet à une convention citoyenne tirée au sort, puis au Parlement.",
+   "europe": "L'aide à l'Ukraine comme intérêt vital, saisie des avoirs russes gelés, Europe puissance."
+  },
+  "philippe": {
+   "retraites": "Âge légal à 65 ans en moins de dix ans, avec 45 annuités.",
+   "immigration": "Diviser l'immigration légale par deux : quotas, regroupement familial suspendu.",
+   "europe": "Loi de programmation militaire de « massification », service national obligatoire."
+  },
+  "attal": {
+   "retraites": "Supprimer l'âge légal, ne garder que la durée de cotisation.",
+   "immigration": "Quotas de travail votés par le Parlement, immigration par points.",
+   "europe": "Des « États-Unis d'Europe » avec 8 à 10 pays volontaires, soutien ferme à l'Ukraine."
+  },
+  "retailleau": {
+   "retraites": "Âge minimum de 63 ans, taux plein à 65 ans au lieu de 67.",
+   "immigration": "Appliquer immédiatement le règlement européen sur les retours.",
+   "europe": "Réduire la contribution française au budget européen, sans chiffrage."
+  },
+  "zemmour": {
+   "retraites": "Relever l'âge légal à 64, voire 65 ans d'ici 2030.",
+   "immigration": "Organiser des départs, ce qu'il appelle l'« immigration négative ».",
+   "europe": null
+  }
+ }
+}

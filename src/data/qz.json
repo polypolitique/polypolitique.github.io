@@ -1,0 +1,1196 @@
+[
+ {
+  "t": "Retraites",
+  "s": "Il faut ramener l'âge légal de départ à la retraite en dessous de 64 ans.",
+  "x": "La réforme de 2023 a reculé l'âge légal de 62 à 64 ans. C'est l'un des sujets qui divisent le plus.",
+  "p": {
+   "le-pen": [
+    2,
+    "Abroger la réforme, retour à 60-62 ans",
+    "https://www.cnews.fr/france/2026-10-16/blocus-des-lycees-presidentielle-2027-jordan-bardella-ce-quil-faut-retenir",
+    "oct. 2026"
+   ],
+   "melenchon": [
+    2,
+    "Retour à 60 ans avec 40 annuités",
+    "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1#garantir-une-retraite-digne",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    0,
+    "Âge de départ libre selon la durée cotisée, plus une part de capitalisation",
+    "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+    "déc. 2026"
+   ],
+   "glucksmann": [
+    1,
+    "Abroger la réforme de 2023, mais les cadres partiraient plus tard",
+    "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
+    "sept. 2026"
+   ],
+   "philippe": [
+    -2,
+    "Contre une baisse de l'âge légal ; avait plaidé pour 65 à 67 ans en 2022",
+    "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
+    "sept. 2026"
+   ],
+   "attal": [
+    0,
+    "Propose de supprimer l'âge légal au profit de la durée de cotisation",
+    "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/gabriel-attal-propose-de-reformer-le-systeme-des-retraites-sans-age-legal-de-depart_7345485.html",
+    "juin 2025"
+   ],
+   "retailleau": [
+    -2,
+    "Âge légal repoussé « après 64 ans »",
+    "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
+    "sept. 2026"
+   ],
+   "zemmour": [
+    -2,
+    "Programme 2022 : 64 ans d'ici 2030",
+    "https://web.archive.org/web/20220527161415/https://programme.ericzemmour.fr/retraites",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Immigration",
+  "s": "Il faut réduire fortement l'immigration légale.",
+  "x": "L'immigration légale, ce sont les titres de séjour accordés chaque année (travail, études, famille, asile).",
+  "p": {
+   "le-pen": [
+    2,
+    "Réduction drastique (programme du RN)",
+    "https://rassemblementnational.fr/22-mesures",
+    "programme"
+   ],
+   "melenchon": [
+    -2,
+    "Faciliter les visas, carte de dix ans comme titre de référence",
+    "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3#pour-une-politique-migratoire-humaniste-et-realiste",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    2,
+    "Diviser par huit les titres de séjour",
+    "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+    "déc. 2026"
+   ],
+   "glucksmann": [
+    -1,
+    "Pour le « contrôle », contre l'idée de « submersion », défend l'immigration de travail",
+    "https://www.france24.com/fr/info-en-continu/20260129-immigration-glucksmann-pr%C3%B4ne-le-contr%C3%B4le-mais-r%C3%A9fute-toute-submersion",
+    "janv. 2026"
+   ],
+   "philippe": [
+    2,
+    "Diviser l'immigration légale par deux",
+    "https://www.20minutes.fr/politique/4258156-20261028-presidentielle-2027-edouard-philippe-juge-incontestable-echec-integration",
+    "oct. 2026"
+   ],
+   "attal": [
+    1,
+    "Quotas par métier et par origine : « accueillir moins pour accueillir mieux »",
+    "https://www.21news.be/immigration-gabriel-attal-veut-des-quotas-par-metier-et-par-origine-geographique/",
+    "oct. 2024"
+   ],
+   "retailleau": [
+    2,
+    "Référendum pour « réduire drastiquement l'immigration »",
+    "https://www.planet.fr/politique-presidentielle-2027-justice-immigration-et-rsa-le-programme-radical-de-retailleau.2994292.29334.html",
+    "févr. 2026"
+   ],
+   "zemmour": [
+    2,
+    "« Immigration zéro » (programme 2022)",
+    "https://web.archive.org/web/20220426083007/https://programme.ericzemmour.fr/immigration",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Nationalité",
+  "s": "Il faut supprimer le droit du sol.",
+  "x": "Le droit du sol permet à un enfant né en France de parents étrangers de devenir français, en général à sa majorité.",
+  "p": {
+   "le-pen": [
+    2,
+    "« Plus de droit du sol »",
+    "https://www.europe1.fr/politique/presidentielle-2027-marine-le-pen-durcit-le-ton-contre-david-lisnard-1259123",
+    "déc. 2026"
+   ],
+   "melenchon": [
+    -2,
+    "Rétablir le droit du sol intégral partout",
+    "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4#faire-france-de-tout-bois",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    2,
+    "Fin du droit du sol automatique",
+    "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+    "déc. 2026"
+   ],
+   "glucksmann": [
+    -2,
+    "Opposé aux restrictions du droit du sol",
+    "https://www.france24.com/fr/info-en-continu/20260129-immigration-glucksmann-pr%C3%B4ne-le-contr%C3%B4le-mais-r%C3%A9fute-toute-submersion",
+    "janv. 2026"
+   ],
+   "retailleau": [
+    2,
+    "Mettre fin au droit du sol automatique",
+    "https://www.vie-publique.fr/discours/297336-bruno-retailleau-12022025-france-inter-ordre-public",
+    "févr. 2025"
+   ],
+   "zemmour": [
+    2,
+    "Suppression du droit du sol (programme 2022)",
+    "https://web.archive.org/web/20220426083007/https://programme.ericzemmour.fr/immigration",
+    "2022"
+   ],
+   "philippe": [
+    0,
+    "Veut suspendre totalement le droit du sol à Mayotte pendant plusieurs années ; pas de position trouvée pour la France entière",
+    "https://lcp.fr/actualites/mayotte-pour-edouard-philippe-l-urgence-est-de-fermer-les-vannes-de-l-immigration-440519",
+    "août 2026"
+   ]
+  }
+ },
+ {
+  "t": "Aides sociales",
+  "s": "Certaines aides sociales doivent être réservées aux Français ou aux étrangers installés depuis plusieurs années.",
+  "x": "Le RN parle de « priorité nationale ». D'autres proposent seulement un délai de résidence avant de toucher certaines aides.",
+  "p": {
+   "le-pen": [
+    2,
+    "« Priorité nationale » pour l'emploi, le logement social et les aides",
+    "https://rassemblementnational.fr/22-mesures",
+    "programme"
+   ],
+   "melenchon": [
+    -2,
+    "Contre la « préférence nationale »",
+    "https://lafranceinsoumise.fr/faites-tomber-la-loi-immigration/",
+    "déc. 2023"
+   ],
+   "lisnard": [
+    1,
+    "Aides conditionnées à cinq ans de résidence légale",
+    "https://unenouvelleenergie.fr/notre-programme/immigration/",
+    "programme"
+   ],
+   "philippe": [
+    1,
+    "Durée de résidence plus longue avant les aides non contributives",
+    "https://www.planet.fr/politique-edouard-philippe-presente-ses-propositions-sur-limmigration-pour-2027.2995952.29334.html",
+    "mars 2026"
+   ],
+   "retailleau": [
+    1,
+    "Délai de carence de cinq ans (position des Républicains)",
+    "https://www.lejdd.fr/politique/loi-immigration-les-republicains-reclament-un-delai-de-carence-avant-daccorder-des-apl-aux-etrangers-140527",
+    "2023"
+   ],
+   "zemmour": [
+    2,
+    "Aides non contributives réservées aux Français (programme 2022)",
+    "https://web.archive.org/web/20220426083007/https://programme.ericzemmour.fr/immigration",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Énergie",
+  "s": "La France doit construire de nouveaux réacteurs nucléaires.",
+  "x": "Le nucléaire produit environ deux tiers de l'électricité française. La question : en construire d'autres, ou en sortir.",
+  "p": {
+   "le-pen": [
+    2,
+    "Pour la relance du nucléaire",
+    "https://www.europe1.fr/politique/energie-les-deputes-approuvent-une-relance-massive-du-nucleaire-760053",
+    "juin 2025"
+   ],
+   "melenchon": [
+    -2,
+    "Arrêter les EPR2 et sortir du nucléaire",
+    "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3#organiser-le-100-d-energies-renouvelables",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    2,
+    "Au moins six EPR nouvelle génération",
+    "https://simulateur-lisnard2027.fr/ecologie-energie/",
+    "2026"
+   ],
+   "glucksmann": [
+    1,
+    "Pour la « pérennisation du nucléaire »",
+    "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-sondage-marine-le-pen-edouard-philippe-raphael-glucksmann-20261208",
+    "nov. 2026"
+   ],
+   "philippe": [
+    2,
+    "« La France aura plus de nucléaire »",
+    "https://x.com/EPhilippe_LH/status/2044857410607583437",
+    "avr. 2026"
+   ],
+   "attal": [
+    2,
+    "Quatorze nouveaux réacteurs",
+    "https://www.publicsenat.fr/actualites/politique/attal-presente-son-programme-et-renvoie-dos-a-dos-nupes-et-rn-le-30-juin-jaimerais-que-les-francais-me-choisissent",
+    "juin 2024"
+   ],
+   "retailleau": [
+    2,
+    "« Rebâtir un parc nucléaire » (plan des Républicains)",
+    "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/",
+    "juil. 2025"
+   ],
+   "zemmour": [
+    2,
+    "Au moins 14 EPR2 d'ici 2050 (programme 2022)",
+    "https://web.archive.org/web/20220425190132/https://programme.ericzemmour.fr/nucleaire",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Impôts",
+  "s": "Il faut taxer davantage les très grandes fortunes.",
+  "x": "Exemples : rétablir l'ISF (supprimé en 2018) ou créer la « taxe Zucman », un impôt minimum de 2 % sur les patrimoines de plus de 100 millions d'euros.",
+  "p": {
+   "le-pen": [
+    0,
+    "Remplacer l'impôt sur l'immobilier par un impôt sur la fortune financière",
+    "https://www.youtube.com/watch?v=AukTdzBcgpc&t=2358s",
+    "oct. 2026"
+   ],
+   "melenchon": [
+    2,
+    "Rétablir l'ISF et taxer à 2 % les plus grandes fortunes",
+    "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2#faire-la-revolution-fiscale",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    -2,
+    "Contre la taxe Zucman",
+    "https://unenouvelleenergie.fr/taxe-zucman-les-francais-meritent-mieux-que-des-illusions-fiscales/",
+    "sept. 2025"
+   ],
+   "glucksmann": [
+    2,
+    "La taxe Zucman, « base de tout accord »",
+    "https://www.moneyvox.fr/impot/actualites/105034/taxe-zucman-fondamentale-pour-les-socialistes-la-base-de-tout-accord-de-non-censure-pour-glucksmann",
+    "2025"
+   ],
+   "philippe": [
+    -2,
+    "Contre une hausse des impôts sur les grandes fortunes",
+    "https://actu.orange.fr/politique/face-au-delire-fiscal-edouard-philippe-propose-un-deal-aux-entreprises-pour-2027-magic-CNT000002lBjMc.html",
+    "2025"
+   ],
+   "attal": [
+    -2,
+    "Ni hausse d'impôts ni retour de l'ISF",
+    "https://www.franceinfo.fr/elections/legislatives/legislatives-2024-pas-d-augmentation-d-impots-solidarite-a-la-source-lutte-contre-la-fraude-fiscale-et-sociale-ces-nouveaux-textes-que-souhaite-gabriel-attal-avant-l-ete_6611268.html",
+    "juin 2024"
+   ],
+   "retailleau": [
+    -2,
+    "Contre « toute nouvelle taxe » sur les grandes fortunes",
+    "https://contrepoints.org/flat-tax-aides-aux-entreprises-assurances-sociales-calendrier-des-reformes-bruno-retailleau-repond-a-nos-questions/",
+    "2026"
+   ],
+   "zemmour": [
+    -2,
+    "Pas de retour de l'ISF (programme 2022)",
+    "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/reformer-limpot-sur-la-fortune-immobiliere-ifi-en-excluant-la-residence-principale-de-son-calcul/",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Salaires",
+  "s": "Il faut augmenter nettement le SMIC.",
+  "x": "Le SMIC est le salaire minimum légal. Ses défenseurs y voient du pouvoir d'achat, ses opposants un risque pour l'emploi.",
+  "p": {
+   "le-pen": [
+    -1,
+    "Contre une hausse imposée (position du RN, J. Bardella)",
+    "https://www.moneyvox.fr/actu/98555/legislatives-2024-qui-veut-augmenter-le-smic",
+    "juin 2024"
+   ],
+   "melenchon": [
+    2,
+    "SMIC à 1 700 € net immédiatement",
+    "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2#creer-un-etat-d-urgence-sociale",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    -1,
+    "Baisser les charges plutôt qu'augmenter le SMIC",
+    "https://simulateur-lisnard2027.fr/",
+    "2026"
+   ],
+   "philippe": [
+    -2,
+    "Une hausse serait « une solution illusoire »",
+    "https://www.leparisien.fr/politique/hausse-du-smic-edouard-philippe-propose-un-temps-de-travail-supplementaire-et-une-meilleure-organisation-de-lactivite-05-11-2026-42T35MP6LREG5EWQ7MPFJSIIB4.php",
+    "nov. 2026"
+   ],
+   "attal": [
+    -1,
+    "Plan de « désmicardisation » par les charges, sans hausse du SMIC",
+    "https://www.europe1.fr/politique/gabriel-attal-annonce-une-reforme-sur-les-bas-salaires-pour-desmicardiser-la-france-4227972",
+    "2024"
+   ],
+   "retailleau": [
+    -2,
+    "Augmenter le SMIC, « une mauvaise piste »",
+    "https://www.leparisien.fr/politique/hausse-du-smic-edouard-philippe-propose-un-temps-de-travail-supplementaire-et-une-meilleure-organisation-de-lactivite-05-11-2026-42T35MP6LREG5EWQ7MPFJSIIB4.php",
+    "nov. 2026"
+   ],
+   "zemmour": [
+    -1,
+    "Pas de hausse directe, baisse de la CSG (2022)",
+    "https://www.lafinancepourtous.com/2022/03/21/elections-presidentielles-les-propositions-des-candidats-sur-le-montant-du-smic/",
+    "2022"
+   ],
+   "glucksmann": [
+    2,
+    "SMIC à 1 600 € net dans les deux ans suivant l'arrivée au pouvoir (projet de Place publique, p. 40)",
+    "https://place-publique.eu/wp-content/uploads/2025/06/20250623_Projet_placepublique_acte1_BAT_BaDef.pdf",
+    "juin 2025"
+   ]
+  }
+ },
+ {
+  "t": "Dépenses publiques",
+  "s": "Il faut réduire fortement les dépenses publiques, quitte à avoir moins de fonctionnaires.",
+  "x": "La dette publique dépasse 110 % du PIB. Tous parlent de la réduire, mais pas avec les mêmes moyens.",
+  "p": {
+   "le-pen": [
+    1,
+    "Baisser les dépenses de l'État, sans viser les fonctionnaires",
+    "https://www.youtube.com/watch?v=AukTdzBcgpc&t=1707s",
+    "oct. 2026"
+   ],
+   "melenchon": [
+    -2,
+    "82 milliards de dépenses nouvelles, embauches à l'hôpital et à l'école",
+    "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
+    "oct. 2026"
+   ],
+   "lisnard": [
+    2,
+    "450 000 postes d'agents publics en moins sur le quinquennat",
+    "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+    "déc. 2026"
+   ],
+   "philippe": [
+    2,
+    "« On va baisser les effectifs »",
+    "https://www.youtube.com/watch?v=rvBF25qV2Y8&t=1928s",
+    "nov. 2026"
+   ],
+   "attal": [
+    1,
+    "Règle d'or budgétaire dans la Constitution",
+    "https://www.franceinfo.fr/economie/crise/rigueur/deficit-public-en-brisant-le-tabou-de-la-rigueur-gabriel-attal-prepare-t-il-les-francais-a-l-idee-d-un-nouveau-tour-de-vis-budgetaire_6450355.html",
+    "2024"
+   ],
+   "retailleau": [
+    2,
+    "Près de 200 milliards d'économies promis",
+    "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-la-poudriere-financiere-bruno-retailleau-promet-des-economies-de-pres-de-197-milliards-deuros-12-10-2026-TRVEVPXGNBHL5AWDOKD7IBPXBQ.php",
+    "oct. 2026"
+   ],
+   "zemmour": [
+    1,
+    "Environ 65 milliards d'économies (2022)",
+    "https://www.publicsenat.fr/actualites/non-classe/dette-publique-quelles-sont-les-propositions-des-candidats-a-la-presidentielle",
+    "2022"
+   ],
+   "glucksmann": [
+    -1,
+    "Des économies, mais revaloriser les fonctionnaires et recruter là où les besoins sont criants (projet de Place publique, p. 40 et 48)",
+    "https://place-publique.eu/wp-content/uploads/2025/06/20250623_Projet_placepublique_acte1_BAT_BaDef.pdf",
+    "juin 2025"
+   ]
+  }
+ },
+ {
+  "t": "Ukraine",
+  "s": "La France doit continuer à fournir des armes à l'Ukraine.",
+  "x": "Depuis l'invasion russe de 2022, la France livre armes et munitions à l'Ukraine.",
+  "p": {
+   "le-pen": [
+    -1,
+    "Aide maintenue six mois, puis arrêt de l'aide financière",
+    "https://www.cnews.fr/france/2026-10-15/guerre-en-ukraine-si-elle-est-elue-presidente-marine-le-pen-maintiendra-six-mois",
+    "oct. 2026"
+   ],
+   "melenchon": [
+    -2,
+    "Priorité au cessez-le-feu, contre davantage d'aide militaire",
+    "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2#agir-pour-le-respect-du-droit-international-contre-les-guerres",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    2,
+    "« Passer des discours aux actes en termes d'armement »",
+    "https://unenouvelleenergie.fr/david-lisnard-sur-le-terrain-en-ukraine-dont-dans-le-donbass-deux-ans-apres-lagression-russe/",
+    "2024"
+   ],
+   "glucksmann": [
+    2,
+    "Pour une aide militaire massive",
+    "https://raphaelglucksmann.kessel.media/posts/pst_bde552542ce94673b5d60ad3fd1e33c3/je-vous-ecris-dukraine-la-ou-se-joue-lavenir-de-leurope",
+    "2025"
+   ],
+   "philippe": [
+    2,
+    "« C'est notre intérêt de les aider davantage »",
+    "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
+    "déc. 2026"
+   ],
+   "attal": [
+    2,
+    "« On ne peut rien exclure »",
+    "https://www.france24.com/fr/france/20240227-envoi-de-troupes-en-ukraine-on-ne-peut-rien-exclure-dans-une-guerre-insiste-gabriel-attal",
+    "févr. 2024"
+   ],
+   "retailleau": [
+    2,
+    "« Donner à l'Ukraine les moyens de se défendre »",
+    "https://www.france24.com/fr/info-en-continu/20250307-ukraine-retailleau-prend-ses-distances-avec-fillon",
+    "mars 2025"
+   ],
+   "zemmour": [
+    -2,
+    "Contre les livraisons d'armes (2022)",
+    "https://www.france24.com/fr/france/20220228-guerre-en-ukraine-volte-face-et-ambigu%C3%AFt%C3%A9s-des-candidats-m%C3%A9lenchon-roussel-le-pen-et-zemmour",
+    "févr. 2022"
+   ]
+  }
+ },
+ {
+  "t": "OTAN",
+  "s": "La France doit quitter le commandement militaire intégré de l'OTAN.",
+  "x": "La France est revenue en 2009 dans le commandement intégré de l'OTAN, l'alliance militaire avec les États-Unis.",
+  "p": {
+   "le-pen": [
+    2,
+    "« Il faut sortir du commandement intégré »",
+    "https://actu.orange.fr/videos/politique/marine-le-pen-je-pense-qu-il-faut-sortir-du-commandement-integre-de-l-otan-CNT000002pxmsf.html",
+    "date non précisée"
+   ],
+   "melenchon": [
+    2,
+    "Sortie immédiate du commandement intégré, puis de l'OTAN",
+    "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2#assumer-l-independance-de-la-france-dans-le-monde",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    -1,
+    "Contre une sortie de l'OTAN",
+    "https://unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+    "programme"
+   ],
+   "philippe": [
+    -1,
+    "« Prendre toute notre place dans l'OTAN »",
+    "https://www.leparisien.fr/politique/presidentielle-2027-edouard-philippe-veut-massifier-notre-armement-conventionnel-leffort-de-defense-ne-doit-pas-etre-relache-05-11-2026-HHHH2VXS2FG3JAZJCUVR3ZRHC4.php",
+    "nov. 2026"
+   ],
+   "zemmour": [
+    2,
+    "Quitter le commandement intégré, rester dans l'Alliance (2022)",
+    "https://web.archive.org/web/20220526163618/https://www.ericzemmour.fr/presentation-du-programme-defense",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Europe",
+  "s": "Il faut bâtir une défense européenne commune.",
+  "x": "Certains veulent une armée ou un financement européen commun pour la défense ; d'autres veulent que la défense reste purement nationale.",
+  "p": {
+   "melenchon": [
+    -2,
+    "Contre une défense européenne liée à l'OTAN",
+    "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1#un-droit-d-objection-souveraine-sur-certaines-politiques-europeennes",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    -2,
+    "« La défense relève exclusivement des États »",
+    "https://lediplomate.media/david-lisnard-souverainete-europeenne/",
+    "mars 2025"
+   ],
+   "glucksmann": [
+    2,
+    "Armée européenne, emprunt commun pour la défense",
+    "https://raphaelglucksmann.kessel.media/posts/pst_be47d8a4ae504efbb6de3c62f6337008/defendre-leurope-la-france-et-notre-liberte",
+    "2025"
+   ],
+   "attal": [
+    2,
+    "Pour une armée européenne commune",
+    "https://www.cnews.fr/france/2025-03-24/guerre-en-ukraine-rearmement-le-patron-de-renaissance-gabriel-attal-reunit-ses",
+    "mars 2025"
+   ],
+   "retailleau": [
+    -1,
+    "Contre une armée européenne supranationale",
+    "https://www.euractiv.fr/section/elections/news/europeennes-lr-prone-la-preference-europeenne-dans-lindustrie-de-la-defense/",
+    "2024"
+   ],
+   "zemmour": [
+    -2,
+    "Contre une défense européenne commune (2022)",
+    "https://web.archive.org/web/20220526163618/https://www.ericzemmour.fr/presentation-du-programme-defense",
+    "2022"
+   ],
+   "philippe": [
+    2,
+    "Pour une préférence européenne systématique dans l'armement et un volet défense d'environ 100 milliards d'euros dans le budget de l'UE",
+    "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
+    "juin 2026"
+   ]
+  }
+ },
+ {
+  "t": "Institutions",
+  "s": "Les députés doivent être élus à la proportionnelle.",
+  "x": "Aujourd'hui, chaque circonscription élit un député à la majorité. À la proportionnelle, les sièges sont répartis selon le score national ou départemental des partis.",
+  "p": {
+   "le-pen": [
+    2,
+    "Proportionnelle avec prime majoritaire",
+    "https://www.cnews.fr/france/2026-10-25/congres-du-rn-securite-identite-souverainete-ce-quil-faut-retenir-du-premier",
+    "oct. 2026"
+   ],
+   "melenchon": [
+    2,
+    "Assemblée élue à la proportionnelle",
+    "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1#abolir-la-monarchie-presidentielle",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    -1,
+    "Défend les institutions actuelles",
+    "https://unenouvelleenergie.fr/legitimite-legale-legitimite-politique-la-difficile-equation-presidentielle/",
+    "2025"
+   ],
+   "glucksmann": [
+    2,
+    "Proportionnelle avant toute législative",
+    "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206",
+    "déc. 2026"
+   ],
+   "philippe": [
+    -2,
+    "Contre : elle empêcherait d'avoir une majorité",
+    "https://www.france24.com/fr/info-en-continu/20250522-edouard-philippe-d%C3%A9favorable-%C3%A0-la-proportionnelle-qui-conduirait-%C3%A0-une-absence-de-majorit%C3%A9",
+    "mai 2025"
+   ],
+   "attal": [
+    0,
+    "« Pas nécessairement une priorité » (son groupe)",
+    "https://lcp.fr/actualites/proportionnelle-aux-legislatives-francois-bayrou-consulte-les-avis-divergent-sur-le",
+    "2025"
+   ],
+   "retailleau": [
+    -2,
+    "Opposition « absolue »",
+    "https://www.publicsenat.fr/actualites/politique/hostile-a-la-proportionnelle-bruno-retailleau-necarte-pas-une-demission-du-gouvernement",
+    "2025"
+   ],
+   "zemmour": [
+    -2,
+    "Contre (2021)",
+    "https://www.lefigaro.fr/vox/politique/eric-zemmour-la-proportionnelle-ce-masque-qui-cache-la-nudite-de-notre-democratie-20210129",
+    "janv. 2021"
+   ]
+  }
+ },
+ {
+  "t": "Démocratie",
+  "s": "Les citoyens doivent pouvoir déclencher eux-mêmes un référendum, avec assez de signatures.",
+  "x": "C'est le « RIC », le référendum d'initiative citoyenne, très réclamé pendant les Gilets jaunes.",
+  "p": {
+   "le-pen": [
+    2,
+    "RIC à partir de 500 000 signatures",
+    "https://www.ici.fr/infos/politique/presidentielle-referendum-septennat-proportionnelle-marine-le-pen-propositions-democratie-1649767796",
+    "2022"
+   ],
+   "melenchon": [
+    2,
+    "Instaurer le RIC",
+    "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1#une-republique-de-la-souverainete-populaire-permanente",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    1,
+    "Abaisser le seuil du référendum d'initiative partagée",
+    "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+    "déc. 2026"
+   ],
+   "glucksmann": [
+    1,
+    "Droit d'initiative citoyenne pour des référendums",
+    "https://place-publique.eu/document/3Ari5O0s5O1L4iK1uyUhI0/pp-acte-un.pdf",
+    "juin 2025"
+   ],
+   "philippe": [
+    -2,
+    "Le RIC « va trop loin »",
+    "https://www.franceinfo.fr/economie/transports/gilets-jaunes/gilets-jaunes-le-ric-semble-aller-trop-loin-dans-la-remise-en-cause-de-la-democratie-representative-estime-edouard-philippe_3168399.html",
+    "janv. 2019"
+   ],
+   "attal": [
+    0,
+    "Une journée annuelle de référendums, sans RIC",
+    "https://attalpresident.fr/actualites/dans-le-jdd-gabriel-attal-veut-proposer-la-plus-grande-reforme-institutionnelle-depuis-1958",
+    "2025"
+   ],
+   "retailleau": [
+    1,
+    "Favorable, « mais encadré »",
+    "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-propose-une-revolution-copernicienne-dans-laquelle-la-constitution-ne-serait-plus-le-bouclier-qui-prote",
+    "sept. 2026"
+   ],
+   "zemmour": [
+    0,
+    "Préfère que le président propose les référendums",
+    "https://www.publicsenat.fr/actualites/non-classe/presidentielle-ric-rip-50-nuances-de-referendums-dans-les-programmes-des-candidats",
+    "2021"
+   ]
+  }
+ },
+ {
+  "t": "Fin de vie",
+  "s": "Il faut autoriser l'aide active à mourir, sous conditions strictes.",
+  "x": "Le Parlement examine depuis 2025 une loi permettant à certains malades incurables de demander une aide pour mourir.",
+  "p": {
+   "le-pen": [
+    -1,
+    "Son groupe a voté contre à une large majorité",
+    "https://datan.fr/votes/legislature-17/vote_2107",
+    "2025"
+   ],
+   "melenchon": [
+    2,
+    "Inscrire le droit de mourir dans la dignité dans la Constitution",
+    "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2#une-nouvelle-etape-des-libertes-et-de-l-emancipation-individuelle",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    -2,
+    "« Cette loi est mauvaise »",
+    "https://video-streaming.orange.fr/actu-politique/david-lisnard-contre-un-droit-a-l-aide-active-a-mourir-CNT000002gYwMd.html",
+    "2025"
+   ],
+   "philippe": [
+    -1,
+    "Pas pour l'inscrire dans la loi",
+    "https://actu.orange.fr/politique/fin-de-vie-edouard-philippe-se-confie-sur-son-parcours-personnel-sans-etre-pour-une-inscription-dans-la-loi-magic-CNT000002hd3Ip.html",
+    "2025"
+   ],
+   "attal": [
+    1,
+    "Défend le texte",
+    "https://www.franceinfo.fr/societe/euthanasie/aide-a-mourir-bruno-retailleau-s-oppose-au-texte-line-renaud-et-gabriel-attal-le-defendent_7240641.html",
+    "mai 2025"
+   ],
+   "retailleau": [
+    -2,
+    "« Je reste contre l'euthanasie »",
+    "https://www.franceinfo.fr/societe/euthanasie/aide-a-mourir-bruno-retailleau-s-oppose-au-texte-line-renaud-et-gabriel-attal-le-defendent_7240641.html",
+    "mai 2025"
+   ],
+   "zemmour": [
+    -2,
+    "Contre : « une espèce de rétablissement de la peine de mort »",
+    "https://www.cnews.fr/france/2025-05-18/aide-mourir-cest-une-espece-de-retablissement-de-la-peine-de-mort-qui-ne-dit-pas",
+    "mai 2025"
+   ]
+  }
+ },
+ {
+  "t": "Justice",
+  "s": "Il faut rétablir des peines minimales obligatoires pour les récidivistes.",
+  "x": "On parle de « peines planchers ». Elles ont existé de 2007 à 2014.",
+  "p": {
+   "le-pen": [
+    2,
+    "Proposition de loi de son groupe",
+    "https://www.assemblee-nationale.fr/dyn/17/dossiers/peines_planchers_crimes_delits",
+    "sept. 2024"
+   ],
+   "melenchon": [
+    -2,
+    "« Fermement opposée » (son groupe)",
+    "https://www.assemblee-nationale.fr/dyn/17/amendements/1586/AN/29",
+    "juin 2025"
+   ],
+   "lisnard": [
+    2,
+    "Rétablir les peines planchers",
+    "https://unenouvelleenergie.fr/notre-programme/securite/",
+    "programme"
+   ],
+   "glucksmann": [
+    0,
+    "« Sans naïveté » sur la sécurité, sans se prononcer",
+    "https://www.publicsenat.fr/actualites/politique/narcotrafic-raphael-glucksmann-defend-une-politique-sans-naivete-aucune-sur-la-securite",
+    "2025"
+   ],
+   "philippe": [
+    2,
+    "« Des peines planchers, je les propose »",
+    "https://www.youtube.com/watch?v=rvBF25qV2Y8&t=1414s",
+    "nov. 2026"
+   ],
+   "attal": [
+    1,
+    "Peines exécutées en entier, justice des mineurs durcie",
+    "https://www.vie-publique.fr/loi/297360-justice-penale-des-mineurs-loi-attal-du-23-juin-2025",
+    "juin 2025"
+   ],
+   "retailleau": [
+    2,
+    "« Il faut des peines planchers immédiatement »",
+    "https://www.europe1.fr/emissions/pascal-praud-et-vous/policiers-agresses-a-tourcoing-il-faut-des-peines-planchers-immediatement-insiste-bruno-retailleau-773163",
+    "2025"
+   ],
+   "zemmour": [
+    2,
+    "Peines planchers pour chaque crime et délit (2022)",
+    "https://web.archive.org/web/20220426082925/https://programme.ericzemmour.fr/justice",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Climat",
+  "s": "Il faut maintenir la fin de la vente des voitures neuves essence et diesel en 2035.",
+  "x": "L'Union européenne a décidé d'arrêter la vente des voitures thermiques neuves en 2035. Certains veulent revenir dessus.",
+  "p": {
+   "le-pen": [
+    -2,
+    "Abandonner l'interdiction de 2035 (programme européen du RN)",
+    "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+    "2024"
+   ],
+   "glucksmann": [
+    2,
+    "Pour",
+    "https://www.portail-cartegrise.fr/s/elections-europeennes-interdiction-moteurs-thermiques",
+    "2024"
+   ],
+   "attal": [
+    1,
+    "Son groupe a voté pour garder 2035",
+    "https://www.franceinfo.fr/economie/automobile/l-assemblee-nationale-vote-contre-la-fin-de-la-vente-des-voitures-thermiques-en-2035_7081776.html",
+    "févr. 2025"
+   ],
+   "zemmour": [
+    -2,
+    "Contre (programme 2022)",
+    "https://web.archive.org/web/20220426085430/https://programme.ericzemmour.fr/environnement",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Temps de travail",
+  "s": "Il faut sortir des 35 heures et augmenter le temps de travail.",
+  "x": "Depuis 2000, la durée légale du travail est de 35 heures par semaine. Au-delà, ce sont des heures supplémentaires.",
+  "p": {
+   "le-pen": [
+    1,
+    "Revenir sur les 35 heures dans les entreprises, pas dans la fonction publique (J. Bardella)",
+    "https://www.cnews.fr/france/2024-11-12/jordan-bardella-il-faut-pouvoir-revenir-sur-les-35-heures-dans-les-entreprises",
+    "nov. 2024"
+   ],
+   "melenchon": [
+    -2,
+    "Rétablir les 35 heures, 32 heures pour les métiers pénibles ou de nuit",
+    "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1#reduire-le-temps-de-travail-et-faire-naitre-une-societe-du-temps-choisi",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    2,
+    "« Nous sortirons du carcan rigide des 35 heures »",
+    "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html",
+    "déc. 2026"
+   ],
+   "philippe": [
+    2,
+    "Augmenter la durée du travail « dans la semaine » et sur la vie",
+    "https://actu.orange.fr/politique/s-il-est-elu-en-2027-edouard-philippe-affirme-qu-il-augmentera-la-duree-du-temps-de-travail-magic-CNT000002jjzor.html",
+    "2025"
+   ],
+   "attal": [
+    1,
+    "« Sortir du carcan des 35 heures »",
+    "https://www.europe1.fr/politique/gabriel-attal-et-gerald-darmanin-veulent-moins-de-hausses-dimpots-et-plus-de-valorisation-du-travail-4271455",
+    "2025"
+   ],
+   "retailleau": [
+    2,
+    "Supprimer les 35 heures",
+    "https://www.publicsenat.fr/actualites/politique/la-fete-est-finie-bruno-retailleau-veut-supprimer-les-35-heures-inciter-a-la-reprise-dactivite-et-plafonner-les-aides-sociales-pour-relancer-lemploi",
+    "janv. 2026"
+   ],
+   "zemmour": [
+    2,
+    "Les 35 heures, « une erreur » (programme 2022)",
+    "https://www.aefinfo.fr/depeche/667355-les-propositions-deric-zemmour-pour-rendre-au-travail-son-sens-son-salaire-et-sa-valeur",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Déficit",
+  "s": "Revenir à un déficit public sous 3 % du PIB doit être une priorité.",
+  "x": "Le déficit, c'est ce que l'État dépense en plus de ce qu'il gagne chaque année. Les règles européennes fixent un plafond de 3 % du PIB.",
+  "p": {
+   "le-pen": [
+    1,
+    "Déficit sous 3 % en 2030, 140 milliards d'économies d'ici 2032",
+    "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+    "oct. 2026"
+   ],
+   "melenchon": [
+    -2,
+    "Suspendre la règle des 3 % pour tous",
+    "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1#la-construction-d-un-bloc-de-bifurcation-en-europe",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    2,
+    "Dépenses sous 50 % du PIB, règle d'or budgétaire",
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "programme"
+   ],
+   "philippe": [
+    2,
+    "Déficit sous 3 % en 2030, règle d'or dans la Constitution",
+    "https://www.publicsenat.fr/actualites/economie/entreprises-un-deal-a-250-milliards-deuros-sur-un-quinquennat-que-represente-la-proposition-dedouard-philippe",
+    "2026"
+   ],
+   "attal": [
+    2,
+    "Règle d'or budgétaire dans la Constitution",
+    "https://www.franceinfo.fr/economie/crise/rigueur/deficit-public-en-brisant-le-tabou-de-la-rigueur-gabriel-attal-prepare-t-il-les-francais-a-l-idee-d-un-nouveau-tour-de-vis-budgetaire_6450355.html",
+    "2024"
+   ],
+   "retailleau": [
+    2,
+    "« Un grand coup de frein à la dépense publique »",
+    "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-la-poudriere-financiere-bruno-retailleau-promet-des-economies-de-pres-de-197-milliards-deuros-12-10-2026-TRVEVPXGNBHL5AWDOKD7IBPXBQ.php",
+    "oct. 2026"
+   ],
+   "zemmour": [
+    2,
+    "Déficit sous 3 % dès 2025 (programme 2022)",
+    "https://www.publicsenat.fr/actualites/non-classe/dette-publique-quelles-sont-les-propositions-des-candidats-a-la-presidentielle",
+    "2022"
+   ],
+   "glucksmann": [
+    0,
+    "Vise une stabilisation de la dette d'ici 2032, sans objectif de 3 % affiché",
+    "https://www.blick.ch/fr/monde/france/raphael-glucksmann-200-milliards-pour-lecologie/ss80z96",
+    "nov. 2026"
+   ]
+  }
+ },
+ {
+  "t": "Éducation",
+  "s": "L'uniforme doit devenir obligatoire à l'école.",
+  "x": "Une expérimentation de tenue unique a été lancée dans une centaine d'établissements en 2024.",
+  "p": {
+   "le-pen": [
+    2,
+    "Proposition de loi du RN pour l'uniforme obligatoire",
+    "https://lcp.fr/actualites/uniforme-ecole-rassemblement-national-echoue-rendre-obligatoire-160476",
+    "janv. 2023"
+   ],
+   "melenchon": [
+    -2,
+    "Mettre fin à l'expérimentation de l'uniforme",
+    "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2#reconstruire-une-ecole-globale-pour-l-egalite-et-l-emancipation",
+    "nov. 2026"
+   ],
+   "philippe": [
+    0,
+    "Chaque établissement pourrait choisir",
+    "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-philippe-et-attal-font-de-lecole-un-nouveau-terrain-de-bataille-au-risque-dereinter-le-bilan-macron",
+    "2026"
+   ],
+   "attal": [
+    1,
+    "Favorable, a lancé l'expérimentation en 2024",
+    "https://www.francebleu.fr/infos/education/uniforme-a-l-ecole-ce-que-l-on-sait-sur-l-experimentation-de-grande-ampleur-annoncee-par-gabriel-attal-8411796",
+    "2024"
+   ],
+   "retailleau": [
+    2,
+    "Cosigne une loi pour l'uniforme obligatoire",
+    "https://www.publicsenat.fr/actualites/politique/uniformes-obligatoires-a-l-ecole-une-proposition-de-loi-deposee-au-senat-231733",
+    "2024"
+   ],
+   "zemmour": [
+    2,
+    "« Il est plus que temps d'imposer l'uniforme »",
+    "https://www.cnews.fr/france/2023-09-10/eric-zemmour-il-est-plus-que-temps-dimposer-luniforme-lecole-1395112",
+    "sept. 2023"
+   ]
+  }
+ },
+ {
+  "t": "Santé",
+  "s": "Il faut embaucher massivement dans les hôpitaux publics.",
+  "x": "Manque de soignants, urgences saturées : l'hôpital public est l'une des premières inquiétudes des Français.",
+  "p": {
+   "le-pen": [
+    0,
+    "Réduire l'administratif à l'hôpital, sans objectif d'embauches",
+    "https://rassemblementnational.fr/22-mesures",
+    "programme"
+   ],
+   "melenchon": [
+    2,
+    "Plan pluriannuel de recrutement de soignants",
+    "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4#faire-passer-la-sante-d-abord-et-reconstruire-les-etablissements-de-sante-publics-notamment-les-hopitaux",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    -1,
+    "Réduire le personnel non médical des hôpitaux",
+    "https://www.fhf.fr/sites/default/files/2026-05/Panorama%20FHF%20-%20Semaine%20du%204%20mai.pdf",
+    "mai 2026"
+   ],
+   "glucksmann": [
+    2,
+    "Plan pluriannuel de recrutement des soignants",
+    "https://www.mon-salaire-net.fr/blog/raphael-glucksmann-presente-le-programme-de-place-publique-pour-la-presidentielle-smic-a-1-600-e-taxe-amazon-et-enjeux-de-defense-et-de-democratie/",
+    "2025"
+   ],
+   "retailleau": [
+    -1,
+    "Réforme de la gouvernance, pas d'embauches publiques en plus",
+    "https://www.europe1.fr/politique/sante-les-propositions-de-bruno-retailleau-face-a-la-crise-de-lhopital-public-4114910",
+    "2026"
+   ],
+   "zemmour": [
+    2,
+    "40 000 embauches à l'hôpital (programme 2022)",
+    "https://www.egora.fr/actus-pro/politiques/obligation-de-garde-medecins-salaries-dans-les-deserts-ame-et-ars-aux",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Logement",
+  "s": "Il faut encadrer les loyers dans les villes où ils sont trop chers.",
+  "x": "À Paris, Lyon ou Lille, les loyers ne peuvent pas dépasser un plafond fixé par la loi. Ce dispositif est contesté.",
+  "p": {
+   "le-pen": [
+    -1,
+    "Son groupe a voté contre la pérennisation",
+    "https://lcp.fr/actualites/encadrement-des-loyers-l-assemblee-vote-en-faveur-d-une-perennisation-du-dispositif",
+    "2025"
+   ],
+   "melenchon": [
+    2,
+    "Geler les loyers puis les encadrer partout",
+    "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3#garantir-le-droit-au-logement",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    -2,
+    "Contre : libérer le marché",
+    "https://www.unenouvelleenergie.fr/david-lisnard-face-a-la-crise-du-logement-il-est-temps-de-briser-cette-spirale-infernale/",
+    "2025"
+   ],
+   "glucksmann": [
+    2,
+    "Encadrer les loyers dans les zones tendues (programme Place publique)",
+    "https://programme.lafranceinsoumise.fr/comparateur-place-publique-2025/",
+    "2025"
+   ],
+   "philippe": [
+    -2,
+    "L'encadrement détruit une ville « à l'exception d'un bombardement »",
+    "https://www.immomatin.com/franchise/reseaux-franchise/renforcer-le-droit-du-proprietaire-pour-fluidifier-le-marche-edouard-philippe-congres-fnaim-2025.html",
+    "2025"
+   ],
+   "attal": [
+    -1,
+    "Préfère un « choc d'offre » de construction",
+    "https://www.vie-publique.fr/discours/293035-gabriel-attal-14022024-annonces-pour-accelerer-construction-de-logements",
+    "févr. 2024"
+   ],
+   "retailleau": [
+    -2,
+    "Supprimer l'encadrement dans certaines villes",
+    "https://www.journaldelagence.com/1411841-presidentielle-2027-les-propositions-de-bruno-retailleau-pour-relancer-le-logement",
+    "2026"
+   ]
+  }
+ },
+ {
+  "t": "Agriculture",
+  "s": "L'État doit garantir des prix minimum aux agriculteurs.",
+  "x": "Les « prix planchers » empêcheraient d'acheter les produits agricoles en dessous de leur coût de production.",
+  "p": {
+   "le-pen": [
+    1,
+    "Pour, à condition de réduire les normes et le libre-échange",
+    "https://www.publicsenat.fr/actualites/politique/prix-planchers-dans-lagriculture-un-prix-garanti-ne-peut-fonctionner-que-si-on-nimpose-pas-la-multiplication-des-normes-estime-marine-le-pen",
+    "2024"
+   ],
+   "melenchon": [
+    2,
+    "Prix minimum garantis pour les agriculteurs",
+    "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3#souverainete-alimentaire-et-revolution-agricole-pour-une-agriculture-ecologique-et-paysanne",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    -1,
+    "Rémunération juste, sans prix fixés par l'État",
+    "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+    "programme"
+   ],
+   "glucksmann": [
+    2,
+    "Garantir le revenu par des prix planchers (programme Place publique)",
+    "https://programme.lafranceinsoumise.fr/comparateur-place-publique-2025/",
+    "2025"
+   ],
+   "philippe": [
+    0,
+    "Prudent, attend des précisions",
+    "https://www.franceinfo.fr/societe/salon-de-l-agriculture/reportage-au-salon-de-l-agriculture-un-accueil-chaleureux-mais-sans-effusion-pour-edouard-philippe_6395761.html",
+    "2024"
+   ],
+   "attal": [
+    -1,
+    "Pas de prix fixés par l'État, indicateurs de coûts (Egalim)",
+    "https://www.vie-publique.fr/discours/293101-gabriel-attal-21022024-crise-agricole-et-souverainete-agricole",
+    "févr. 2024"
+   ],
+   "retailleau": [
+    -2,
+    "Contre, une idée « socialiste »",
+    "https://www.publicsenat.fr/actualites/colere-des-agriculteurs/salon-de-lagriculture-emmanuel-macron-veut-un-prix-plancher-pour-les-denrees-agricoles-qui-fait-deja-polemique",
+    "févr. 2024"
+   ],
+   "zemmour": [
+    1,
+    "Prix planchers via les centrales d'achat (2022)",
+    "https://www.agriculture-environnement.fr/2022/03/29/presidentielles-2022-programmes-revenu-agricole",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Environnement",
+  "s": "Il faut interdire les pesticides les plus dangereux, comme le glyphosate.",
+  "x": "Le glyphosate est un désherbant controversé. L'Europe l'a réautorisé jusqu'en 2033.",
+  "p": {
+   "le-pen": [
+    -1,
+    "Son groupe européen a voté contre la réduction des pesticides",
+    "https://basta.media/Pesticides-betonisation-agriculture-biologique-inconsistance-Rassemblement-national-RN-Bardella-ecologie",
+    "nov. 2023"
+   ],
+   "melenchon": [
+    2,
+    "Interdire immédiatement glyphosate et néonicotinoïdes",
+    "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1#pollutions-desempoisonner-le-monde",
+    "nov. 2026"
+   ],
+   "lisnard": [
+    -1,
+    "Pour un « usage raisonné », contre les interdictions",
+    "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+    "programme"
+   ],
+   "glucksmann": [
+    2,
+    "Interdire les plus néfastes, dont le glyphosate",
+    "https://www.glucksmann2024.eu/pour_une_europe_ecologique",
+    "2024"
+   ],
+   "philippe": [
+    -1,
+    "Son groupe a voté la loi Duplomb (retour de néonicotinoïdes)",
+    "https://datan.fr/votes/legislature-17/vote_2957",
+    "2025"
+   ],
+   "attal": [
+    -1,
+    "« Pas d'interdiction sans solution »",
+    "https://www.vitisphere.com/actualite-101327-pas-dinterdiction-sans-solution-pas-de-surtransposition-promet-gabriel-attal-pour-les-phytos.html",
+    "2024"
+   ],
+   "retailleau": [
+    -2,
+    "Contre des interdictions plus strictes qu'en Europe",
+    "https://www.agri-mutuel.com/politique-economie/au-salon-bruno-retailleau-entre-en-guerre-contre-la-culture-du-blocage/",
+    "2026"
+   ],
+   "zemmour": [
+    -1,
+    "Réduire par la robotique plutôt qu'interdire (2022)",
+    "https://www.agriculture-environnement.fr/2022/03/28/eric-zemmour-programme-agricole-presidentielle-2022",
+    "2022"
+   ]
+  }
+ },
+ {
+  "t": "Médias",
+  "s": "Il faut privatiser l'audiovisuel public (France Télévisions, Radio France).",
+  "x": "L'audiovisuel public est financé par l'État, environ 4 milliards d'euros par an.",
+  "p": {
+   "le-pen": [
+    2,
+    "Tout privatiser sauf l'outre-mer, l'international et une radio d'urgence",
+    "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+    "déc. 2026"
+   ],
+   "lisnard": [
+    1,
+    "Recentrer, et éventuellement privatiser des chaînes comme France 2",
+    "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-privatiser-les-services-publics/",
+    "mai 2026"
+   ],
+   "glucksmann": [
+    -2,
+    "Garantir un financement durable",
+    "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+    "déc. 2026"
+   ],
+   "attal": [
+    -1,
+    "« Évidemment qu'on va continuer à financer l'audiovisuel public »",
+    "https://www.franceinfo.fr/economie/medias/suppression-de-la-redevance-audiovisuelle-evidemment-qu-on-va-continuer-a-financer-l-audiovisuel-public-assure-gabriel-attal_4997883.html",
+    "2022"
+   ],
+   "zemmour": [
+    2,
+    "« Il faut privatiser l'audiovisuel public »",
+    "https://x.com/ZemmourEric/status/1964234516567855147",
+    "2025"
+   ]
+  }
+ }
+]

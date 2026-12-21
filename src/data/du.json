@@ -1,0 +1,75 @@
+{
+ "src": "Ifop (16 déc.), YouGov (15 déc.), Ifop (30 nov.)",
+ "d": [
+  [
+   "le-pen",
+   "lisnard",
+   51,
+   49,
+   "Ifop",
+   "16 déc.",
+   "50/50 le 9 déc.",
+   "2026-12-16"
+  ],
+  [
+   "le-pen",
+   "glucksmann",
+   55,
+   45,
+   "Ifop",
+   "16 déc.",
+   "56/44 le 9 déc.",
+   "2026-12-16"
+  ],
+  [
+   "le-pen",
+   "philippe",
+   57,
+   43,
+   "Ifop",
+   "16 déc.",
+   "57/43 le 9 déc.",
+   "2026-12-16"
+  ],
+  [
+   "le-pen",
+   "attal",
+   60,
+   40,
+   "YouGov",
+   "15 déc.",
+   "55/45 le 17 nov.",
+   "2026-12-15"
+  ],
+  [
+   "le-pen",
+   "retailleau",
+   61,
+   39,
+   "Ifop",
+   "30 nov.",
+   "58/42 le 25 août",
+   "2026-11-30"
+  ],
+  [
+   "le-pen",
+   "melenchon",
+   66,
+   34,
+   "Ifop",
+   "16 déc.",
+   "67/33 le 9 déc.",
+   "2026-12-16"
+  ],
+  [
+   "philippe",
+   "melenchon",
+   62,
+   38,
+   "YouGov",
+   "15 déc.",
+   "61/39 le 17 nov.",
+   "2026-12-15"
+  ]
+ ]
+}
