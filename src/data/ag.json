@@ -1,26 +1,6 @@
 {
  "next": [
   [
-   "2026-12-21T18:45",
-   "philippe",
-   "Réunion publique",
-   "Colmar, salle des Familles (« Grand tour »)",
-   [
-    "https://www.edouardphilippe.fr/",
-    "https://www.newsminimalist.com/articles/edouard-philippe-to-hold-colmar-meeting-december-21-as-bruno-retailleau-cancels-visit-8c76d818"
-   ]
-  ],
-  [
-   "2026-12-21T19:30",
-   "retailleau",
-   "Réunion publique",
-   "« À vous la parole », Saint-Max (Meurthe-et-Moselle)",
-   [
-    "https://www.avecretailleau.fr/direct"
-   ],
-   1
-  ],
-  [
    "2026-12-22",
    "philippe",
    "Réunion publique",
@@ -82,6 +62,26 @@
   ]
  ],
  "past": [
+  [
+   "2026-12-21T19:30",
+   "retailleau",
+   "Réunion publique",
+   "« À vous la parole », Saint-Max (Meurthe-et-Moselle)",
+   [
+    "https://www.avecretailleau.fr/direct"
+   ],
+   1
+  ],
+  [
+   "2026-12-21T18:45",
+   "philippe",
+   "Réunion publique",
+   "Colmar, salle des Familles (« Grand tour »)",
+   [
+    "https://www.edouardphilippe.fr/",
+    "https://www.newsminimalist.com/articles/edouard-philippe-to-hold-colmar-meeting-december-21-as-bruno-retailleau-cancels-visit-8c76d818"
+   ]
+  ],
   [
    "2026-12-20T19:30",
    "le-pen",
