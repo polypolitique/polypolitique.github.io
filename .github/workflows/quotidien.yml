@@ -1,0 +1,45 @@
+name: Mise à jour quotidienne
+on:
+  schedule:
+    - cron: "15 4 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: quotidien
+  cancel-in-progress: false
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: sudo apt-get update -q && sudo apt-get install -y -q fonts-inter
+      - name: Mise à jour (sondages, actus, édition, construction, contrôle)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/quotidien.py "${{ vars.SITE_URL || 'https://polypolitique.github.io' }}"
+      - name: Garder les données du jour dans le dépôt
+        run: |
+          git config user.name "polypolitique-bot"
+          git config user.email "polypolitique-bot@users.noreply.github.com"
+          git add src/data index.html
+          git diff --cached --quiet || (git commit -m "Édition du $(date +%F)" && git push)
+      - name: Prévenir si un candidat franchit le seuil de 3 %
+        if: hashFiles('travail/alertes.txt') != ''
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          titre="Polypolitique : seuil de 3 % franchi"
+          deja=$(gh api "repos/${{ github.repository }}/issues?state=open" --jq "[.[] | select(.title == \"$titre\")] | length")
+          [ "$deja" != "0" ] || gh api repos/${{ github.repository }}/issues -f title="$titre" -F body=@travail/alertes.txt
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - uses: actions/deploy-pages@v4
