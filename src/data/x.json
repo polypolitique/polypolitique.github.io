@@ -1,51 +1,57 @@
 {
  "le-pen": {
-  "md": "LCP, « Conversation française » avec Marc Levy · 19 déc.",
+  "md": "LCP, « Conversation française », avec Anna Cabana et Marc Levy, en rediffusion… · 20 déc.",
   "tr": [
    "down",
    "En baisse : −3,5 points depuis septembre (Ipsos, début déc.)"
   ],
-  "k": "Revers judiciaire : la Cour de cassation refuse de transmettre sa QPC. Pourvoi examiné le 4 mars 2027."
+  "k": "Sondage Harris : Le Pen à 50/50 face à Lisnard, 66 % contre 34 % face à Mélenchon au second tour",
+  "kd": "2026-12-21"
  },
  "melenchon": {
-  "md": "LCP et Public Sénat, face à la presse présidentielle · 7 déc.",
+  "md": "Meeting, Capesterre-Belle-Eau (Guadeloupe) · 17 déc.",
   "tr": [
    "up",
    "En hausse : +2 points depuis septembre (Ipsos, début déc.)"
   ],
-  "k": "Appelle LFI à élargir sa base ; les Écologistes hésitent à le rallier."
+  "k": "Sondage Toluna Harris : Mélenchon entre 18 et 19 %, Lisnard entre 17 et 18 % au premier tour.",
+  "kd": "2026-12-21"
  },
  "philippe": {
-  "md": "LCI, « Objectif 2027 » · 8 déc.",
+  "md": "Réunion publique, Templeuve-en-Pévèle (Nord) · 19 déc.",
   "tr": [
    "down",
    "En baisse : 7,5 à 12 % chez Ipsos début décembre, contre 13,8 % en moyenne sur 4 mois"
   ],
-  "k": "Juge le second quinquennat Macron « le plus raté de la Ve République »."
+  "k": "Philippe en réunion publique à Colmar le 21 décembre.",
+  "kd": "2026-12-21"
  },
  "glucksmann": {
-  "md": "LCP et Public Sénat, face à la presse présidentielle · 7 déc.",
+  "md": "Conférence de presse, À Paris, avec Bernard Cazeneuve qui lui apporte son soutien · 18 déc.",
   "tr": [
    "flat",
    "Stable : 11 à 14 % chez Ipsos, proche de sa moyenne (12 %)"
   ],
-  "k": "Reçoit le soutien de Bernard Cazeneuve le 18 déc."
+  "k": "Le 20 décembre, Matthieu Pigasse a critiqué Glucksmann et soutient une coalition autour de Mélenchon.",
+  "kd": "2026-12-21"
  },
  "lisnard": {
-  "md": "France 2, « L'Heure de vérité » · 10 déc.",
+  "md": "RTL, Interview : « Nous avons vocation à gouverner ensemble » · 15 déc.",
   "tr": [
    "up",
    "Forte hausse : 16 à 17 % sur le dernier mois (Sondax, Presitracker), contre 9,8 % sur 4 mois"
   ],
-  "k": "Propulsé troisième homme, il devient la cible de ses concurrents."
+  "k": "Sondage Harris : Lisnard à 17-18 %, Mélenchon à 18-19 %, 50/50 face à Le Pen au second tour",
+  "kd": "2026-12-21"
  },
  "attal": {
-  "md": "LCP et Public Sénat, face à la presse présidentielle · 7 déc.",
+  "md": "Déplacement, Manche (10-11 décembre) : Saint-James, Mont-Saint-Michel, Granville,… · 11 déc.",
   "tr": [
    "down",
    "En baisse : 3 à 7,5 % chez Ipsos, sous sa moyenne (8,2 %)"
   ],
-  "k": "Pas de primaire : il maintient sa candidature."
+  "k": "L'équipe d'Attal lance un outil pour convaincre ses proches à Noël",
+  "kd": "2026-12-21"
  },
  "hollande": {
   "md": null,
@@ -57,12 +63,12 @@
   "k": "Pas candidat pour l'instant : décision en janvier ou février."
  },
  "retailleau": {
-  "md": "LCP et Public Sénat, face à la presse présidentielle · 7 déc.",
+  "md": "Déplacement, Nîmes, puis réunion publique à Sète (salle Georges-Brassens) · 18 déc.",
   "tr": [
    "flat",
    "Incertain : 3 à 9 % chez Ipsos selon les hypothèses, moyenne 6,8 %"
   ],
-  "k": "Le dîner avec Philippe et Lisnard « n'a débouché sur rien »."
+  "k": "Rien de nouveau aujourd'hui."
  },
  "faure": {
   "md": null,
@@ -73,11 +79,11 @@
   "k": "Propose une double primaire à gauche, reste flou sur sa candidature."
  },
  "zemmour": {
-  "md": "LCP et Public Sénat, face à la presse présidentielle · 7 déc.",
+  "md": "Réunion publique, Port-Saint-Père (Loire-Atlantique), face à environ 200 manifestants · 16 déc.",
   "tr": [
    "na",
    "Pas de mesure récente trouvée"
   ],
-  "k": "Annonce que 2027 sera sa dernière campagne."
+  "k": "Rien de nouveau aujourd'hui."
  }
 }

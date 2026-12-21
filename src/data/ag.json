@@ -1,16 +1,6 @@
 {
  "next": [
   [
-   "2026-12-20T19:30",
-   "le-pen",
-   "LCP",
-   "« Conversation française », avec Anna Cabana et Marc Levy, en rediffusion (aussi les 25/12 à 0 h 50, 29/12 à 10 h 30 et 4/01 à 20 h 30)",
-   [
-    "https://lcp.fr/presse/communiques-de-presse/conversation-francaise-avec-marine-le-pen-et-marc-levy-inedit-446466",
-    "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412"
-   ]
-  ],
-  [
    "2026-12-21T18:45",
    "philippe",
    "Réunion publique",
@@ -93,6 +83,16 @@
  ],
  "past": [
   [
+   "2026-12-20T19:30",
+   "le-pen",
+   "LCP",
+   "« Conversation française », avec Anna Cabana et Marc Levy, en rediffusion (aussi les 25/12 à 0 h 50, 29/12 à 10 h 30 et 4/01 à 20 h 30)",
+   [
+    "https://lcp.fr/presse/communiques-de-presse/conversation-francaise-avec-marine-le-pen-et-marc-levy-inedit-446466",
+    "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412"
+   ]
+  ],
+  [
    "2026-12-19T16:00",
    "le-pen",
    "LCP",
@@ -114,16 +114,6 @@
   ],
   [
    "2026-12-18",
-   "le-pen",
-   "Banquet",
-   "« Grand banquet de Noël » à Colmar, charge contre LFI",
-   [
-    "https://www.cnews.fr/france/2026-12-18/presidentielle-2027-colmar-accueille-marine-le-pen-ce-vendredi-pour-son-grand",
-    "https://www.boursorama.com/actualite-economique/actualites/a-colmar-le-pen-s-en-prend-a-lfi-et-denonce-des-fatwas-contre-les-banquets-3961717c0c3f0e1ca2cd00d4517636a4"
-   ]
-  ],
-  [
-   "2026-12-18",
    "retailleau",
    "Déplacement",
    "Nîmes, puis réunion publique à Sète (salle Georges-Brassens)",
@@ -131,6 +121,16 @@
     "https://echo-des-tribunes.com/herault-tribune/articles/presidentielle-2027-a-sete-bruno-retailleau-defend-sa-candidature-devant-une-salle-clairsemee",
     "https://2027pourquivoter.fr/actualites/retailleau-a-nimes-et-sete-pour-des-rencontres-citoyennes/",
     "https://www.boursedirect.fr/fr/actualites/categorie/politique/presidentielle-lisnard-une-porte-de-sortie-inesperee-pour-retailleau-afp-e6e78551a9ae038e95b14fb0390e8d2c3dc56deb"
+   ]
+  ],
+  [
+   "2026-12-18",
+   "le-pen",
+   "Banquet",
+   "« Grand banquet de Noël » à Colmar, charge contre LFI",
+   [
+    "https://www.cnews.fr/france/2026-12-18/presidentielle-2027-colmar-accueille-marine-le-pen-ce-vendredi-pour-son-grand",
+    "https://www.boursorama.com/actualite-economique/actualites/a-colmar-le-pen-s-en-prend-a-lfi-et-denonce-des-fatwas-contre-les-banquets-3961717c0c3f0e1ca2cd00d4517636a4"
    ]
   ],
   [
@@ -164,22 +164,22 @@
    1
   ],
   [
-   "2026-12-16",
-   "philippe",
-   "Réunion publique",
-   "Pessac (Gironde)",
-   [
-    "https://www.edouardphilippe.fr/"
-   ],
-   1
-  ],
-  [
    "2026-12-16T20:00",
    "zemmour",
    "Réunion publique",
    "Port-Saint-Père (Loire-Atlantique), face à environ 200 manifestants",
    [
     "https://www.ouest-france.fr/elections/presidentielle/direct-visite-deric-zemmour-pres-de-nantes-pres-de-150-personnes-manifestent-contre-sa-presence-a-port-saint-pere-91ecf9a1-c8fe-45d9-aa79-085a214c7150"
+   ],
+   1
+  ],
+  [
+   "2026-12-16",
+   "philippe",
+   "Réunion publique",
+   "Pessac (Gironde)",
+   [
+    "https://www.edouardphilippe.fr/"
    ],
    1
   ],
@@ -225,16 +225,6 @@
   ],
   [
    "2026-12-12",
-   "le-pen",
-   "Déplacement",
-   "Mayotte (12-13 décembre), réunion publique le 13",
-   [
-    "https://www.dhnet.be/dernieres-depeches/2026/12/12/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon-SHVBBPSC3RAF5BP2JSGEBQXUVE/",
-    "https://lejournaldemayotte.yt/articles/marine-le-pen-attendue-a-mayotte-sur-fond-de-revendications-migratoires-et-securitaires"
-   ]
-  ],
-  [
-   "2026-12-12",
    "philippe",
    "Réunion publique",
    "Cesson-Sévigné et Château-Gontier",
@@ -242,6 +232,16 @@
     "https://www.edouardphilippe.fr/"
    ],
    1
+  ],
+  [
+   "2026-12-12",
+   "le-pen",
+   "Déplacement",
+   "Mayotte (12-13 décembre), réunion publique le 13",
+   [
+    "https://www.dhnet.be/dernieres-depeches/2026/12/12/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon-SHVBBPSC3RAF5BP2JSGEBQXUVE/",
+    "https://lejournaldemayotte.yt/articles/marine-le-pen-attendue-a-mayotte-sur-fond-de-revendications-migratoires-et-securitaires"
+   ]
   ],
   [
    "2026-12-11",
