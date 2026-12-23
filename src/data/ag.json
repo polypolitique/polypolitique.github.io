@@ -1,36 +1,6 @@
 {
  "next": [
   [
-   "2026-12-22",
-   "philippe",
-   "Réunion publique",
-   "Haguenau (Bas-Rhin)",
-   [
-    "https://www.edouardphilippe.fr/"
-   ],
-   1
-  ],
-  [
-   "2026-12-22T12:00",
-   "retailleau",
-   "Réunion publique",
-   "« À vous la parole », Belfort, salle des fêtes",
-   [
-    "https://www.avecretailleau.fr/direct",
-    "https://www.toutmontbeliard.com/2026/12/18/bruno-retailleau-en-meeting-a-belfort/"
-   ]
-  ],
-  [
-   "2026-12-22T18:30",
-   "retailleau",
-   "Réunion publique",
-   "« À vous la parole », Reichstett (Bas-Rhin)",
-   [
-    "https://www.avecretailleau.fr/direct"
-   ],
-   1
-  ],
-  [
    "2027-01-09T15:00",
    "melenchon",
    "Meeting",
@@ -62,6 +32,36 @@
   ]
  ],
  "past": [
+  [
+   "2026-12-22T18:30",
+   "retailleau",
+   "Réunion publique",
+   "« À vous la parole », Reichstett (Bas-Rhin)",
+   [
+    "https://www.avecretailleau.fr/direct"
+   ],
+   1
+  ],
+  [
+   "2026-12-22T12:00",
+   "retailleau",
+   "Réunion publique",
+   "« À vous la parole », Belfort, salle des fêtes",
+   [
+    "https://www.avecretailleau.fr/direct",
+    "https://www.toutmontbeliard.com/2026/12/18/bruno-retailleau-en-meeting-a-belfort/"
+   ]
+  ],
+  [
+   "2026-12-22",
+   "philippe",
+   "Réunion publique",
+   "Haguenau (Bas-Rhin)",
+   [
+    "https://www.edouardphilippe.fr/"
+   ],
+   1
+  ],
   [
    "2026-12-21T19:30",
    "retailleau",

@@ -1,7 +1,7 @@
 {
  "lead": {
-  "d": "Jean-Luc Mélenchon est soutenu par Les Écologistes, et Amine Kessaci a quitté son poste de porte-parole du parti. Édouard Philippe et Gabriel Attal ont lancé des outils pour répondre aux proches à Noël.",
-  "e": "Les Écologistes soutiennent Jean-Luc Mélenchon dans une coalition avec LFI, et Amine Kessaci a quitté son poste de porte-parole. Édouard Philippe et Gabriel Attal ont lancé chacun un outil numérique pour les fêtes."
+  "d": "La présidentielle aura lieu au printemps 2027. Dans le dernier [[sondage|sondage]], Marine Le Pen est en tête (31 %), devant Jean-Luc Mélenchon (19 %) et David Lisnard (17 %).",
+  "e": "Amine Kessaci a quitté Les Écologistes après leur accord avec Jean-Luc Mélenchon pour la présidentielle. Il soutient Raphaël Glucksmann, qu'il a accompagné à la cité de La Paternelle le 22 décembre 2026."
  },
  "W": {
   "le-pen": {
@@ -39,39 +39,39 @@
  },
  "CH": [
   [
-   "21 déc.",
-   "Jean-Luc Mélenchon est soutenu par Les Écologistes dans une coalition avec La France insoumise pour la présidentielle. Amine Kessaci a quitté son poste de porte-parole du parti le 21 décembre en désaccord avec cette alliance.",
+   "22 déc.",
+   "Jean-Luc Mélenchon a conclu un accord avec Les Écologistes pour la présidentielle. Amine Kessaci a quitté ce parti en désaccord et a déclaré : « Jamais je ne pourrai militer pour La France insoumise ».",
    "melenchon",
    "",
    ""
   ],
   [
-   "21 déc.",
-   "Raphaël Glucksmann se rend à Marseille le mardi 22 décembre pour une visite dans les quartiers nord, où Amine Kessaci l'accueille.",
+   "22 déc.",
+   "Raphaël Glucksmann a reçu le 22 décembre 2026 à Marseille le soutien d'Amine Kessaci, militant anti-narcotrafic qui a quitté Les Écologistes.",
    "glucksmann",
    "",
    ""
   ],
   [
-   "20 déc.",
-   "Édouard Philippe a déclaré à La Tribune Dimanche qu'il a « trois mois pour démontrer ma capacité à rompre ». Il a dit que le RN et LFI sont « les deux mâchoires du même étau ».",
-   "philippe",
-   "Édouard Philippe dit comment il se présente aux électeurs : il parle d'un délai de trois mois et cite le RN et LFI ensemble.",
-   "Dans La Tribune Dimanche, Édouard Philippe fixe un délai de trois mois pour démontrer sa capacité à rompre et renvoie RN et LFI dans une même formule."
-  ],
-  [
    "22 déc.",
-   "Édouard Philippe a lancé, avec son équipe, l'application « Avec Edouard » et le mini-jeu « À Table » pour répondre aux proches selon leur profil pendant les fêtes de Noël.",
-   "philippe",
+   "Raphaël Glucksmann s'est rendu le 22 décembre 2026 dans les quartiers nord de Marseille, à la cité de La Paternelle, avec Amine Kessaci.",
+   "glucksmann",
    "",
    ""
   ],
   [
    "22 déc.",
-   "Gabriel Attal et son équipe ont développé « Joël », une intelligence artificielle destinée à aider les militants et soutiens à répondre à leurs proches pour Noël.",
-   "attal",
-   "Gabriel Attal utilise une intelligence artificielle pour aider ses militants à discuter de politique avec leurs proches à Noël.",
-   "L'équipe de Gabriel Attal a développé « Joël », une intelligence artificielle destinée aux militants et soutiens pour répondre à leurs proches pendant Noël."
+   "Jean-Luc Mélenchon a été visé le 22 décembre par Thibaut Bruttin, directeur général de RSF, qui écrit dans une tribune qu'il « a manifestement déclaré la guerre aux médias ». Il compte plus de 40 messages sur X en deux mois.",
+   "melenchon",
+   "Le directeur général de Reporters sans frontières (RSF), une organisation de défense de la presse, critique publiquement les messages de Jean-Luc Mélenchon sur les médias.",
+   "Le directeur général de RSF, Thibaut Bruttin, publie une tribune le 22 décembre visant Jean-Luc Mélenchon et ses plus de 40 messages sur X en deux mois."
+  ],
+  [
+   "22 déc.",
+   "David Lisnard a reçu le 22 décembre les éloges de Bruno Le Maire, qui a renoncé à être candidat et partage son diagnostic qu'il faut « changer de modèle ».",
+   "lisnard",
+   "Bruno Le Maire, qui ne se présente pas, salue David Lisnard et dit être d'accord avec lui sur le besoin de changement.",
+   "Bruno Le Maire, qui a renoncé à être candidat, loue David Lisnard le 22 décembre et partage son constat qu'il faut « changer de modèle »."
   ]
  ],
  "TH": {
