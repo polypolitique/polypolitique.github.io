@@ -1,7 +1,7 @@
 {
  "lead": {
-  "d": "La présidentielle aura lieu au printemps 2027. Dans le dernier [[sondage|sondage]], Marine Le Pen est en tête (31 %), devant Jean-Luc Mélenchon (19 %) et David Lisnard (17 %).",
-  "e": "Amine Kessaci a quitté Les Écologistes après leur accord avec Jean-Luc Mélenchon pour la présidentielle. Il soutient Raphaël Glucksmann, qu'il a accompagné à la cité de La Paternelle le 22 décembre 2026."
+  "d": "L'Élysée a annoncé les nouvelles dates de la présidentielle : les 11 et 25 avril. Marine Le Pen, Jean-Luc Mélenchon et Bruno Retailleau ont réagi, et Raphaël Glucksmann a reçu un soutien.",
+  "e": "Après l'annonce des dates des 11 et 25 avril, Mélenchon, Le Pen et Retailleau se sont exprimés. Les Écologistes ont validé à 67 % le soutien à Mélenchon, et Amine Kessaci a rallié Glucksmann."
  },
  "W": {
   "le-pen": {
@@ -39,39 +39,39 @@
  },
  "CH": [
   [
-   "22 déc.",
-   "Jean-Luc Mélenchon a conclu un accord avec Les Écologistes pour la présidentielle. Amine Kessaci a quitté ce parti en désaccord et a déclaré : « Jamais je ne pourrai militer pour La France insoumise ».",
+   "23 déc.",
+   "Jean-Luc Mélenchon a dénoncé mercredi 23 décembre une « situation insupportable » après l'annonce par l'Élysée des nouvelles dates de la présidentielle, les 11 et 25 avril.",
    "melenchon",
-   "",
-   ""
+   "Les dates des deux tours de la présidentielle sont fixées. Jean-Luc Mélenchon a réagi publiquement à cette annonce.",
+   "L'Élysée a annoncé les dates des 11 et 25 avril. Mélenchon, un des candidats suivis, a réagi le jour même en qualifiant la situation d'« insupportable »."
   ],
   [
-   "22 déc.",
-   "Raphaël Glucksmann a reçu le 22 décembre 2026 à Marseille le soutien d'Amine Kessaci, militant anti-narcotrafic qui a quitté Les Écologistes.",
-   "glucksmann",
-   "",
-   ""
+   "23 déc.",
+   "Marine Le Pen avait jugé, le 9 décembre, que les dates initialement prévues de la présidentielle présentaient « un risque » en raison de leur proximité avec le 1er-Mai.",
+   "le-pen",
+   "Marine Le Pen avait déjà pris position sur le calendrier avant l'annonce des nouvelles dates, en parlant d'un risque lié au 1er-Mai.",
+   "Le Pen avait exprimé dès le 9 décembre une objection sur les dates initiales, en lien avec le 1er-Mai, avant l'annonce des dates des 11 et 25 avril."
   ],
   [
-   "22 déc.",
-   "Raphaël Glucksmann s'est rendu le 22 décembre 2026 dans les quartiers nord de Marseille, à la cité de La Paternelle, avec Amine Kessaci.",
-   "glucksmann",
-   "",
-   ""
+   "23 déc.",
+   "Bruno Retailleau a demandé sur X comment on pouvait envisager un second tour le lendemain du 1er-Mai, en obligeant les Outre-mer à voter ce jour-là.",
+   "retailleau",
+   "Bruno Retailleau a posé une question publique sur la date du second tour et sur le vote des Outre-mer.",
+   "Retailleau a pris position sur X contre un second tour le lendemain du 1er-Mai, en évoquant l'obligation de voter ce jour-là pour les Outre-mer."
   ],
   [
-   "22 déc.",
-   "Jean-Luc Mélenchon a été visé le 22 décembre par Thibaut Bruttin, directeur général de RSF, qui écrit dans une tribune qu'il « a manifestement déclaré la guerre aux médias ». Il compte plus de 40 messages sur X en deux mois.",
+   "23 déc.",
+   "Jean-Luc Mélenchon a reçu le soutien des Écologistes, validé par 67 % des militants. Plusieurs dizaines d'élus ont quitté le parti, dont Amine Kessaci, qui a rallié Raphaël Glucksmann.",
    "melenchon",
-   "Le directeur général de Reporters sans frontières (RSF), une organisation de défense de la presse, critique publiquement les messages de Jean-Luc Mélenchon sur les médias.",
-   "Le directeur général de RSF, Thibaut Bruttin, publie une tribune le 22 décembre visant Jean-Luc Mélenchon et ses plus de 40 messages sur X en deux mois."
+   "Les militants des Écologistes ont voté à 67 % pour soutenir Jean-Luc Mélenchon. Des élus ont quitté le parti après ce choix.",
+   "Le soutien des Écologistes à Mélenchon a été validé par 67 % des militants. Plusieurs dizaines d'élus sont partis, dont Amine Kessaci, passé chez Glucksmann."
   ],
   [
-   "22 déc.",
-   "David Lisnard a reçu le 22 décembre les éloges de Bruno Le Maire, qui a renoncé à être candidat et partage son diagnostic qu'il faut « changer de modèle ».",
-   "lisnard",
-   "Bruno Le Maire, qui ne se présente pas, salue David Lisnard et dit être d'accord avec lui sur le besoin de changement.",
-   "Bruno Le Maire, qui a renoncé à être candidat, loue David Lisnard le 22 décembre et partage son constat qu'il faut « changer de modèle »."
+   "23 déc.",
+   "Raphaël Glucksmann a reçu le soutien d'Amine Kessaci, qui a quitté Les Écologistes, le mardi 22 décembre à Marseille, lors d'un déplacement du candidat dans les quartiers Nord.",
+   "glucksmann",
+   "Raphaël Glucksmann a reçu un soutien lors d'un déplacement à Marseille, de la part d'un ancien membre des Écologistes.",
+   "Kessaci, qui a quitté Les Écologistes, a apporté son soutien à Glucksmann le 22 décembre à Marseille, lors d'un déplacement dans les quartiers Nord."
   ]
  ],
  "TH": {
