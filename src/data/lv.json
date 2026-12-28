@@ -1,7 +1,7 @@
 {
  "lead": {
-  "d": "L'Élysée a fixé les deux tours de la présidentielle aux 11 et 25 avril 2027. Marine Le Pen l'avait demandé, Jean-Luc Mélenchon dénonce la décision, et Raphaël Glucksmann accueille un nouveau soutien.",
-  "e": "L'Élysée a avancé les scrutins aux 11 et 25 avril 2027, comme le réclamait Marine Le Pen. Jean-Luc Mélenchon, qui n'avait pas fait cette demande, dénonce la situation ; Raphaël Glucksmann enregistre le ralliement d'Amine Kessaci."
+  "d": "Raphaël Glucksmann a mis en garde sur X contre les candidats qui veulent « soumettre » la France à Vladimir Poutine. Il s'exprime après les violations présumées de l'espace aérien finlandais.",
+  "e": "Raphaël Glucksmann a publié sur X une mise en garde visant les candidats qui veulent « soumettre » la France à Vladimir Poutine. Elle fait suite aux violations présumées de l'espace aérien finlandais."
  },
  "W": {
   "le-pen": {
@@ -39,6 +39,13 @@
  },
  "CH": [
   [
+   "27 déc.",
+   "Raphaël Glucksmann a mis en garde sur X contre les candidats qui veulent « soumettre » la France à Vladimir Poutine, après les violations présumées de l'espace aérien finlandais.",
+   "glucksmann",
+   "",
+   ""
+  ],
+  [
    "25 déc.",
    "Marine Le Pen a réclamé d'avancer les dates de la présidentielle. L'Élysée a fixé les scrutins aux 11 et 25 avril 2027, au lieu des 18 avril et 2 mai.",
    "le-pen",
@@ -65,13 +72,6 @@
    "glucksmann",
    "Raphaël Glucksmann gagne un soutien venu d'un autre parti. Ce ralliement a eu lieu lors d'un déplacement à Marseille.",
    "Amine Kessaci a quitté Les Écologistes le 22 décembre et rejoint la campagne de Raphaël Glucksmann lors d'un déplacement dans les quartiers Nord de Marseille."
-  ],
-  [
-   "23 déc.",
-   "Jean-Luc Mélenchon a dénoncé mercredi 23 décembre une « situation insupportable » après l'annonce par l'Élysée des nouvelles dates de la présidentielle, les 11 et 25 avril.",
-   "melenchon",
-   "Les dates des deux tours de la présidentielle sont fixées. Jean-Luc Mélenchon a réagi publiquement à cette annonce.",
-   "L'Élysée a annoncé les dates des 11 et 25 avril. Mélenchon, un des candidats suivis, a réagi le jour même en qualifiant la situation d'« insupportable »."
   ]
  ],
  "TH": {
