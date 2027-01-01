@@ -1,7 +1,7 @@
 {
  "lead": {
-  "d": "La présidentielle aura lieu au printemps 2027. Dans le dernier [[sondage|sondage]], Marine Le Pen est en tête (31 %), devant Jean-Luc Mélenchon (19 %) et David Lisnard (17 %).",
-  "e": "La présidentielle aura lieu au printemps 2027. Dans le dernier [[sondage|sondage]], Marine Le Pen est en tête (31 %), devant Jean-Luc Mélenchon (19 %) et David Lisnard (17 %)."
+  "d": "Marine Le Pen a présenté ses vœux le 31 décembre dans une vidéo sur ses réseaux sociaux. Elle souhaite faire de 2027 une « année de renouveau ».",
+  "e": "Marine Le Pen a présenté ses vœux le 31 décembre dans une vidéo sur ses réseaux sociaux. Elle souhaite faire de 2027 une « année de renouveau »."
  },
  "W": {
   "le-pen": {
@@ -39,6 +39,13 @@
  },
  "CH": [
   [
+   "31 déc.",
+   "Marine Le Pen a présenté ses vœux le 31 décembre dans une vidéo sur ses réseaux sociaux. Elle souhaite faire de 2027 une « année de renouveau ».",
+   "le-pen",
+   "",
+   ""
+  ],
+  [
    "28 déc.",
    "Jean-Luc Mélenchon a reçu le ralliement des Écologistes à sa candidature. L'accord de coalition a été validé par leurs adhérents mi-décembre.",
    "melenchon",
@@ -65,13 +72,6 @@
    "lisnard",
    "David Lisnard indique comment il veut gouverner s'il est élu. Il cite l'exemple du général de Gaulle.",
    "David Lisnard annonce vouloir gouverner par ordonnances s'il est élu, en citant le précédent du général de Gaulle."
-  ],
-  [
-   "27 déc.",
-   "Raphaël Glucksmann a mis en garde, dimanche 27 décembre sur X, contre les candidats qui « soumettront à Poutine » la France, après les violations présumées de l'espace aérien finlandais.",
-   "glucksmann",
-   "Raphaël Glucksmann met la politique étrangère au centre de son message. Il réagit à des violations présumées de l'espace aérien finlandais.",
-   "Le 27 décembre sur X, Raphaël Glucksmann met en garde contre les candidats qui « soumettront à Poutine » la France, après les violations présumées de l'espace aérien finlandais."
   ]
  ],
  "TH": {
