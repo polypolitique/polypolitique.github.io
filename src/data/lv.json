@@ -1,7 +1,7 @@
 {
  "lead": {
-  "d": "Marine Le Pen a présenté ses vœux le 31 décembre dans une vidéo sur ses réseaux sociaux. Elle souhaite faire de 2027 une « année de renouveau ».",
-  "e": "Marine Le Pen a présenté ses vœux le 31 décembre dans une vidéo sur ses réseaux sociaux. Elle souhaite faire de 2027 une « année de renouveau »."
+  "d": "Marine Le Pen a présenté ses vœux le 31 décembre. Elle souhaite faire de 2027 une « année de renouveau ».",
+  "e": "Le 31 décembre, Marine Le Pen a présenté ses vœux. Elle a employé l'expression « année de renouveau » pour parler de 2027."
  },
  "W": {
   "le-pen": {
@@ -40,6 +40,13 @@
  "CH": [
   [
    "31 déc.",
+   "Marine Le Pen a présenté ses vœux le 31 décembre. Elle souhaite faire de 2027 une « année de renouveau ».",
+   "le-pen",
+   "",
+   ""
+  ],
+  [
+   "31 déc.",
    "Marine Le Pen a présenté ses vœux le 31 décembre dans une vidéo sur ses réseaux sociaux. Elle souhaite faire de 2027 une « année de renouveau ».",
    "le-pen",
    "",
@@ -65,13 +72,6 @@
    "lisnard",
    "David Lisnard propose de changer la durée du mandat présidentiel. Il veut passer à sept ans, renouvelable une fois.",
    "David Lisnard annonce le rétablissement du septennat, renouvelable une fois, et critique le quinquennat qui « a dénaturé la présidence »."
-  ],
-  [
-   "28 déc.",
-   "David Lisnard a annoncé vouloir recourir aux ordonnances, comme l'a fait le général de Gaulle, pour gouverner s'il est élu.",
-   "lisnard",
-   "David Lisnard indique comment il veut gouverner s'il est élu. Il cite l'exemple du général de Gaulle.",
-   "David Lisnard annonce vouloir gouverner par ordonnances s'il est élu, en citant le précédent du général de Gaulle."
   ]
  ],
  "TH": {
